@@ -478,5 +478,15 @@
       160
     ],
     "status": "candidate"
+  },
+  {
+    "id": "images--midjourney",
+    "source": "https://www.google.com/s2/favicons?domain=midjourney.com&sz=128",
+    "final": "assets/logos/images--midjourney.png",
+    "size": [
+      160,
+      160
+    ],
+    "status": "added 2026-11-29, внешний аудит Хугина: логотипа не было"
   }
 ]

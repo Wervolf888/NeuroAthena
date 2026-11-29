@@ -24,9 +24,10 @@ const I18N = {
     'desc.local': 'Работа на своём устройстве',
     'desc.prices': 'Все цены по странам', 'desc.offers': 'Акции сервисов',
     'desc.discounts': 'Скидки и распродажи', 'desc.coupons': 'Промокоды и купоны',
+    'desc.sales': 'Акции по датам и дедлайнам',
     'desc.news': 'Главное из мира ИИ', 'desc.compare': 'Сравнение моделей',
-    'desc.free': 'Бесплатное и пробы', 'desc.rankings': 'Рейтинги по задачам',
-    'desc.calendar': 'Календарь релизов', 'desc.community': 'Выбор пользователей', 'desc.converter': 'Подписка в вашей валюте',
+    'desc.free': 'Бесплатные тарифы и триалы', 'desc.rankings': 'Лучшие под каждую задачу',
+    'desc.calendar': 'Даты выхода новых моделей', 'desc.community': 'Оценки и голоса пользователей', 'desc.converter': 'Подписка в вашей валюте',
     'skip': 'Перейти к содержанию', 'brandTag': 'НАВИГАТОР ПО МИРУ ИИ',
     'navCatalog': 'Каталог', 'navPrices': 'Цены', 'navCompare': 'Сравнение', 'navNews': 'Новости',
     'menuAll': 'Все разделы', 'menuClose': 'Закрыть',
@@ -68,7 +69,7 @@ const I18N = {
     'heroEyebrow': 'Ваш навигатор в мире искусственного интеллекта',
     'heroTag': 'Все нейросети. Все цены. Все новости.',
     'openCatalog': 'Открыть каталог ↓', 'compareModels': 'Сравнить модели ↗',
-    'ratesTitle': 'Курс НБУ', 'refreshRates': 'Обновить курсы',
+    'ratesTitle': 'Курс НБУ', 'refreshRates': 'Обновить курсы', 'ratesUpdated': 'обновлено в {v}',
     'ratesLoading': 'Загружаем данные НБУ…',
     'ratesFail': 'Не удалось получить курс НБУ. Попробуйте позже.',
     'ratesOn': 'Курс на {v} · источник НБУ',
@@ -194,9 +195,10 @@ const I18N = {
     'desc.local': 'Робота на власному пристрої',
     'desc.prices': 'Усі ціни за країнами', 'desc.offers': 'Акції сервісів',
     'desc.discounts': 'Знижки та розпродажі', 'desc.coupons': 'Промокоди й купони',
+    'desc.sales': 'Акції за датами й дедлайнами',
     'desc.news': 'Головне зі світу ШІ', 'desc.compare': 'Порівняння моделей',
-    'desc.free': 'Безкоштовне та проби', 'desc.rankings': 'Рейтинги за задачами',
-    'desc.calendar': 'Календар релізів', 'desc.community': 'Вибір користувачів', 'desc.converter': 'Підписка у вашій валюті',
+    'desc.free': 'Безкоштовні тарифи й тріали', 'desc.rankings': 'Найкращі під кожне завдання',
+    'desc.calendar': 'Дати виходу нових моделей', 'desc.community': 'Оцінки та голоси користувачів', 'desc.converter': 'Підписка у вашій валюті',
     'skip': 'Перейти до змісту', 'brandTag': 'НАВІГАТОР СВІТОМ ШІ',
     'navCatalog': 'Каталог', 'navPrices': 'Ціни', 'navCompare': 'Порівняння', 'navNews': 'Новини',
     'menuAll': 'Всі розділи', 'menuClose': 'Закрити',
@@ -238,7 +240,7 @@ const I18N = {
     'heroEyebrow': 'Ваш навігатор у світі штучного інтелекту',
     'heroTag': 'Всі нейромережі. Всі ціни. Всі новини.',
     'openCatalog': 'Відкрити каталог ↓', 'compareModels': 'Порівняти моделі ↗',
-    'ratesTitle': 'Курс НБУ', 'refreshRates': 'Оновити курси',
+    'ratesTitle': 'Курс НБУ', 'refreshRates': 'Оновити курси', 'ratesUpdated': 'оновлено о {v}',
     'ratesLoading': 'Завантажуємо дані НБУ…',
     'ratesFail': 'Не вдалося отримати курс НБУ. Спробуйте пізніше.',
     'ratesOn': 'Курс на {v} · джерело НБУ',
@@ -364,9 +366,10 @@ const I18N = {
     'desc.local': 'Run on your own device',
     'desc.prices': 'All prices by country', 'desc.offers': 'Service promotions',
     'desc.discounts': 'Discounts & sales', 'desc.coupons': 'Promo codes & coupons',
+    'desc.sales': 'Promotions by date & deadline',
     'desc.news': 'Top AI news', 'desc.compare': 'Model comparison',
-    'desc.free': 'Free tiers & trials', 'desc.rankings': 'Rankings by task',
-    'desc.calendar': 'Release calendar', 'desc.community': 'Users\' choice', 'desc.converter': 'Subscriptions in your currency',
+    'desc.free': 'Free tiers and trial access', 'desc.rankings': 'Best pick for every task',
+    'desc.calendar': 'New model release dates', 'desc.community': 'Ratings and votes by users', 'desc.converter': 'Subscriptions in your currency',
     'skip': 'Skip to content', 'brandTag': 'NAVIGATOR OF THE AI WORLD',
     'navCatalog': 'Catalog', 'navPrices': 'Prices', 'navCompare': 'Compare', 'navNews': 'News',
     'menuAll': 'All sections', 'menuClose': 'Close',
@@ -408,7 +411,7 @@ const I18N = {
     'heroEyebrow': 'Your navigator in the world of artificial intelligence',
     'heroTag': 'All neural networks. All prices. All news.',
     'openCatalog': 'Open the catalog ↓', 'compareModels': 'Compare models ↗',
-    'ratesTitle': 'NBU rate', 'refreshRates': 'Refresh rates',
+    'ratesTitle': 'NBU rate', 'refreshRates': 'Refresh rates', 'ratesUpdated': 'updated at {v}',
     'ratesLoading': 'Loading NBU data…',
     'ratesFail': 'Could not get the NBU rate. Try again later.',
     'ratesOn': 'Rate for {v} · source: NBU',
@@ -630,6 +633,8 @@ function applyStaticI18n() {
   if (ls) ls.setAttribute('aria-label', t('langLabel'));
   const tt = document.getElementById('toTop');
   if (tt) tt.setAttribute('aria-label', t('toTop'));
+  const tb = document.getElementById('tellBtn');
+  if (tb) tb.setAttribute('aria-label', t('share'));
   document.querySelectorAll('.lang-switch button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
   buildNav();
   renderAuth();
@@ -661,6 +666,7 @@ if (tellBtn && tellPanel) {
     const btn = e.currentTarget, span = btn.querySelector('span');
     try { await navigator.clipboard.writeText('https://neuroathena.pages.dev'); } catch (_) {}
     if (span) { const old = span.textContent; span.textContent = t('copied'); setTimeout(() => { span.textContent = old; }, 1800); }
+    showToast(t('copied'));
   });
 }
 const SITE_URL = 'https://neuroathena.pages.dev';
@@ -1822,7 +1828,8 @@ async function rates() {
     if (!usd || !eur || !Number.isFinite(usd.rate) || !Number.isFinite(eur.rate)) throw Error('data');
     document.getElementById('usd').textContent = usd.rate.toFixed(2) + ' ₴';
     document.getElementById('eur').textContent = eur.rate.toFixed(2) + ' ₴';
-    info.textContent = tr('ratesOn', { v: usd.exchangedate });
+    const now = new Date().toLocaleTimeString(lang === 'uk' ? 'uk-UA' : lang === 'en' ? 'en-GB' : 'ru-RU', { hour: '2-digit', minute: '2-digit' });
+    info.textContent = tr('ratesOn', { v: usd.exchangedate }) + ' · ' + tr('ratesUpdated', { v: now });
   } catch (e) { info.textContent = t('ratesFail'); } finally { r.disabled = false; }
 }
 window.addEventListener('hashchange', route);

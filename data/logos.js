@@ -18,6 +18,7 @@ window.NEURO_LOGOS = {
   "images--ideogram": "assets/logos/images--ideogram.png",
   "images--recraft": "assets/logos/images--recraft.png",
   "images--leonardo": "assets/logos/images--leonardo.png",
+  "images--midjourney": "assets/logos/images--midjourney.png",
   "images--stable-diffusion": "assets/logos/images--stable-diffusion.png",
   "video--kling": "assets/logos/video--kling.png",
   "video--seedance": "assets/logos/video--seedance.png",
