@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "date": "2026-11-29T07:40:31.000Z",
+      "title": "Британия создаст истребитель 6-го поколения GCAP с помощью ИИ",
+      "text": "Министерство обороны Великобритании планирует использовать агентский искусственный интеллект для проектирования, испытаний и модернизации своего боевого авиационного комплекса следующего поколения. Это предусмотрено Стратегией цифровой инженерии Future Combat Air System (FCAS),…",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/brytanyya-sozdast-ystrebytel-6-go-pokolenyya-gcap-s-pomoshhyu-yy/",
+      "auto": true
+    },
+    {
+      "date": "2026-11-28T23:06:39.000Z",
+      "title": "v0.40.20",
+      "text": "What's Changed bump llama-server by @pdevine in #19953 Full Changelog : v0.40.19...v0.40.20-rc0",
+      "product": "Ollama",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
+      "auto": true
+    },
+    {
+      "date": "2026-11-28T16:02:44.000Z",
+      "title": "Games Without AI: Steam требует от разработчиков доказать отказ от нейросетей",
+      "text": "В Steam начался тематический фестиваль Games Without AI, который объединил независимые игры, созданные без применения генеративного ИИ.",
+      "product": "hi-tech.ua",
+      "url": "https://hi-tech.ua/games-without-ai-steam-trebuet-ot-razrabotchikov-dokazat-otkaz-ot-nejrosetej/",
+      "auto": true,
+      "image": "https://hi-tech.ua/wp-content/uploads/2026/11/1d839ccb812e2aadfb34a406b180d9e4-300x169.webp"
+    },
+    {
       "date": "2026-11-28T09:04:00.000Z",
       "title": "Маркетолог за п’ять днів створив застосунок для вишивання хрестиком за допомогою Claude Code. За 10 днів він зібрав понад 900 користувачів",
       "text": "Маркетолог Максим Кірієнко розробив Eugene Stitch — безкоштовний застосунок, у якому можна відкривати схеми для вишивки, відмічати готові хрестики та стежити за витратами ниток. Першою користувачкою стала його дівчина Євгенія, для якої він і створив продукт. Код пише Claude Code…",
@@ -33,14 +58,6 @@
       "text": "What's Changed inkling2: faster short histories, draft proposals and conv snapshots by @dhiltgen in #19881 mlxrunner: compact Engram history buffers by @pdevine in #19913 bump llama-server by @pdevine in #19917 Full Changelog : v0.40.18...v0.40.19-rc0",
       "product": "Ollama",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.19",
-      "auto": true
-    },
-    {
-      "date": "2026-11-27T21:06:59.000Z",
-      "title": "v0.40.20-rc0",
-      "text": "bump llama-server ( #19953 )",
-      "product": "Ollama",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0",
       "auto": true
     },
     {
@@ -487,22 +504,6 @@
       "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
       "auto": true,
       "image": "https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w528-h297-n-nu-rw-lo"
-    },
-    {
-      "date": "2026-11-23T15:58:38.000Z",
-      "title": "v2.4.1",
-      "text": "Highlights macOS 12 Session Fix : OpenCode can save assistant messages again on the older SQLite version included with macOS 12. ( #65771 ) Config-Only Providers Show Their Models : Providers you set up only in your config, such as Ollama, now show their models in /models withou…",
-      "product": "OpenCode",
-      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.1",
-      "auto": true
-    },
-    {
-      "date": "2026-11-23T15:28:36.000Z",
-      "title": "Code coverage uploads now flag invalid report formats",
-      "text": "The GitHub Code Quality upload-code-coverage action now checks that your coverage report is in Cobertura XML format. If it isn’t in a supported format, the upload step fails and the… The post Code coverage uploads now flag invalid report formats appeared first on The GitHub Blog…",
-      "product": "GitHub Copilot",
-      "url": "https://github.blog/changelog/2026-11-23-code-coverage-uploads-now-flag-invalid-report-formats",
-      "auto": true
     }
   ]
 }
