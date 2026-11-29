@@ -5,102 +5,261 @@
    "product": "ElevenLabs",
    "text": "Чёрная пятница с 16 ноября: −55% на годовые планы. Creator — $99 за первый год; на годовой Pro — также −55% для новых подписчиков.",
    "until": "1 декабря 2026 г.",
-   "url": "https://elevenlabs.io"
+   "url": "https://elevenlabs.io",
+   "text_uk": "Чорна п’ятниця з 16 листопада: −55% на річні плани. Creator — $99 за перший рік; на річний Pro — також −55% для нових підписників.",
+   "text_en": "Black Friday from November 16: −55% on annual plans. Creator — $99 for the first year; on the annual Pro — also −55% for new subscribers."
   },
   {
    "kind": "offers",
    "product": "Adobe Firefly",
    "text": "Чёрная пятница в Adobe Firefly: план Pro – 9,99 $ в месяц (50 % скидка) и план Pro Plus – 19,99 $ в месяц (60 % скидка) в течение первых 6 месяцев, акция действует до 6 декабря 2026 года.",
    "until": "6 декабря 2026 г.",
-   "url": "https://firefly.adobe.com"
+   "url": "https://firefly.adobe.com",
+   "text_uk": "Чорна п’ятниця в Adobe Firefly: план Pro – 9,99 $ в місяць (50 % знижка) і план Pro Plus – 19,99 $ в місяць (60 % знижка) протягом перших 6 місяців, акція діє до 6 грудня 2026 року.",
+   "text_en": "Black Friday in Adobe Firefly: Pro plan – 9,99 $ per month (50 % discount) and Pro Plus plan – 19,99 $ per month (60 % discount) for the first 6 months, offer valid until December 6, 2026."
   },
   {
    "kind": "offers",
    "product": "Kling",
    "text": "Kling, Чёрная пятница: скидка до 50% на первый год годовых планов — Standard $60 вместо $120, Pro $222 вместо $444, 35% скидка на первые 3 месяца помесячных планов и до 20% бонусных кредитов при автопополнении, акция действует до 3 декабря 2026 года.",
    "until": "3 декабря 2026 г.",
-   "url": "https://kling.ai/app/membership/membership-plan"
+   "url": "https://kling.ai/app/membership/membership-plan",
+   "text_uk": "Kling, Чорна п’ятниця: знижка до 50% на перший рік річних планів — Standard $60 замість $120, Pro $222 замість $444, 35% знижка на перші 3 місяці помісячних планів і до 20% бонусних кредитів при автопоповненні, акція діє до 3 грудня 2026 року.",
+   "text_en": "Kling, Black Friday: up to 50% discount on the first year of annual plans — Standard $60 instead of $120, Pro $222 instead of $444, 35% discount on the first 3 months of monthly plans and up to 20% bonus credits with auto‑top‑up, offer valid until December 3, 2026."
   },
   {
    "kind": "offers",
    "product": "GitHub Copilot",
    "text": "План Copilot Student — бесплатно для подтверждённых студентов через GitHub Education: безлимитные дополнения кода и лимит AI-кредитов на чат и агентов.",
-   "url": "https://github.com/features/copilot"
+   "url": "https://github.com/features/copilot",
+   "text_uk": "План Copilot Student — безкоштовно для підтверджених студентів через GitHub Education: безлімітні доповнення коду та ліміт AI‑",
+   "text_en": "Copilot Student plan — free for verified students via GitHub Education: unlimited code completions and a limit on AI credits for chat and agents."
   },
   {
    "kind": "offers",
    "product": "Gemini",
    "text": "Google AI Pro для новых подписчиков: вводная цена на первые 3 месяца (в Украине — 229,99 ₴/мес), далее обычная цена — 909,99 ₴/мес.",
-   "url": "https://gemini.google.com"
+   "url": "https://gemini.google.com",
+   "text_uk": "Google AI Pro для нових підписників: вступна ціна на перші 3 місяці (в Україні — 229,99 ₴/міс), далі звичайна ціна — 909,99 ₴/міс.",
+   "text_en": "Google AI Pro for new subscribers: introductory price for the first 3 months (in Ukraine — 229,99 ₴/month), then regular price — 909,99 ₴/month."
   },
   {
    "kind": "offers",
    "product": "Microsoft 365",
    "text": "Ограниченное предложение Microsoft 365: 30% скидка на первый год — Personal $69,99 (вместо $99,99, первый месяц $6,99 вместо $9,99), Premium $139,99 (вместо $199,99, первый месяц $13,99 вместо $19,99); дальше — обычные цены, включён Copilot с расширенным ИИ.",
-   "url": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products"
+   "url": "https://www.microsoft.com/en-us/microsoft-365/buy/compare-all-microsoft-365-products",
+   "text_uk": "Обмежена пропозиція Microsoft 365: 30% знижка на перший рік — Personal $69,99 (замість $99,99, перший місяць $6,99 замість $9,99), Premium $139,99 (замість $199,99, перший місяць $13,99 замість $19,99); далі — звичайні ціни, включений Copilot з розширеним ШІ.",
+   "text_en": "Limited offer Microsoft 365: 30% discount on the first year — Personal $69,99 (instead of $99,99, first month $6,99 instead of $9,99), Premium $139,99 (instead of $199,99, first month $13,99 instead of $19,99); thereafter — regular prices, includes Copilot with extended AI."
   },
   {
    "kind": "discounts",
    "product": "Suno",
    "text": "Годовая оплата −20%: Pro — $96 в год вместо $120, Premier — $288 в год вместо $360.",
-   "url": "https://suno.com"
+   "url": "https://suno.com",
+   "text_uk": "Річна оплата −20%: Pro — $96 в рік замість $120, Premier — $288 в рік замість $360.",
+   "text_en": "Annual payment −20%: Pro — $96 per year instead of $120, Premier — $288 per year instead of $360."
+  },
+  {
+   "kind": "offers",
+   "product": "Suno",
+   "text": "Suno — Чёрная пятница: дополнительная скидка 30% на первый год годовых планов: Pro — $67,20 за первый год ($5,60/мес) вместо $96, Premier — $201,60 ($16,80/мес) вместо $288, Platinum — $840 ($70/мес) вместо $1200; далее — обычная годовая цена, акция до 1 декабря 2026 г.",
+   "until": "1 декабря 2026 г.",
+   "url": "https://suno.com/pricing",
+   "text_uk": "Suno — Чорна п’ятниця: додаткова знижка 30% на перший рік річних планів: Pro — $67,20 за перший рік ($5,60/міс) замість $96, Premier — $201,60 ($16,80/міс) замість $288, Platinum — $840 ($70/міс) замість $1200; далі — звичайна річна ціна, акція до 1 грудня 2026 р.",
+   "text_en": "Suno — Black Friday: additional 30% discount on the first year of annual plans: Pro — $67,20 for the first year ($5,60/month) instead of $96, Premier — $201,60 ($16,80/month) instead of $288, Platinum — $840 ($70/month) instead of $1200; then the regular annual price applies, offer until December 1, 2026."
   },
   {
    "kind": "discounts",
    "product": "Runway",
    "text": "Годовая оплата −20% на все планы: Standard — $12/мес вместо $15, Pro — $28 вместо $35, Max — $76 вместо $95.",
-   "url": "https://runway.com"
+   "url": "https://runway.com",
+   "text_uk": "Річна оплата −20% на всі плани: Standard — $12/міс замість $15, Pro — $28 замість $35, Max — $76 замість $95.",
+   "text_en": "Annual payment −20% on all plans: Standard — $12/month instead of $15, Pro — $28 instead of $35, Max — $76 instead of $95."
   },
   {
    "kind": "discounts",
    "product": "Runway — API Kling 4.0",
    "text": "Генерации Kling 4.0 в API Runway — на 20% дешевле обычных кредитов (720p — 12,56 кредита/сек вместо 15,7).",
    "until": "30 ноября 2026 г.",
-   "url": "https://dev.runwayml.com/pricing"
+   "url": "https://dev.runwayml.com/pricing",
+   "text_uk": "Генерації Kling 4.0 в API Runway — на 20% дешевше звичайних кредитів (720p — 12,56 кредиту/сек замість 15,7).",
+   "text_en": "Kling 4.0 generations in API Runway — 20% cheaper than regular credits (720p — 12,56 credits/sec instead of 15,7)."
   },
   {
    "kind": "discounts",
    "product": "Perplexity",
    "text": "Годовая оплата Pro — $200 в год вместо $240 при помесячной (около −17%).",
-   "url": "https://www.perplexity.ai"
+   "url": "https://www.perplexity.ai",
+   "text_uk": "Річна оплата Pro — $200 в рік замість $240 при помісячній (близько −17%).",
+   "text_en": "Annual payment Pro — $200 per year instead of $240 monthly (about −17%)."
   },
   {
    "kind": "discounts",
    "product": "Claude",
    "text": "Годовая оплата Pro — около −17%: $200 в год вместо $240 при помесячной.",
-   "url": "https://claude.ai"
+   "url": "https://claude.ai",
+   "text_uk": "Річна оплата Pro — близько −17%: $200 в рік замість $240 при помісячній.",
+   "text_en": "Annual payment Pro — about −17%: $200 per year instead of $240 monthly."
   },
   {
    "kind": "discounts",
    "product": "Leonardo",
    "text": "Годовая оплата — до −20% на платные планы (Essential — от $10/мес при оплате за год).",
-   "url": "https://leonardo.ai"
+   "url": "https://leonardo.ai",
+   "text_uk": "Річна оплата — до −20% на платні плани (Essential — від $10/міс при оплаті за рік).",
+   "text_en": "Yearly payment — up to −20% on paid plans (Essential — from $10/month when paying for a year)."
   },
   {
    "kind": "discounts",
    "product": "Ideogram",
    "text": "Годовая оплата Plus — $15/мес вместо $20 при помесячной (−25%).",
-   "url": "https://ideogram.ai"
+   "url": "https://ideogram.ai",
+   "text_uk": "Річна оплата Plus — $15/міс замість $20 при помісячній (−25%).",
+   "text_en": "Yearly payment Plus — $15/month instead of $20 with monthly billing (−25%)."
   },
   {
    "kind": "discounts",
    "product": "Runway",
    "text": "Runway предлагает 25 % скидку на генерацию видео моделью Kling 4.0 до 30 ноября 2026 года.",
    "until": "30 ноября 2026 г.",
-   "url": "https://runway.com/pricing"
+   "url": "https://runway.com/pricing",
+   "text_uk": "Runway пропонує 25 % знижку на генерацію відео моделлю Kling 4.0 до 30 листопада 2026 року.",
+   "text_en": "Runway offers a 25 % discount on video generation with the Kling 4.0 model until 30 November 2026."
   },
   {
    "kind": "offers",
    "product": "Recraft",
    "text": "Recraft — Чёрная пятница: 40 % скидка на первый год любого годового плана (Basic $72/год вместо $120, Pro $115,20/год вместо $192, от $6/мес при оплате), только новые планы, далее обычная цена, акция до 1 декабря 2026 г.",
    "until": "1 декабря 2026 г.",
-   "url": "https://www.recraft.ai/pricing"
+   "url": "https://www.recraft.ai/pricing",
+   "text_uk": "Recraft — Чорна п’ятниця: 40 % знижка на перший рік будь-якого річного плану (Basic $72/рік замість $120, Pro $115,20/рік замість $192, від $6/міс при оплаті), лише нові плани, далі звичайна ціна, акція до 1 грудня 2026 р.",
+   "text_en": "Recraft — Black Friday: 40 % discount on the first year of any annual plan (Basic $72/year instead of $120, Pro $115,20/year instead of $192, from $6/month when paying), only new plans, thereafter regular price, promotion until December 1, 2026"
   },
   {
    "kind": "offers",
    "product": "Google AI",
    "text": "Чёрная пятница: до −50% на отдельные планы Google AI, ранний доступ для подписчиков; дата окончания и конкретные цены на странице не указаны.",
-   "url": "https://one.google.com/about/google-ai-plans/"
+   "url": "https://one.google.com/about/google-ai-plans/",
+   "text_uk": "Чорна п’ятниця: до −50% на окремі плани Google AI, ранній доступ для підписників; дата закінчення і конкретні ціни на сторінці не вказані.",
+   "text_en": "Black Friday: up to −50% on individual Google AI plans, early access for subscribers; the end date and specific prices are not listed on the page."
+  },
+  {
+   "kind": "coupons",
+   "product": "Perplexity",
+   "text": "Промокод PERPLEXITYRTX: 2 месяца Perplexity Pro и 3 000 бонусных кредитов Computer бесплатно — новым пользователям, купившим ноутбук на NVIDIA RTX Spark. Карта не нужна, автопродления нет. Код вводится в приложении Perplexity для Windows: Настройки → Аккаунт → Активировать промокод (страница акции — в справке Perplexity).",
+   "until": "31 марта 2027 г.",
+   "url": "https://www.perplexity.ai/help-center/en/articles/2026101501-nvidia-rtx-spark-promo",
+   "text_uk": "Промокод PERPLEXITYRTX: 2 місяці Perplexity Pro і 3 000 бонусних кредитів Computer безкоштовно — новим користувачам, які купили ноутбук на NVIDIA RTX Spark. Карта не потрібна, автопоновлення немає. Код вводиться в додатку Perplexity для Windows: Налаштування → Обліковий запис → Активувати промокод (сторінка акції — у довідці Perplexity).",
+   "text_en": "Promo code PERPLEXITYRTX: 2 months Perplexity Pro and 3 000 bonus Computer credits free — for new users who purchased a laptop with NVIDIA RTX Spark. No card required, no auto‑renewals. The code is entered in the Perplexity app for Windows: Settings → Account → Activate promo code (the promotion page — in the Perplexity help)."
+  },
+  {
+   "kind": "coupons",
+   "product": "Fliki",
+   "text": "Промокод FLIKIBFCM50: −50% на годовые планы Standard и Premium при оформлении заказа (Standard — $168 в год вместо $336, Premium — $528 вместо $1 056). Код опубликован в баннере на официальной странице цен Fliki.",
+   "until": "1 декабря 2026 г.",
+   "url": "https://fliki.ai/pricing",
+   "text_uk": "Промокод FLIKIBFCM50: −50% на річні плани Standard і Premium при оформленні замовлення (Standard — $168 в рік замість $336, Premium — $528 замість $1 056). Код опублікований у банері на офіційній сторінці цін Fliki.",
+   "text_en": "Promo code FLIKIBFCM50: −50% on annual Standard and Premium plans at checkout (Standard — $168 per year instead of $336, Premium — $528 instead of $1 056). The code is published in a banner on Fliki’s official pricing page."
+  },
+  {
+   "kind": "coupons",
+   "product": "Google AI (Gemini)",
+   "text": "Подарок студентам от Google: год Google AI бесплатно — в США это AI Pro, в 140+ других странах — AI Plus (лимиты Gemini ×2 и 400 ГБ хранилища). Нужны подтверждение статуса студента через SheerID и карта при регистрации; после бесплатного года — обычная цена, если не отменить. Успеть активировать до 31 декабря 2026 года.",
+   "until": "31 декабря 2026 г.",
+   "url": "https://blog.google/innovation-and-ai/products/gemini-app/student-offer-google-ai/",
+   "text_uk": "Подарунок студентам від Google: рік Google AI безкоштовно — у США це AI Pro, у 140+ інших країнах — AI Plus (ліміти Gemini ×2 і 400 ГБ сховища). Потрібні підтвердження статусу студента через SheerID та карта при реєстрації; після безкоштовного року — звичайна ціна, якщо не скасувати. Встигнути активувати до 31 грудня 2026 року.",
+   "text_en": "Student gift from Google: one year of Google AI free — in the US this is AI Pro, in 140+ other countries — AI Plus (limits Gemini ×2 and 400 GB storage). Student status verification via SheerID and a card are required at registration; after the free year — regular price unless cancelled. Must activate by December 31 2026."
+  },
+  {
+   "kind": "coupons",
+   "product": "Notion",
+   "text": "Notion для образования: план Plus бесплатно студентам и преподавателям вузов — рабочее пространство на одного, 10 ГБ файлов, 30 дней истории правок и пробный доступ к Notion AI. Вход — с почты учебного заведения, статус подтверждается раз в год; срок окончания у программы нет.",
+   "url": "https://www.notion.com/help/notion-for-education",
+   "text_uk": "Notion для освіти: план Plus безкоштовно студентам та викладачам вузів — робочий простір на одного, 10 ГБ файлів, 30 днів історії правок і пробний доступ до Notion AI. Вхід — з пошти навчального закладу, статус підтверджується раз на рік; терміну закінчення у програми немає.",
+   "text_en": "Notion for Education: Plus plan free for university students and faculty — a single-user workspace, 10 GB of files, 30 days of edit history and trial access to Notion AI. Sign‑in — with a school email, status is verified once a year; the program has no expiration."
+  },
+  {
+   "kind": "coupons",
+   "product": "vidIQ",
+   "text": "Промокоды Чёрной пятницы: bfcm26-yr (план Boost, годовая оплата) и bfcm26max-yr (план Max, годовая) — минус 25% НАВСЕГДА: скидка сохраняется при каждом продлении, пока подписка активна (Boost — $149,25 в год вместо $199, Max — $351 вместо $468). Для помесячной оплаты коды bfcm26 и bfcm26max. Коды опубликованы на официальной странице акции vidIQ.",
+   "until": "2 декабря 2026 г.",
+   "url": "https://vidiq.com/unlock-boost",
+   "text_uk": "Промокоди Чорної п’ятниці: bfcm26-yr (план Boost, річна оплата) і bfcm26max-yr (план Max, річна) — мінус 25% НАВСІГДИ: знижка зберігається при кожному продовженні, доки підписка активна (Boost — $149,25 в рік замість $199, Max — $351 замість $468). Для помісячної оплати коди bfcm26 і bfcm26max. Коди опубліковані на офіційній сторінці акції vidIQ.",
+   "text_en": "Black Friday promo codes: bfcm26-yr (Boost plan, annual payment) and bfcm26max-yr (Max plan, annual) — minus 25% FOREVER: discount remains with each renewal while the subscription is active (Boost — $149,25 per year instead of $199, Max — $351 instead of $468). For monthly payment the codes bfcm26 and bfcm26max. Codes are published on the official vidIQ promotion page."
+  },
+  {
+   "kind": "coupons",
+   "product": "Mistral (Vibe)",
+   "text": "Студенческая цена Pro: $5,99 в месяц вместо $14,99 — подтверждённым студентам вузов, максимум 12 месяцев. Подтверждение — почтой учебного заведения; предложение только для тех, кто раньше не пользовался Vibe (Le Chat). Цена стоит на официальной странице тарифов Mistral.",
+   "url": "https://mistral.ai/pricing",
+   "text_uk": "Студентська ціна Pro: $5,99 в місяць замість $14,99 — підтвердженим студентам вузів, максимум 12 місяців. Підтвердження — поштою навчального закладу; пропозиція тільки для тих, хто раніше не користувався Vibe (Le Chat). Ціна вказана на офіційній сторінці тарифів Mistral.",
+   "text_en": "Student Pro price: $5,99 per month instead of $14,99 — for verified university students, up to 12 months. Verification — with a school email; the offer is only for those who have not previously used Vibe (Le Chat). The price is on the official Mistral pricing page."
+  },
+  {
+   "kind": "coupons",
+   "product": "Perplexity Education",
+   "text": "Education Pro для студентов и преподавателей: полный Perplexity Pro за $10 в месяц вместо $20. Статус подтверждается через SheerID; скидка действует только при оплате на сайте perplexity.ai (не через App Store, Google Play и PayPal). Описание программы — в официальной справке Perplexity.",
+   "url": "https://www.perplexity.ai/help-center/en/articles/12590157-what-is-education-pro",
+   "text_uk": "Education Pro для студентів і викладачів: повний Perplexity Pro за $10 в місяць замість $20. Статус підтверджується через SheerID; знижка діє лише при оплаті на сайті perplexity.ai (не через App Store, Google Play і PayPal). Опис програми — в офіційній довідці Perplexity.",
+   "text_en": "Education Pro for students and faculty: full Perplexity Pro for $10 per month instead of $20. Status is verified through SheerID; the discount applies only when paying on the perplexity.ai website (not via App Store, Google Play, or PayPal). Program description — in the official Perplexity documentation."
+  },
+  {
+   "kind": "coupons",
+   "product": "JetBrains",
+   "text": "Student Pack: все IDE JetBrains (IntelliJ IDEA, PyCharm, WebStorm и остальные) бесплатно студентам и преподавателям, плюс пробный доступ к JetBrains AI. Подтверждение — университетская почта, карта ISIC/ITIC или GitHub Student Pack. Лицензия на год с продлением, только для учёбы, не для коммерческой работы.",
+   "url": "https://www.jetbrains.com/academy/student-pack/",
+   "text_uk": "Student Pack: всі IDE JetBrains (IntelliJ IDEA, PyCharm, WebStorm та інші) безкоштовно студентам і викладачам, плюс пробний доступ до JetBrains AI. Підтвердження — університетська пошта, карта ISIC/ITIC або GitHub Student Pack. Ліцензія на рік з продовженням, лише для навчання, не для комерційної роботи.",
+   "text_en": "Student Pack: all JetBrains IDEs (IntelliJ IDEA, PyCharm, WebStorm and others) free for students and teachers, plus trial access to JetBrains AI. Verification — university email, ISIC/ITIC card or GitHub Student Pack. One-year license with renewal, for study only, not for commercial work."
+  },
+  {
+   "kind": "coupons",
+   "product": "Adobe Creative Cloud",
+   "text": "Студентам и учителям: Creative Cloud Pro (все приложения, включая Firefly) — студенческий тариф 39,99 $ в месяц. Акционная цена 15,99 $ завершилась 27 ноября 2026 года; статус подтверждается при оформлении на adobe.com.",
+   "url": "https://www.adobe.com/creativecloud/buy/students",
+   "text_uk": "Студентам і викладачам: Creative Cloud Pro (усі додатки, включаючи Firefly) — студентський тариф 39,99 $ в місяць. Акційна ціна 15,99 $ завершилась 27 листопада 2026 року; статус підтверджується при оформленні на adobe.com.",
+   "text_en": "Students and teachers: Creative Cloud Pro (all apps, including Firefly) — student rate 39,99 $ per month. Promotional price 15,99 $ ended on 27 November 2026; status is verified during checkout on adobe.com."
+  },
+  {
+   "kind": "coupons",
+   "product": "Canva",
+   "text": "Canva Education: все премиальные возможности Canva Pro бесплатно учителям школ и их ученикам, во всех странах. Регистрация — со школьной почтой и подтверждением статуса учителя; ученики подключаются по приглашению учителя. Для студентов вузов программа не действует.",
+   "url": "https://www.canva.com/education/",
+   "text_uk": "Canva Education: всі преміальні можливості Canva Pro безкоштовно вчителям шкіл і їх учням, у всіх країнах. Реєстрація — зі шкільною поштою та підтвердженням статусу вчителя; учні підключаються за запрошенням вчителя. Для студентів вузів програма не діє.",
+   "text_en": "Canva Education: all premium features of Canva Pro free for school teachers and their students, worldwide. Registration — with school email and teacher status verification; students join via teacher invitation. The program does not apply to university students."
+  },
+  {
+   "kind": "offers",
+   "product": "Manus",
+   "text": "Чёрная пятница: скидки только на старшие тарифы — Pro $100: $90 в месяц или $900 в год; Max $200: $160 в месяц или $1600 в год. Кнопка получения — в аккаунте.",
+   "until": "30 ноября 2026 г.",
+   "url": "https://manus.im",
+   "text_uk": "Чорна п’ятниця: знижки лише на старші тарифи — Pro $100: $90 в місяць або $900 в рік; Max $200: $160 в місяць або $1600 в рік. Кнопка отримання — в акаунті.",
+   "text_en": "Black Friday: discounts only on higher-tier plans — Pro $100: $90 per month or $900 per year; Max $200: $160 per month or $1600 per year. Claim button — in the account."
+  },
+  {
+   "kind": "offers",
+   "product": "Canva",
+   "text": "Чёрная пятница: −50% на первые 3 месяца Canva Pro и Business при помесячной оплате, для новых подписчиков. Дальше — обычная цена.",
+   "until": "4 декабря 2026 г.",
+   "url": "https://www.canva.com/pricing/",
+   "text_uk": "Чорна п’ятниця: −50% на перші 3 місяці Canva Pro і Business при помісячній оплаті, для нових підписників. Далі — звичайна ціна.",
+   "text_en": "Black Friday: −50% on the first 3 months of Canva Pro and Business with monthly payment, for new subscribers. After that — regular price."
+  },
+  {
+   "kind": "coupons",
+   "product": "Lovable",
+   "text": "Студентам вузов: скидка до 50% на план Lovable Pro (обычная цена 25 $/мес). Подтверждение — почтой учебного заведения; детали — на официальной странице тарифов Lovable.",
+   "url": "https://lovable.dev/pricing",
+   "text_uk": "Студентам вузів: знижка до 50% на план Lovable Pro (звичайна ціна 25 $/міс). Підтвердження — поштою навчального закладу; деталі — на офіційній сторінці тарифів Lovable.",
+   "text_en": "University students: discount up to 50% on the Lovable Pro plan (regular price 25 $/month). Verification — by the educational institution’s email; details — on the official Lovable pricing page."
+  },
+  {
+   "kind": "discounts",
+   "product": "Runway",
+   "text": "Runway дарит 30 % скидку на первый год годовых тарифов: Standard $8,40 /мес (вместо $12), Pro $19,60 (вместо $28) и Max $53,20 (вместо $76) — дальше обычные цены.",
+   "url": "https://runway.com/pricing",
+   "text_uk": "Runway дарує 30 % знижку на перший рік річних тарифів: Standard $8,40 /міс (замість $12), Pro $19,60 (замість $28) і Max $53,20 (замість $76) — далі звичайні ціни.",
+   "text_en": "Runway gives a 30 % discount on the first year of annual plans: Standard $8,40 /month (instead of $12), Pro $19,60 (instead of $28) and Max $53,20 (instead of $76) — thereafter regular prices."
   }
  ]
 }

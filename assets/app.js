@@ -25,6 +25,7 @@ const I18N = {
     'desc.prices': 'Все цены по странам', 'desc.offers': 'Акции сервисов',
     'desc.discounts': 'Скидки и распродажи', 'desc.coupons': 'Промокоды и купоны',
     'desc.sales': 'Акции по датам и дедлайнам',
+    'brandHome': 'НейроАфина — на главную', 'navMain': 'Основная навигация', 'qrAlt': 'QR-код сайта НейроАфина', 'athenaAlt': 'Афина', 'allPages': 'Все страницы',
     'desc.news': 'Главное из мира ИИ', 'desc.compare': 'Сравнение моделей',
     'desc.free': 'Бесплатные тарифы и триалы', 'desc.rankings': 'Лучшие под каждую задачу',
     'desc.calendar': 'Даты выхода новых моделей', 'desc.community': 'Оценки и голоса пользователей', 'desc.converter': 'Подписка в вашей валюте',
@@ -196,6 +197,7 @@ const I18N = {
     'desc.prices': 'Усі ціни за країнами', 'desc.offers': 'Акції сервісів',
     'desc.discounts': 'Знижки та розпродажі', 'desc.coupons': 'Промокоди й купони',
     'desc.sales': 'Акції за датами й дедлайнами',
+    'brandHome': 'НейроАфіна — на головну', 'navMain': 'Основна навігація', 'qrAlt': 'QR-код сайту НейроАфіна', 'athenaAlt': 'Афіна', 'allPages': 'Всі сторінки',
     'desc.news': 'Головне зі світу ШІ', 'desc.compare': 'Порівняння моделей',
     'desc.free': 'Безкоштовні тарифи й тріали', 'desc.rankings': 'Найкращі під кожне завдання',
     'desc.calendar': 'Дати виходу нових моделей', 'desc.community': 'Оцінки та голоси користувачів', 'desc.converter': 'Підписка у вашій валюті',
@@ -367,6 +369,7 @@ const I18N = {
     'desc.prices': 'All prices by country', 'desc.offers': 'Service promotions',
     'desc.discounts': 'Discounts & sales', 'desc.coupons': 'Promo codes & coupons',
     'desc.sales': 'Promotions by date & deadline',
+    'brandHome': 'NeuroAthena — home', 'navMain': 'Main navigation', 'qrAlt': 'NeuroAthena website QR code', 'athenaAlt': 'Athena', 'allPages': 'All pages',
     'desc.news': 'Top AI news', 'desc.compare': 'Model comparison',
     'desc.free': 'Free tiers and trial access', 'desc.rankings': 'Best pick for every task',
     'desc.calendar': 'New model release dates', 'desc.community': 'Ratings and votes by users', 'desc.converter': 'Subscriptions in your currency',
@@ -635,6 +638,8 @@ function applyStaticI18n() {
   if (tt) tt.setAttribute('aria-label', t('toTop'));
   const tb = document.getElementById('tellBtn');
   if (tb) tb.setAttribute('aria-label', t('share'));
+  document.querySelectorAll('[data-i18n-aria]').forEach(el => el.setAttribute('aria-label', t(el.dataset.i18nAria)));
+  document.querySelectorAll('[data-i18n-alt]').forEach(el => el.setAttribute('alt', t(el.dataset.i18nAlt)));
   document.querySelectorAll('.lang-switch button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
   buildNav();
   renderAuth();
@@ -1083,6 +1088,7 @@ async function loadJsonFile(path) {
 async function loadOffers() {
   return loadJsonFile('data/offers.json');
 }
+function offerText(item) { if (!item) return ''; if (lang === 'uk') return item.text_uk || item.text || ''; if (lang === 'en') return item.text_en || item.text || ''; return item.text || ''; }
 function offerKind(item) {
   const raw = String(item.type ?? item.kind ?? item.category ?? item.tag ?? '').toLowerCase().trim();
   if (['offer', 'offers', 'акция', 'акции', 'пропозиція', 'пропозиції'].includes(raw)) return 'offers';
@@ -1092,7 +1098,7 @@ function offerKind(item) {
 }
 function offerCard(item) {
   const product = item.product || item.name || item.title || '';
-  const text = item.text || item.description || item.summary || item.details || '';
+  const text = offerText(item) || item.description || item.summary || item.details || '';
   const until = item.until || item.expires || item.ends || item.date || item.validUntil || '';
   const url = item.url || item.link || '';
   return `<article class="offer-card"><h3>${esc(product)}</h3>${text ? `<p>${esc(text)}</p>` : ''}${until ? `<p class="offer-until">${tr('offerUntil', { v: esc(until) })}</p>` : ''}${url && /^https?:\/\//i.test(url) ? `<a class="button official" href="${esc(url)}" target="_blank" rel="noopener">${t('offerOpen')}</a>` : ''}</article>`;
@@ -1576,14 +1582,14 @@ async function initConverter(p) {
 
 /* ---------- Главная ---------- */
 function home() {
-  return `<div class="hero"><section class="hero-panel"><div class="hero-copy"><div class="eyebrow">${t('heroEyebrow')}</div><h1>Нейро<span>Афина</span></h1><p>${t('heroTag')}</p><div class="hero-actions"><a class="button primary" href="#categories">${t('openCatalog')}</a><a class="button" href="#/compare">${t('compareModels')}</a></div></div><div class="hero-medal"><video autoplay muted loop playsinline poster="assets/athena-hero.webp" src="assets/athena-live.mp4" aria-label="Афина"></video></div><div class="hero-clock"><strong id="clock">--:--:--</strong><span id="date"></span></div></section></div>`
+  return `<div class="hero"><section class="hero-panel"><div class="hero-copy"><div class="eyebrow">${t('heroEyebrow')}</div><h1>Нейро<span>Афина</span></h1><p>${t('heroTag')}</p><div class="hero-actions"><a class="button primary" href="#categories">${t('openCatalog')}</a><a class="button" href="#/compare">${t('compareModels')}</a></div></div><div class="hero-medal"><video autoplay muted loop playsinline poster="assets/athena-hero.webp" src="assets/athena-live.mp4" aria-label="${t('athenaAlt')}"></video></div><div class="hero-clock"><strong id="clock">--:--:--</strong><span id="date"></span></div></section></div>`
     + `<div class="container"><div class="status-strip"><div class="rates"><strong>${t('ratesTitle')}</strong><span>USD <strong id="usd">—</strong></span><span>EUR <strong id="eur">—</strong></span><button type="button" class="rate-refresh" id="refreshRates">${t('refreshRates')}</button></div><span class="muted" id="ratesInfo" role="status">${t('ratesLoading')}</span></div>`
     + `<section class="section conv-section" aria-labelledby="convTitle"><div class="section-head"><div><h2 id="convTitle">${t('page.converter')}</h2><p>${t('converterIntro')}</p></div>${collapseBtn('conv')}</div>${collWrapStart('conv')}${converterBlock('home')}</div></section>`
     + `<section class="section" aria-labelledby="searchTitle"><div class="section-head"><div><h2 id="searchTitle">${t('searchTitle')}</h2><p>${t('searchSub')}</p></div>${collapseBtn('search')}</div>${collWrapStart('search')}<div class="search-panel"><form id="modelSearch"><div class="searchbar"><input name="q" aria-label="${t('searchTitle')}" placeholder="${t('searchPlaceholder')}"><button class="button primary" type="submit">${t('findBtn')}</button></div><div class="filter-controls"><label>${t('filterLang')}<select name="language"><option value="">${t('optAny')}</option><option value="ru">${t('optRu')}</option><option value="uk">${t('optUk')}</option></select></label><label>${t('filterFree')}<select name="free"><option value="">${t('optAny')}</option><option value="yes">${t('optFreeYes')}</option></select></label><label>${t('filterPlatform')}<select name="platform"><option value="">${t('optAnyF')}</option><option value="web">${t('optWeb')}</option><option value="windows">Windows</option><option value="android">Android</option><option value="ios">iOS</option></select></label></div></form><div id="searchResults" role="status" aria-live="polite"></div><p class="search-note">${t('searchNote')}</p></div></div></section>`
     + `<section class="section" id="categories"><div class="section-head"><div><div class="eyebrow">${t('catEyebrow')}</div><h2>${t('catTitle')}</h2><p>${t('catSub')}</p></div></div><div class="cards">${categoryCards()}${sectionCards()}</div></section>`
     + `<section class="section" id="favSection">${favSectionHtml()}</section>`
     + `<section class="section"><div class="section-head"><div><div class="eyebrow">${t('weekEyebrow')}</div><h2>${t('weekTitle')}</h2></div></div><div class="editorial"><article class="feature" id="weekModel"><span class="label">${t('featWeek')}</span><h3>${t('featWeekNone')}</h3><p>${t('featWeekText')}</p></article><article class="feature" id="weekTop"><span class="label">${t('featTop')}</span><h3>${t('featTopNone')}</h3><p>${t('featTopText')}</p></article></div></section>`
-    + `<section class="section"><div class="section-head"><div><h2>${t('picksTitle')}</h2><p class="section-sub">${t('picksSub')}</p></div></div><div class="picks-grid" id="homePicks"></div></section><section class="section"><div class="section-head"><div><div class="eyebrow">${t('newEyebrow')}</div><h2>${t('newTitle')}</h2></div></div><div class="three"><article class="empty" id="homePulse"><span class="label">${t('pulseLabel')}</span><h3>${t('pulseTitle')}</h3><p>${t('pulseText')}</p><a href="#/prices">${t('toPrices')}</a></article><article class="empty" id="homeNews"><span class="label">${t('newsLabel')}</span><h3>${t('newsTitle')}</h3><p>${t('newsText')}</p><a href="#/news">${t('toNews')}</a></article><article class="empty" id="homeOffer"><span class="label">${t('offersLabel')}</span><h3>${t('offersTitle')}</h3><p>${t('offersText')}</p><a href="#/offers">${t('toOffers')}</a></article></div></section><section class="section tell-strip"><img class="tell-strip-qr" src="assets/qr-site.png" alt="QR-код сайта НейроАфина"><div class="tell-strip-body"><h2>${t('shareStripTitle')}</h2><p>${t('shareStripText')}</p><div class="tell-strip-links"><a class="tell-net" href="#" data-net="tg">Telegram</a><a class="tell-net" href="#" data-net="wa">WhatsApp</a><a class="tell-net" href="#" data-net="fb">Facebook</a></div></div></section></div>`;
+    + `<section class="section"><div class="section-head"><div><h2>${t('picksTitle')}</h2><p class="section-sub">${t('picksSub')}</p></div></div><div class="picks-grid" id="homePicks"></div></section><section class="section"><div class="section-head"><div><div class="eyebrow">${t('newEyebrow')}</div><h2>${t('newTitle')}</h2></div></div><div class="three"><article class="empty" id="homePulse"><span class="label">${t('pulseLabel')}</span><h3>${t('pulseTitle')}</h3><p>${t('pulseText')}</p><a href="#/prices">${t('toPrices')}</a></article><article class="empty" id="homeNews"><span class="label">${t('newsLabel')}</span><h3>${t('newsTitle')}</h3><p>${t('newsText')}</p><a href="#/news">${t('toNews')}</a></article><article class="empty" id="homeOffer"><span class="label">${t('offersLabel')}</span><h3>${t('offersTitle')}</h3><p>${t('offersText')}</p><a href="#/offers">${t('toOffers')}</a></article></div></section><section class="section tell-strip"><img class="tell-strip-qr" src="assets/qr-site.png" alt="${t('qrAlt')}"><div class="tell-strip-body"><h2>${t('shareStripTitle')}</h2><p>${t('shareStripText')}</p><div class="tell-strip-links"><a class="tell-net" href="#" data-net="tg">Telegram</a><a class="tell-net" href="#" data-net="wa">WhatsApp</a><a class="tell-net" href="#" data-net="fb">Facebook</a></div></div></section></div>`;
 }
 
 const SHARE_U = encodeURIComponent('https://neuroathena.pages.dev'), SHARE_T = encodeURIComponent('НейроАфина — все нейросети, цены и новости');
@@ -1633,7 +1639,7 @@ async function initHome() {
     const items = (data && Array.isArray(data.items)) ? data.items : [];
     const pick = items.find(x => offerKind(x) === 'offers') || items[0];
     if (pick) {
-      const txt = pick.text || pick.description || pick.summary || '';
+      const txt = offerText(pick) || pick.description || pick.summary || '';
       ho.querySelector('p').textContent = ((pick.product || pick.name || '') + (txt ? ' \u2014 ' + txt : '')).slice(0, 180);
       const oName = pick.product || pick.name || '';
       let oLogo = (NEWS_LOGOS[oName] && logos[NEWS_LOGOS[oName]]) || '';
