@@ -1,6 +1,85 @@
 {
   "items": [
     {
+      "date": "2026-11-30T10:43:00.000Z",
+      "title": "Андрей Карпати запустив Claude Code на сім годин: агент написав 45 000 рядків коду, створивши карту США в стилі Civilization, але забув кілька штатів",
+      "text": "Співзасновник OpenAI та дослідник Anthropic Андрей Карпати провів експеримент із автономної розробки, доручивши ШІ-агенту Claude Code створити інтерактивну вебмапу США в стилі стратегії Civilization на основі реальних статистичних даних. За сім годин роботи модель написала близь…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/andrei-karpaty-zapustyv-claude-code-na-sim-hodyn-i-os-shcho-z-tsoho-vyishlo-1796034519",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/37/59/46/21/derived/4e93fcb4179c925692bd869df8f2695f.webp"
+    },
+    {
+      "date": "2026-11-30T08:08:50.000Z",
+      "title": "Тайно записывал свидания для ИИ: в чём ошибся Дон Жуан XXI века",
+      "text": "Менеджер хедж-фонда из Нью-Йорка настолько стремился «оптимизировать» свою личную жизнь, что тайно записывал свои свидания, а затем просил ИИ проанализировать каждый разговор. История мужчины, которого The New York Times называет только по второму имени — Кайл, началась с фотогр…",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/tajno-zapysyval-svydanyya-dlya-yy-v-chyom-oshybsya-don-zhuan-xxi-veka/",
+      "auto": true
+    },
+    {
+      "date": "2026-11-30T07:51:00.000Z",
+      "title": "Український розробник створив Astrolabe Studio — застосунок для керування сеансами Claude Code та візуального рев'ю інтерфейсів",
+      "text": "Богдан Крупко, Java-розробник в Agroprosperis Group, випустив настільний застосунок Astrolabe Studio для Windows, Linux та macOS. Інструмент дає змогу запускати, відстежувати та керувати кількома локальними сеансами Claude Code в одному вікні, замінюючи купу розрізнених термінал…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/astrolabe-studio-1796024118",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/81/06/95/14/derived/c1fe6df3240dc9d62c2e8041c1c6b619.webp"
+    },
+    {
+      "date": "2026-11-30T07:20:00.000Z",
+      "title": "КНДР створила власний ШІ-чатбот «Джерело мудрості»: політика під забороною, а за наслідки відповідає користувач",
+      "text": "Північна Корея продемонструвала свою першу генеративну мовну модель — чатбот під назвою «Система ШІ-сервісів 1.0, Джерело мудрості» (AI Service System 1.0, Fountain of Wisdom). Як повідомляє американський аналітичний центр 38 North, систему презентували на щорічній Національній…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/kndr-stvoryla-vlasnyi-shi-chatbot-dzherelo-mudrosti-1796021746",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/39/35/80/64/derived/f07496111f704f5ae36464c6e3d9e2ab.webp"
+    },
+    {
+      "date": "2026-11-30T06:28:34.000Z",
+      "title": "‘KING’ Shah Rukh Khan at House of Instagram: Storytelling Lessons, Creative Risk-taking, and a New Song Release",
+      "text": "Shah Rukh Khan headlined House of Instagram 2026 in Mumbai on Friday. Ahead of the release of his much-awaited film KING, he joined filmmaker Karan Johar on stage to talk about storytelling, reinvention, his enduring connection with audiences and three decades at the centre of p…",
+      "product": "Meta AI",
+      "url": "https://about.fb.com/news/2026/11/king-shah-rukh-khan-at-house-of-instagram-storytelling-lessons-creative-risk-taking-and-a-new-song-release/",
+      "auto": true,
+      "image": "https://about.fb.com/wp-content/uploads/2026/11/WhatsApp-Image-2026-11-28-at-17.54.56-1.jpeg?fit=1600%2C1066"
+    },
+    {
+      "date": "2026-11-30T05:06:25.000Z",
+      "title": "Конфликт гигантов: Apple и OpenAI обменялись судебными обвинениями на фоне борьбы за рынок гаджетов",
+      "text": "OpenAI утверждает, что Apple препятствует ее аппаратным проектам и ограничивает сотрудничество с поставщиками.",
+      "product": "hi-tech.ua",
+      "url": "https://hi-tech.ua/konflikt-gigantov-apple-i-openai-obmenyalis-sudebnymi-obvineniyami-na-fone-borby-za-rynok-gadzhetov/",
+      "auto": true,
+      "image": "https://hi-tech.ua/wp-content/uploads/2026/11/4ae8ea7c70629818498c2a786a3dd12a-300x169.webp"
+    },
+    {
+      "date": "2026-11-29T19:38:33.000Z",
+      "title": "v2.4.3",
+      "text": "Highlights Automations in Desktop : Open Automations from the sidebar or Home to view scheduled and event-driven automations across your servers, see which session each one wakes, and pause, resume, or delete them. ( #66393 , #66899 ) 11 New Themes and Contrast Calibration : Des…",
+      "product": "OpenCode",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.3",
+      "auto": true
+    },
+    {
+      "date": "2026-11-29T11:37:00.000Z",
+      "title": "Інженерка Google заробляє понад $400 000 на рік, проєктуючи електроніку для смартфонів і датацентрів. Чому AI робить цю професію ще цікавішою",
+      "text": "Поки штучний інтелект змінює роботу програмістів і автоматизує написання коду, зростає значення фахівців, які створюють апаратну частину технологій. Електроінженерка Google Ніхіла Потхукуті заробляє понад $400 000 на рік і вважає, що розвиток AI відкриває для її професії нові мо…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/google-1795952055",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/44/79/71/54/derived/c7d0254cc8d46ad9d72a3b9f45a40ffd.webp"
+    },
+    {
+      "date": "2026-11-29T09:58:00.000Z",
+      "title": "НРК полку «Лава» проїхав понад 90% маршруту під керуванням ШІ. Це перший такий експеримент у бойових умовах",
+      "text": "Полк безпілотних систем «Лава» 2-го корпусу Нацгвардії «Хартія» випробував наземний роботизований комплекс, який самостійно подолав понад 90% маршруту завдяки штучному інтелекту. Експеримент провели під час логістичної місії на реальних позиціях.",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/lava-1795945883",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/19/37/45/09/derived/f870e0da7c36fd1e724f64cca3c39545.webp"
+    },
+    {
       "date": "2026-11-29T07:40:31.000Z",
       "title": "Британия создаст истребитель 6-го поколения GCAP с помощью ИИ",
       "text": "Министерство обороны Великобритании планирует использовать агентский искусственный интеллект для проектирования, испытаний и модернизации своего боевого авиационного комплекса следующего поколения. Это предусмотрено Стратегией цифровой инженерии Future Combat Air System (FCAS),…",
@@ -35,24 +114,6 @@
       "image": "https://dev.ua/storage/images/17/38/84/38/derived/f31da6014cdb2d11ce59f5ed723228ba.webp"
     },
     {
-      "date": "2026-11-28T07:36:00.000Z",
-      "title": "Посланець путіна хоче залучати ШІ до підготовки мирної угоди з Україною. Нейромережу пропонує налаштовувати під позицію росії",
-      "text": "Голова російського фонду прямих інвестицій і спеціальний представник президента рф Кирило Дмитрієв розповів, як штучний інтелект може допомагати готувати дипломатичні угоди щодо завершення війни проти України. Серед можливих завдань для нейромережі — пошук формулювань, які краще…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/oleh-1795786617",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/52/64/05/83/derived/a5a1485f6cc0fdc725b1d3375b2f5ac9.webp"
-    },
-    {
-      "date": "2026-11-28T07:03:44.000Z",
-      "title": "ИИ-игрушки под запретом: Штат Нью-Йорк запретил игрушки с ИИ-чатботами на пять лет",
-      "text": "В штате Нью-Йорк ввели пятилетний запрет на продажу детских игрушек с искусственным интеллектом и чатботами.",
-      "product": "hi-tech.ua",
-      "url": "https://hi-tech.ua/ii-igrushki-pod-zapretom-shtat-nyu-jork-zapretil-igrushki-s-ii-chatbotami-na-pyat-let/",
-      "auto": true,
-      "image": "https://hi-tech.ua/wp-content/uploads/2026/11/1a43adfc481c80ac20b997a34cd801b3-300x169.webp"
-    },
-    {
       "date": "2026-11-27T21:47:32.000Z",
       "title": "v0.40.19",
       "text": "What's Changed inkling2: faster short histories, draft proposals and conv snapshots by @dhiltgen in #19881 mlxrunner: compact Engram history buffers by @pdevine in #19913 bump llama-server by @pdevine in #19917 Full Changelog : v0.40.18...v0.40.19-rc0",
@@ -67,42 +128,6 @@
       "product": "ITC.ua",
       "url": "https://itc.ua/news/ubisoft-trebuet-ot-razrabotchykov-obyasnyat-pochemu-ony-ne-yspolzuyut-generatyvnyj-yy/",
       "auto": true
-    },
-    {
-      "date": "2026-11-27T13:46:00.000Z",
-      "title": "Історик роками шукав автора малюнків, яким понад 200 років. GPT-6.2 Astra знайшла його за 22 хвилини",
-      "text": "Канадський історик Марк Гамфріс вирішив залучити ШІ-модель GPT-6.2 Astra від OpenAI до розгадки таємниці альбому з малюнками, якому вже понад 200 років. Гамфріс роками не міг встановити особу автора, але штучному інтелекту для цього знадобилося лише 22 хвилини. До того ж, ШІ зна…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/shi-rozhadav-istorychnu-zahadku-1795785533",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/59/14/37/81/derived/7e51c7c9411a3cc49aa6a3d6ba970255.webp"
-    },
-    {
-      "date": "2026-11-27T13:05:00.000Z",
-      "title": "Активісти третій день голодують під офісом Anthropic у Сан-Франциско через «рекурсивне самовдосконалення» ШІ та погрожують далі взятися за OpenAI",
-      "text": "Біля штаб-квартири ШІ-компанії Anthropic у Сан-Франциско триває голодування проти технології рекурсивного самовдосконалення штучного інтелекту (RSI). Ініціатор акції Елліот Каллендер тримає протест уже третій день поспіль і заявляє про готовність голодувати понад 40 днів, а наст…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/aktyvisty-tretii-den-holoduiut-pid-ofisom-anthropic-1795783083",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/38/60/04/41/derived/4ad6281ff5ace26b9fa401c7bd03c5bf.webp"
-    },
-    {
-      "date": "2026-11-27T12:57:00.000Z",
-      "title": "CEO LinkedIn розповів, чому ШІ може допомогти «зумерам» працевлаштуватися та дав пораду щодо пошуку роботи в сучасних умовах",
-      "text": "CEO LinkedIn Деніел Шаперо стверджує, що роботодавці схильні вважати молодих кандидатів більш обізнаними в ШІ, ніж їхніх досвідченіших колег. Це може зіграти на користь «зумерів», навіть якщо насправді вони не так добре уміють користуватися штучним інтелектом.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/ceo-linkedin-zumery-1795783214",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/26/29/28/55/derived/745829c24c860818687fe9c372bde12f.webp"
-    },
-    {
-      "date": "2026-11-27T12:49:00.000Z",
-      "title": "«Ми самі сформулювали в працівників відчуття гарантованої затребуваності. Таких гарантій більше немає». СЕО Intellias Віталій Седлер — про найм у епоху ШІ",
-      "text": "СЕО компанії Intellias Віталій Седлер закликає всіх працівників технологічної індустрії поставити собі запитання — чи будуть його компетенції потрібні ринку через три роки?",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/my-sami-sformuliuvaly-v-pratsivnykiv-vidchuttia-harantovanoi-zatrebuvanosti-takykh-harantii-bilshe-nemaie-seo-intellias-vitalii-sedler-pro-naim-u-epokhu-shi-1795783450",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/45/33/48/86/derived/8e27992395e577bdf090f424c128c505.webp"
     },
     {
       "date": "2026-11-27T12:33:00.000Z",
@@ -155,30 +180,6 @@
       "url": "https://ain.ua/2026/11/26/brave1-dataroom-objednaiut-iz-avengers-labs-shhob-navcati-si-viiavliati-i-perexopliuvati-saxedi/",
       "auto": true,
       "image": "https://cdn.ain.ua/ua/articles/2026-11-26/krKzlI7UDa8HhZXnngFiYEntWKdI3AWu7TvOj3SO.webp"
-    },
-    {
-      "date": "2026-11-26T18:44:40.000Z",
-      "title": "GTA 6 на ПК уже показывает до 44 FPS: модерам помогает Claude",
-      "text": "Неофициальные версии для ПК GTA 6, которые энтузиасты собирают из утечке сборки для Xbox Series, уже работают со скоростью 20–30 кадров в секунду, а один игрок сообщил о 44 FPS. Ускорить работу модерам помог Claude — ИИ-ассистент от Anthropic.",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/gta-6-na-pk-uzhe-pokazyvaet-do-44-fps-moderam-pomogaet-claude/",
-      "auto": true
-    },
-    {
-      "date": "2026-11-26T15:11:39.000Z",
-      "title": "Вайбкодинг без кода: Claude создает приложения для Windows и macOS на основе подсказок на естественном языке",
-      "text": "Anthropic представила новую функцию Claude, позволяющую создавать, устанавливать и совместно использовать приложения с помощью подсказок на естественном языке.",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/vajbkodyng-bez-koda-claude-sozdaet-prylozhenyya-dlya-windows-y-macos-na-osnove-podskazok-na-estestvennom-yazyke/",
-      "auto": true
-    },
-    {
-      "date": "2026-11-26T14:51:12.000Z",
-      "title": "«Абсурд»: Амодеи опроверг, что Anthropic хочет передать ИИ контроль над людьми",
-      "text": "Генеральный директор Anthropic Дарио Амодеи отверг обвинения в том, что его компания хочет, чтобы люди передали контроль искусственному интеллекту. В большом посте в X в среду, 25 ноября, он назвал такое предположение абсурдным:",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/amodei-absurd-kontrol-nad-yy/",
-      "auto": true
     },
     {
       "date": "2026-11-26T12:00:00.000Z",
