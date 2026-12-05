@@ -1,13 +1,235 @@
 {
   "items": [
     {
-      "date": "2026-12-04T01:29:34.000Z",
-      "title": "GitHub Copilot server-to-server authentication is now generally available",
-      "text": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… The post GitHub Copilot server-to-server authentication is now generally avail…",
+      "date": "2026-12-05T00:05:19.000Z",
+      "title": "v2.4.5",
+      "text": "Highlights MCP Servers Survive Dropped Connections : When an MCP server drops, its tools stay available and reconnect on the next call, and new sessions start with each server's saved tool list instead of waiting for it to connect. ( #67926 , #67899 ) New Question UI in Desktop…",
+      "product": "OpenCode",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.5",
+      "auto": true
+    },
+    {
+      "date": "2026-12-04T23:15:13.000Z",
+      "title": "v0.40.22-rc0",
+      "text": "llm: give EmbeddingGemma 2 images the reference 280-token budget ( #20 …",
+      "product": "Ollama",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+      "auto": true
+    },
+    {
+      "date": "2026-12-04T23:13:59.000Z",
+      "title": "Billing contact email verification is now available",
+      "text": "Billing email verification is now available as an additional guardrail for organizations and enterprise accounts. It helps confirm access to billing contact email addresses and gives admins visibilit… The post Billing contact email verification is now available appeared first on…",
       "product": "GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available/",
+      "url": "https://blog.github.com/changelog/2026-12-04-billing-contact-emails-need-verification/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-04T22:59:55.000Z",
+      "title": "New GitHub Apps and OAuth apps require expiring user tokens",
+      "text": "Starting January 5, 2027, newly registered GitHub Apps and OAuth apps support only expiring user access tokens. Tokens issued before then aren't affected. The post New GitHub Apps and OAuth apps require expiring user tokens appeared first on The GitHub Blog .",
+      "product": "GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-04-require-expiring-user-tokens-for-new-github-apps-and-oauth-apps-ga-ga/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-04T22:38:42.000Z",
+      "title": "Copilot usage metrics API adds user pull request activity",
+      "text": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how… The post Copilot usage metrics API adds user pull request activity appeared fi…",
+      "product": "GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-04T20:53:47.000Z",
+      "title": "GitHub Copilot in VS Code, November 2026 releases",
+      "text": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026. The post GitHub Copilot in VS Code, November 2026 releases appeared first on The GitHub Blog .",
+      "product": "GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases/",
       "auto": true,
-      "image": "https://blog.github.com/media/changelog/github-copilot-server-to-server-authentication-is-now-generally-available/image-1.png"
+      "image": "https://blog.github.com/media/changelog/github-copilot-in-visual-studio-code-november-2026-releases/inbox-mode-newsletter-image.png"
+    },
+    {
+      "date": "2026-12-04T18:39:43.000Z",
+      "title": "v1.62.0",
+      "text": "No content.",
+      "product": "Goose",
+      "url": "https://github.com/aaif-goose/goose/releases/tag/v1.62.0",
+      "auto": true
+    },
+    {
+      "date": "2026-12-04T18:06:45.000Z",
+      "title": "Repository code coverage view is now in public preview",
+      "text": "GitHub Code Quality now has a Code coverage view for each repository, in public preview. Code coverage measures the percentage of reported source-code lines that your tests execute. In your repositor… The post Repository code coverage view is now in public preview appeared first…",
+      "product": "GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/",
+      "auto": true,
+      "image": "https://blog.github.com/media/changelog/repository-code-coverage-view-is-now-in-public-preview/image-1.png"
+    },
+    {
+      "date": "2026-12-04T16:00:00.000Z",
+      "title": "Expanding AI access for California’s public servants",
+      "text": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "product": "OpenAI",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "auto": true
+    },
+    {
+      "date": "2026-12-04T15:30:06.000Z",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "text": "",
+      "product": "Hugging Face",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "auto": true
+    },
+    {
+      "date": "2026-12-04T15:00:37.000Z",
+      "title": "Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration",
+      "text": "Meta worked with law enforcement to remove over 1.8 million suspected sextortion accounts from our platforms in the last three months. The post Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration appeared first on Meta Newsroom .",
+      "product": "Meta AI",
+      "url": "https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/",
+      "auto": true,
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/Meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration_Header.jpg?fit=1920%2C1080"
+    },
+    {
+      "date": "2026-12-04T14:32:59.000Z",
+      "title": "32-летний Jeep Cherokee получает систему управления на базе ИИ: как старая машина становится умной",
+      "text": "Ютубер интегрировал ИИ в свой 32-летний Jeep Cherokee 1994 года, научив его полностью управлять автомобилем.",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/32-letnyj-jeep-cherokee-poluchaet-systemu-upravlenyya-na-baze-yy-kak-staraya-mashyna-stanovytsya-umnoj/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-04T14:30:00.000Z",
+      "title": "Японський розробник створив навмисно вразливий сайт із 600 млн фейкових записів від ШІ, щоб «отруїти» ринок крадених даних",
+      "text": "Японський веброзробник і митець Соген Ханда запустив навмисно вразливий вебсайт, наповнений 600 млн згенерованих штучним інтелектом персональних записів, щоб знецінити реальні бази даних на чорному ринку. Головна ідея проєкту полягає в тому, щоб наповнити тіньовий ринок величезн…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/yaponskyi-rozrobnyk-stvoryv-navmysno-vrazlyvyi-sait-iz-600-mln-feikovykh-zapysiv-vid-shi-1796391432",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/26/45/90/09/derived/6ad6821fe6ff98551e14b28b48ceec73.webp"
+    },
+    {
+      "date": "2026-12-04T13:29:00.000Z",
+      "title": "В Австралії створили шрифт, який захищає тексти від зчитування ШІ: як це працює",
+      "text": "SANS AI замінює символи прихованими кодами, щоб ускладнити автоматичне збирання текстів для навчання штучного інтелекту.",
+      "product": "AIN.UA",
+      "url": "https://ain.ua/2026/12/04/v-avstraliyi-stvorili-srift-iakii-zaxishhaje-teksti-vid-zcituvannia-si/",
+      "auto": true,
+      "image": "https://cdn.ain.ua/ua/articles/2026-12-04/RsBKuHcDru20Urfx17aT0Zq5Z0rnnl7UK9dltfjM.webp"
+    },
+    {
+      "date": "2026-12-04T12:00:00.000Z",
+      "title": "Get more from the image and video API by running full content pipelines",
+      "text": "Chain image, video, voice, music, sound effects, and lip sync in one API call. Build pipelines in ElevenCreative Flows and run them from your app.",
+      "product": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/image-video-api",
+      "auto": true,
+      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/sws3qo79yfj-api.webp"
+    },
+    {
+      "date": "2026-12-04T12:00:00.000Z",
+      "title": "MatrixCloud builds natural, real-time AI agents for contact centers with ElevenAgents",
+      "text": "MatrixCloud, a South Korean CCaaS provider, uses ElevenAgents to deliver fast, natural, multilingual customer conversations on one platform.",
+      "product": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/matrixcloud-ai-contact-center",
+      "auto": true,
+      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/sffqyrov83-ElevenAgents-contact-center-integrations.webp"
+    },
+    {
+      "date": "2026-12-04T12:00:00.000Z",
+      "title": "AI in fintech: How voice agents handle calls across the customer lifecycle",
+      "text": "Learn how AI in fintech works across onboarding, servicing, growth, and repayment, and how voice agents handle compliance on every call.",
+      "product": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/ai-in-fintech",
+      "auto": true
+    },
+    {
+      "date": "2026-12-04T12:00:00.000Z",
+      "title": "The agentic contact center",
+      "text": "ElevenLabs’ new report, The Agentic Contact Center, shows what changes when AI agents work alongside contact center staff.",
+      "product": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/agentic-contact-center-report",
+      "auto": true,
+      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/m32ws1v43k-16x9-agentic-contact-center-report.webp"
+    },
+    {
+      "date": "2026-12-04T12:00:00.000Z",
+      "title": "ElevenLabs earns Spain’s highest government security certification to support the Spanish public sector",
+      "text": "ElevenLabs is certified at ENS High, Spain's top security level, so Spanish public bodies can now consider ElevenAgents",
+      "product": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/elevenlabs-ens-high-certification-spain",
+      "auto": true,
+      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/mhcsndu8j7r-ENS-High-certified_cover_v2--1-.webp"
+    },
+    {
+      "date": "2026-12-04T10:54:00.000Z",
+      "title": "ШІ-модель Qwen змогла відтворити речення, які людина промовляла лише подумки. Як це працює?",
+      "text": "Модель Qwen2.5-7B перетворила активність мозку на текст. У 44% випадків вона відтворила сказане подумки — дослівно або з помилкою в одному слові.",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/qwen-chytaie-dumky-1796379959",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/13/47/12/12/derived/dbc8fa5d27f2bd12d23fbf35b84a1798.webp"
+    },
+    {
+      "date": "2026-12-04T10:00:25.000Z",
+      "title": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
+      "text": "People using WhatsApp in Europe can already chat with friends and family on other messaging platforms that have chosen to make their apps interoperable with WhatsApp. We call this feature third-party chats, and we built it as part of Meta’s requirements under the Digital Markets…",
+      "product": "Meta AI",
+      "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+      "auto": true,
+      "image": "https://about.fb.com/wp-content/uploads/2022/02/Phone-user.jpg?fit=1920%2C1080"
+    },
+    {
+      "date": "2026-12-04T09:57:29.000Z",
+      "title": "CodeQL 2.27.5/6 improves precision and updates bundled JDK",
+      "text": "CodeQL is the static analysis engine behind GitHub code scanning, which finds and remediates security issues in your code. We've recently released CodeQL 2.27.5 and 2.27.6. CodeQL 2.27.5 brings detec… The post CodeQL 2.27.5/6 improves precision and updates bundled JDK appeared f…",
+      "product": "GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-04-codeql-2-27-5-6-improves-precision-and-updates-bundled-jdk/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-04T09:52:00.000Z",
+      "title": "Prompt injection за межами чату: як AI-пентест виявляє приховані атаки",
+      "text": "Типова ситуація: користувач завантажує в AI-сервіс PDF-документ і просить зробити короткий виклад. Система витягує текст, передає його мовній моделі та отримує відповідь. Проста операція, яку щодня виконують тисячі AI-застосунків.Але всередині документа може міститися інструкція…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/prompt-injection-za-mezhamy-chatu-iak-ai-pentest-vyiavliaie-prykhovani-ataky-1796377461",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/76/63/02/93/derived/271666795f977a1964b7614789dab8bf.webp"
+    },
+    {
+      "date": "2026-12-04T09:29:00.000Z",
+      "title": "В Австралії створили шрифт, який показує людям звичайний текст, а ШІ — набір випадкових символів",
+      "text": "Австралійський університет RMIT розробив шрифт, покликаний захистити тексти авторів від масового збору даних для навчання штучного інтелекту. Секрет шрифту полягає в тому, що за кожною літерою ховається випадковий код. Людина бачить на екрані звичний текст, а бот, який намагаєть…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/shryft-proty-shi-1796369194",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/19/89/90/32/derived/cfeb2921df9bc55bea7e5c0ec49a6cfd.webp"
+    },
+    {
+      "date": "2026-12-04T08:27:00.000Z",
+      "title": "Cloudflare прискорює повний перехід на постквантове шифрування через загрози злому за допомогою ШІ",
+      "text": "Компанія Cloudflare, через інфраструктуру якої проходить значна частина світового інтернет-трафіку, перенесла терміни повного впровадження постквантової криптографії (PQC) із 2029 року на 2027-й. Наступного року сервіс планує замінити традиційні TLS-сертифікати на квантовостійкі…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/cloudflare-pryskoriuie-povnyi-perekhid-na-postkvantove-shyfruvannia-1796372446",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/10/71/99/36/derived/55c8a06bd5726a8cfd01392a25cc3bf0.webp"
+    },
+    {
+      "date": "2026-12-04T05:22:25.000Z",
+      "title": "v0.40.21",
+      "text": "Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available. What's Changed build: add sm120 to cuda woa preset by @sarahwu185 in #20138 llama.cpp: version bump b12973 by @dhiltgen in #20145 docs: document licenses field in show api by @mintlify [bot] in #20125 New Contributors @…",
+      "product": "Ollama",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
+      "auto": true
+    },
+    {
+      "date": "2026-12-04T04:12:50.000Z",
+      "title": "Представлены ИИ-наушники, которые превращают движение губ в текст",
+      "text": "Компания Tacit представила уникальные наушники Tacit Founder Edition, которые распознают беззвучную речь с помощью радиодатчиков и ИИ. Устройство стоит $499, а его продажи должны начаться осенью 2027 года.",
+      "product": "hi-tech.ua",
+      "url": "https://hi-tech.ua/predstavleny-ii-naushniki-kotorye-prevrashhayut-dvizhenie-gub-v-tekst/",
+      "auto": true,
+      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/7d0b5b0fef6ad30de3e6d6db3ad8d12c-300x161.webp"
     },
     {
       "date": "2026-12-04T01:22:45.000Z",
@@ -18,20 +240,11 @@
       "auto": true
     },
     {
-      "date": "2026-12-04T00:30:02.000Z",
-      "title": "Pull request Overview updates for comments and reviews",
-      "text": "You can now update branches, manage the merge queue, and scan comments and reviews more easily on the pull request Overview page. The post Pull request Overview updates for comments and reviews appeared first on The GitHub Blog .",
-      "product": "GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/",
-      "auto": true,
-      "image": "https://blog.github.com/media/changelog/pull-request-overview-page-improvements-nov-16-30-public-preview/pr-overview-1.png"
-    },
-    {
-      "date": "2026-12-04T00:29:06.000Z",
-      "title": "v0.40.21-rc0",
-      "text": "llama.cpp: version bump b12973 ( #20145 )",
-      "product": "Ollama",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21-rc0",
+      "date": "2026-12-04T00:00:00.000Z",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "text": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+      "product": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
       "auto": true
     },
     {
@@ -43,39 +256,6 @@
       "auto": true
     },
     {
-      "date": "2026-12-03T23:47:58.000Z",
-      "title": "Copilot code review: Dependency vulnerability and license compliance scans",
-      "text": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. The post Copilot code review: Dependency vulnerability and license compliance scans appeared first on…",
-      "product": "GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-03T20:26:56.000Z",
-      "title": "Focused issue timeline in public preview",
-      "text": "Catching up on an issue shouldn’t mean scrolling through events or repeatedly selecting Load more to follow the conversation. The post Focused issue timeline in public preview appeared first on The GitHub Blog .",
-      "product": "GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-03-focused-issue-timeline-in-public-preview/",
-      "auto": true,
-      "image": "https://blog.github.com/media/changelog/focused-issue-timeline-in-public-preview/mentioned_in.png"
-    },
-    {
-      "date": "2026-12-03T20:05:47.000Z",
-      "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-      "text": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you c… The post Connect Azure DevOps, Trello, Cypress, and more to Copilot appeared f…",
-      "product": "GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-03T19:31:14.000Z",
-      "title": "v0.40.20-rc3",
-      "text": "server: add molmo3 grounding support ( #20131 )",
-      "product": "Ollama",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc3",
-      "auto": true
-    },
-    {
       "date": "2026-12-03T18:00:00.000Z",
       "title": "Introducing mid-conversation instructions in the Gemini API",
       "text": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
@@ -83,14 +263,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "auto": true,
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp"
-    },
-    {
-      "date": "2026-12-03T17:11:20.000Z",
-      "title": "SHA-256 Git repositories are now in public preview",
-      "text": "Support for Git repositories that use SHA-256 is now available in public preview on github.com and GitHub Enterprise Cloud with data residency, giving you a more secure alternative to SHA-1 for new r… The post SHA-256 Git repositories are now in public preview appeared first on…",
-      "product": "GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-03-sha-256-git-repositories-are-now-in-public-preview/",
-      "auto": true
     },
     {
       "date": "2026-12-03T17:04:54.000Z",
@@ -145,30 +317,12 @@
       "auto": true
     },
     {
-      "date": "2026-12-03T15:45:00.000Z",
-      "title": "Розробника неофіційного ПК-порту GTA 6, ймовірно, заарештували через експлойт у Claude AI на $600 000",
-      "text": "Розробника, який працював над неофіційним портом Grand Theft Auto 6 для ПК, ймовірно, затримала поліція після того, як він скористався вразливістю в ШІ-сервісі Claude. Експлойт нібито давав йому майже необмежений доступ до токенів, через що тепер від нього вимагають відшкодувати…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/gta-6-1796312070",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/10/23/12/85/derived/370d3fb19123555e6bc112fb8055ef2a.webp"
-    },
-    {
       "date": "2026-12-03T15:28:28.000Z",
       "title": "«Copilot никто не любит», но Microsoft снова включает его в Windows 11",
       "text": "Microsoft не отказывается от идеи встроить ИИ прямо в панель задач Windows 11. Ответы Copilot появятся в обновленной поисковой системе, которая должна стать доступна на большем числе компьютеров с выходом обновления Patch Tuesday от 8 декабря. На этот раз функция не будет навязы…",
       "product": "ITC.ua",
       "url": "https://itc.ua/news/copilot-nykto-ne-lyubyt-no-microsoft-snova-vklyuchaet-ego-v-windows-11/",
       "auto": true
-    },
-    {
-      "date": "2026-12-03T14:48:00.000Z",
-      "title": "Китайська компанія, яка допомагала рф у війні, використала чипи Nvidia для навчання ШІ супутникової системи, яку Іран згодом використав проти США",
-      "text": "Американські чипи Nvidia допомогли китайським розробникам навчити штучний інтелект розпізнавати військові об’єкти на супутникових знімках. Згодом один із супутників китайської компанії придбав Іран, який використав його для підготовки ударів по військових базах США. До того ж, ц…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/chypy-nvidia-kytaiski-suputnyky-1796308202",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/46/20/29/05/derived/29c88ac7db64ebaac719a965aba9f70e.webp"
     },
     {
       "date": "2026-12-03T14:23:58.000Z",
@@ -214,33 +368,6 @@
       "image": "https://cdn.ain.ua/ua/articles/2026-12-03/qrhnT5TeLHj3vNo1V28vg57ynnbRH082Z1RlMogJ.webp"
     },
     {
-      "date": "2026-12-03T13:37:00.000Z",
-      "title": "Майже 40% дописів у LinkedIn написані ШІ. Дослідники проаналізували понад 10 млн публікацій",
-      "text": "Близько 40% дописів у LinkedIn, опублікованих із травня до жовтня 2026 року, були повністю створені штучним інтелектом. Ще приблизно 5% могли поєднувати текст людини та ШІ. Про це свідчить дослідження компанії GPTZero, яка розробляє інструменти для виявлення ШІ-контенту.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/linkedin-1796304805",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/35/92/89/13/derived/759af28948597f25fca60276a17cd869.webp"
-    },
-    {
-      "date": "2026-12-03T12:51:00.000Z",
-      "title": "ШІ прискорив роботу 77% опитаних фрилансерів, але лише 22% повідомили про зростання заробітку — дослідження Freelancehunt",
-      "text": "77% українських фрилансерів, які користуються штучним інтелектом, відзначають, що він допомагає їм швидше виконувати завдання. Але лише 22% повідомили про зростання заробітку. До того ж, майже половина опитаних помічає, що замовники хочуть платити менше.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/frylans-shi-1796301028",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/37/89/67/58/derived/741eda0ab4277e0889f0edad1ad61224.webp"
-    },
-    {
-      "date": "2026-12-03T12:15:00.000Z",
-      "title": "Українець створив нейромережу DeepHoard для пошуку прізвищ у старих архівах і знайшов понад 2200 родичів за пів року",
-      "text": "Студент та розробник Денис Градов створив і виклав у відкритий доступ на GitHub інструмент DeepHoard — нейромережу, яка шукає потрібні прізвища на відсканованих сторінках рукописних метричних книг 1780–1920-х років. За допомогою власного ШІ-рішення автор проаналізував понад 2,5…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/deephoard-1796298564",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/22/97/71/96/derived/b8ddaca1907be71ec8b55cdcac732644.webp"
-    },
-    {
       "date": "2026-12-03T12:00:09.000Z",
       "title": "Introducing Mistral Crash Dynamics.",
       "text": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
@@ -265,15 +392,6 @@
       "auto": true
     },
     {
-      "date": "2026-12-03T11:40:23.000Z",
-      "title": "Tacit Founder Edition: превращает движения губ в команды для ИИ",
-      "text": "Стартап Tacit анонсировал полноразмерные наушники, которые считывают движения губ, преобразуя беззвучную артикуляцию в текст",
-      "product": "hi-tech.ua",
-      "url": "https://hi-tech.ua/tacit-founder-edition-prevrashhaet-dvizheniya-gub-v-komandy-dlya-ii/",
-      "auto": true,
-      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/1f2d66b0387629a1e9a16b71e2f4f6f0-300x169.webp"
-    },
-    {
       "date": "2026-12-03T10:57:39.000Z",
       "title": "Почему вы всё равно отдадите свою память ИИ? Объяснение техдиректора AMD",
       "text": "Техдиректор AMD Марк Папермастер прогнозирует падение продаж ПК в 2027 году из-за кризиса памяти — и видит в этом выгоду для серверного бизнеса компании.",
@@ -289,40 +407,6 @@
       "url": "https://ain.ua/2026/12/03/openai-google-ta-insi-texnokompaniyi-zaklikali-onoviti-sifruvannia-cerez-rozvitok-si-shho-ce-oznacaje/",
       "auto": true,
       "image": "https://cdn.ain.ua/ua/articles/2026-12-03/zkiT0VSZSecKeDDoWo0bVQYnQHiAHFfQBVHqBSnr.webp"
-    },
-    {
-      "date": "2026-12-03T10:34:00.000Z",
-      "title": "Від невдалої ШІ-співбесіди до власного продукту: український розробник створив платформу NPCRecruiters для адаптивних інтерв’ю замість тесту за сценарієм",
-      "text": "Після втрати роботи Software Engineer Ігор Єнютін мав невдалий досвід співбесіди із ШІ: замість того щоб уточнити, що саме айтівець мав на увазі, система сприйняла його відповідь як недостатню й не пропустила на наступний етап відбору. Тоді Ігор подумав: «Невже ШІ, який сьогодні…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/shi-platforma-npcrecruiters-1796290284",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/13/46/47/10/derived/7bf9adbf5174e875d2798c311c7eb6e3.webp"
-    },
-    {
-      "date": "2026-12-03T10:01:45.000Z",
-      "title": "Великий дырявый китайский файрвол: ИИ менее чем за $1 обнаружил 34 способа обхода",
-      "text": "ИИ CircumVolve обнаружил 47 способов обхода блокировки интернет-трафика в Китае, Иране, Пакистане и Казахстане.",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/velykyj-dyryavyj-kytajskyj-fajrvol-yy-menee-chem-za-1-obnaruzhyl-34-sposoba-obhoda/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-03T09:08:27.000Z",
-      "title": "Каждая вторая новая игра в Steam сделана с ИИ: ноябрь побил рекорд по количеству релизов",
-      "text": "По данным SteamDB, в ноябре 2026 года в Steam вышло 5253 игры. Это самое большое количество релизов за один месяц в истории платформы. Более половины новинок — 2790 игр, или около 53% — имеют пометку об использовании генеративного искусственного интеллекта.",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/kazhdaya-vtoraya-novaya-ygra-v-steam-sdelana-s-yy-noyabr-pobyl-rekord-po-kolychestvu-relyzov/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-03T08:02:51.000Z",
-      "title": "Apple Watch теперь поддерживают полноценный клиент Claude: возможности и ограничения",
-      "text": "Claude теперь доступен на Apple Watch. Пользователи могут общаться с чат-ботом голосом и управлять подключенными инструментами",
-      "product": "hi-tech.ua",
-      "url": "https://hi-tech.ua/apple-watch-teper-podderzhivayut-polnoczennyj-klient-claude-vozmozhnosti-i-ogranicheniya/",
-      "auto": true,
-      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/ffe9830c36ad972c7700c26aae7d1519-300x169.webp"
     },
     {
       "date": "2026-12-03T08:00:00.000Z",
@@ -346,14 +430,6 @@
       "text": "Highlights Custom Model Responses in HTTP Hooks : Plugins using the session.http.request hook can now set event.response to answer model HTTP requests directly, making custom gateways, mocks, and request interception straightforward. ( #67635 ) Pop-Out Settings and Swatch Theme…",
       "product": "OpenCode",
       "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.4",
-      "auto": true
-    },
-    {
-      "date": "2026-12-02T20:00:00.000Z",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "text": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "product": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
       "auto": true
     },
     {
@@ -425,32 +501,6 @@
       "auto": true
     },
     {
-      "date": "2026-12-02T12:00:00.000Z",
-      "title": "Making AI fluent in Cretan",
-      "text": "ElevenLabs and Athena Research Center recorded 100 hours of Cretan speech so voice AI can work for the dialect as well as it does for standard Greek.",
-      "product": "ElevenLabs",
-      "url": "https://elevenlabs.io/blog/cretan-language",
-      "auto": true,
-      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/8hs1jc4lq2l-mandolin_canyon_16x9.webp"
-    },
-    {
-      "date": "2026-12-02T12:00:00.000Z",
-      "title": "NerdWallet now reaches new insurance leads in under a minute with ElevenAgents",
-      "text": "NerdWallet's AI agent on ElevenAgents calls insurance shoppers within a minute of a quote request and hands qualified leads to licensed agents.",
-      "product": "ElevenLabs",
-      "url": "https://elevenlabs.io/blog/nerdwallet",
-      "auto": true,
-      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/6gva4j3u4aa-elevenlabs-x-nerdwallet-cover.webp"
-    },
-    {
-      "date": "2026-12-02T12:00:00.000Z",
-      "title": "What is a grapheme? Definition, examples, and how they work",
-      "text": "Learn what is a grapheme, with examples of digraphs and trigraphs, the grapheme vs phoneme difference, and how text to speech uses them.",
-      "product": "ElevenLabs",
-      "url": "https://elevenlabs.io/blog/what-is-a-grapheme",
-      "auto": true
-    },
-    {
       "date": "2026-12-02T11:30:31.000Z",
       "title": "Anthropic випустила застосунок Claude для Apple Watch із підтримкою голосового спілкування: як він працює",
       "text": "Тепер користувачі можуть спілкуватися з чатботом голосом безпосередньо через годинник. Функція доступна також у безкоштовній версії.",
@@ -458,54 +508,6 @@
       "url": "https://ain.ua/2026/12/02/anthropic-vipustila-zastosunok-claude-dlia-apple-watch-iz-pidtrimkoiu-golosovogo-spilkuvannia-iak-vin-praciuje/",
       "auto": true,
       "image": "https://cdn.ain.ua/ua/articles/2026-12-02/Nziz2OLv28QT8rSzigZlgvI312pktsf6XoZyn0cs.webp"
-    },
-    {
-      "date": "2026-12-02T10:46:44.000Z",
-      "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
-      "text": "",
-      "product": "Mistral / Vibe",
-      "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-02T10:43:32.000Z",
-      "title": "Content authenticity and detection tools for generative AI transparency",
-      "text": "",
-      "product": "Mistral / Vibe",
-      "url": "https://mistral.ai/news/content-authenticity/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-02T08:00:00.000Z",
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "text": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "product": "OpenAI",
-      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "auto": true
-    },
-    {
-      "date": "2026-12-02T05:19:19.000Z",
-      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
-      "text": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
-      "product": "Mistral / Vibe",
-      "url": "https://mistral.ai/news/glm-5-4/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-02T00:00:00.000Z",
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "text": "",
-      "product": "Hugging Face",
-      "url": "https://huggingface.co/blog/voice-code-bench",
-      "auto": true
-    },
-    {
-      "date": "2026-12-01T17:01:46.000Z",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "text": "",
-      "product": "Google DeepMind",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-      "auto": true
     }
   ]
 }
