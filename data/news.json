@@ -1,19 +1,36 @@
 {
   "items": [
     {
+      "date": "2026-12-06T07:53:00.000Z",
+      "title": "Anthropic та OpenAI вийшли зі спільною заявою: слабкі місця в криптографії, що захищає Інтернет, є, але перейматися не варто",
+      "text": "ШІ-компанії Anthropic та OpenAI опубілікували спільну заяву, яка має заспокоїти громадськість.",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/anthropic-ta-openai-vyishly-zi-spilnoiu-zaiavoiu-slabki-mistsia-v-kryptohrafii-shcho-zakhyshchaie-internet-ie-ale-pereimatysia-ne-varto-1796543196",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/12/67/02/08/derived/c6b1c9bf00f28403d6c5a6da1ee420f0.webp"
+    },
+    {
+      "date": "2026-12-05T16:41:42.000Z",
+      "title": "v0.40.22",
+      "text": "What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the referenc…",
+      "product": "Ollama",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+      "auto": true
+    },
+    {
+      "date": "2026-12-05T09:00:00.000Z",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "text": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "product": "OpenAI",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "auto": true
+    },
+    {
       "date": "2026-12-05T00:05:19.000Z",
       "title": "v2.4.5",
       "text": "Highlights MCP Servers Survive Dropped Connections : When an MCP server drops, its tools stay available and reconnect on the next call, and new sessions start with each server's saved tool list instead of waiting for it to connect. ( #67926 , #67899 ) New Question UI in Desktop…",
       "product": "OpenCode",
       "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.5",
-      "auto": true
-    },
-    {
-      "date": "2026-12-04T23:15:13.000Z",
-      "title": "v0.40.22-rc0",
-      "text": "llm: give EmbeddingGemma 2 images the reference 280-token budget ( #20 …",
-      "product": "Ollama",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
       "auto": true
     },
     {
@@ -206,30 +223,12 @@
       "image": "https://dev.ua/storage/images/19/89/90/32/derived/cfeb2921df9bc55bea7e5c0ec49a6cfd.webp"
     },
     {
-      "date": "2026-12-04T08:27:00.000Z",
-      "title": "Cloudflare прискорює повний перехід на постквантове шифрування через загрози злому за допомогою ШІ",
-      "text": "Компанія Cloudflare, через інфраструктуру якої проходить значна частина світового інтернет-трафіку, перенесла терміни повного впровадження постквантової криптографії (PQC) із 2029 року на 2027-й. Наступного року сервіс планує замінити традиційні TLS-сертифікати на квантовостійкі…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/cloudflare-pryskoriuie-povnyi-perekhid-na-postkvantove-shyfruvannia-1796372446",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/10/71/99/36/derived/55c8a06bd5726a8cfd01392a25cc3bf0.webp"
-    },
-    {
       "date": "2026-12-04T05:22:25.000Z",
       "title": "v0.40.21",
       "text": "Qwen4-35B-A3B Alibaba's new Qwen4-35B-A3B is now available. What's Changed build: add sm120 to cuda woa preset by @sarahwu185 in #20138 llama.cpp: version bump b12973 by @dhiltgen in #20145 docs: document licenses field in show api by @mintlify [bot] in #20125 New Contributors @…",
       "product": "Ollama",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.21",
       "auto": true
-    },
-    {
-      "date": "2026-12-04T04:12:50.000Z",
-      "title": "Представлены ИИ-наушники, которые превращают движение губ в текст",
-      "text": "Компания Tacit представила уникальные наушники Tacit Founder Edition, которые распознают беззвучную речь с помощью радиодатчиков и ИИ. Устройство стоит $499, а его продажи должны начаться осенью 2027 года.",
-      "product": "hi-tech.ua",
-      "url": "https://hi-tech.ua/predstavleny-ii-naushniki-kotorye-prevrashhayut-dvizhenie-gub-v-tekst/",
-      "auto": true,
-      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/7d0b5b0fef6ad30de3e6d6db3ad8d12c-300x161.webp"
     },
     {
       "date": "2026-12-04T01:22:45.000Z",
@@ -263,15 +262,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
       "auto": true,
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp"
-    },
-    {
-      "date": "2026-12-03T17:04:54.000Z",
-      "title": "ИИ-искусствовед: нейросеть от OpenAI раскрыла тайну двухвековой давности",
-      "text": "Новейшая модель ИИ от OpenAI смогла всего за 20 минут идентифицировать автора старинного альбома зарисовок колониальной Канады 1808 года.",
-      "product": "hi-tech.ua",
-      "url": "https://hi-tech.ua/ii-iskusstvoved-nejroset-ot-openai-raskryla-tajnu-dvuhvekovoj-davnosti/",
-      "auto": true,
-      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/5d5f40ad77308a8f74b0736641f06c84-300x169.webp"
     },
     {
       "date": "2026-12-03T17:00:21.000Z",
@@ -392,14 +382,6 @@
       "auto": true
     },
     {
-      "date": "2026-12-03T10:57:39.000Z",
-      "title": "Почему вы всё равно отдадите свою память ИИ? Объяснение техдиректора AMD",
-      "text": "Техдиректор AMD Марк Папермастер прогнозирует падение продаж ПК в 2027 году из-за кризиса памяти — и видит в этом выгоду для серверного бизнеса компании.",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/pochemu-vy-vsyo-ravno-otdadyte-svoyu-pamyat-yy-obyasnenye-tehdyrektora-amd/",
-      "auto": true
-    },
-    {
       "date": "2026-12-03T10:38:09.000Z",
       "title": "OpenAI, Google та інші технокомпанії закликали оновити шифрування через розвиток ШІ: що це означає",
       "text": "Шифрування робить дані нечитабельними для сторонніх. Воно лежить в основі захисту банківських переказів, повідомлень, дипломатичного листування та іншої приватної інформації. Це потрібно для організацій, які володіють цінними даними.",
@@ -430,14 +412,6 @@
       "text": "Highlights Custom Model Responses in HTTP Hooks : Plugins using the session.http.request hook can now set event.response to answer model HTTP requests directly, making custom gateways, mocks, and request interception straightforward. ( #67635 ) Pop-Out Settings and Swatch Theme…",
       "product": "OpenCode",
       "url": "https://github.com/anomalyco/opencode/releases/tag/v2.4.4",
-      "auto": true
-    },
-    {
-      "date": "2026-12-02T20:00:00.000Z",
-      "title": "The demand for frontier intelligence",
-      "text": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "product": "OpenAI",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
       "auto": true
     },
     {
@@ -508,6 +482,30 @@
       "url": "https://ain.ua/2026/12/02/anthropic-vipustila-zastosunok-claude-dlia-apple-watch-iz-pidtrimkoiu-golosovogo-spilkuvannia-iak-vin-praciuje/",
       "auto": true,
       "image": "https://cdn.ain.ua/ua/articles/2026-12-02/Nziz2OLv28QT8rSzigZlgvI312pktsf6XoZyn0cs.webp"
+    },
+    {
+      "date": "2026-12-02T10:46:44.000Z",
+      "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+      "text": "",
+      "product": "Mistral / Vibe",
+      "url": "https://mistral.ai/news/keyrings-textorca-watermark/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-02T10:43:32.000Z",
+      "title": "Content authenticity and detection tools for generative AI transparency",
+      "text": "",
+      "product": "Mistral / Vibe",
+      "url": "https://mistral.ai/news/content-authenticity/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-02T05:19:19.000Z",
+      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+      "text": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
+      "product": "Mistral / Vibe",
+      "url": "https://mistral.ai/news/glm-5-4/",
+      "auto": true
     }
   ]
 }
