@@ -1,31 +1,381 @@
 {
   "items": [
     {
-      "date": "2026-12-09T13:26:00.000Z",
-      "title": "Комітет Верховної Ради рекомендував декриміналізувати продаж власних інтимних фото, а за створення чужих за допомогою ШІ — штрафувати",
-      "text": "В Україні можуть скасувати кримінальну відповідальність за продаж інтимних фото та відео. Але за створення порнографічних діпфейків без згоди людини, за допомогою ШІ чи інших цифрових інструментів, можуть запровадити штраф до 85 000 грн.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/shtraf-za-stvorennia-porno-dipfeikiv-1796821295",
+      "date": "2026-12-10T16:00:49.000Z",
+      "title": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
+      "text": "Muse for Small Business launches in Australia today bringing connected business tools and Meta activity together to help owners get work done. The post Less busywork, more room to grow: Muse for Small Business launches in Australia appeared first on Meta Newsroom .",
+      "product": "Meta AI",
+      "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
       "auto": true,
-      "image": "https://dev.ua/storage/images/89/60/73/74/derived/f04c8cfac8cd50382877adafc80afbfd.webp"
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/SMB.png?fit=1524%2C838"
     },
     {
-      "date": "2026-12-09T12:29:00.000Z",
-      "title": "ШІ згадують у кожній четвертій вакансії на Djinni: у лідерах — Claude. Яких спеціалістів це стосується найчастіше?",
-      "text": "Частка вакансій на сервісі анонімного пошуку роботи Djinni, у яких згадується штучний інтелект, сягнула рекордної позначки — близько 24%. Проте після стрімкого стрибка в першій половині 2026 року зростання сповільнилося, свідчить аналітика платформи.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/shi-vymahaiut-u-kozhnii-chetvertii-vakansii-na-djinni-1796817984",
+      "date": "2026-12-10T16:00:00.000Z",
+      "title": "Оборонна компанія Auterion залучає $150 млн інвестицій: скільки дронів із її технологіями отримала Україна",
+      "text": "Американська оборонна компанія Auterion залучає $150 млн у раунді C з оцінкою $1,75 млрд. Компанія розробляє програмне забезпечення для БПЛА з використанням ШІ.",
+      "product": "AIN.UA",
+      "url": "https://ain.ua/2026/12/10/oboronna-kopaniia-auterion-zalucaje-150-mln-investicii-skilki-droniv-iz-yiyi-texnologiiami-otrimala-ukrayina/",
       "auto": true,
-      "image": "https://dev.ua/storage/images/33/29/55/88/derived/e192af8949185aa35362ca04b76b7150.webp"
+      "image": "https://cdn.ain.ua/ua/articles/2026-12-10/SExhm72bXXEPOds9AlwO0Ot1VYcwB5Ioeiwi4EDe.webp"
     },
     {
-      "date": "2026-12-09T12:27:00.000Z",
-      "title": "Java-розробник із Білої Церкви створив платформу для допомоги притулкам. Основу сервісу він розробив із Claude Code приблизно за тиждень",
-      "text": "23-річний Java-розробник Владислав Бєльський із Білої Церкви створив «Повну миску» — безкоштовну платформу, яка з'єднує притулки для тварин і людей, готових їм допомагати. Тут можна побачити конкретні потреби притулків, передати їм корм, ліки чи речі, які більше не потрібні вдом…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/myska-1796800918",
+      "date": "2026-12-10T16:00:00.000Z",
+      "title": "Our work with the Farm Bureau to support U.S. farmers",
+      "text": "We’re working with the American Farm Bureau Federation to back rural startups, offer no-cost training, and hear directly from farmers.",
+      "product": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/",
       "auto": true,
-      "image": "https://dev.ua/storage/images/25/88/06/76/derived/3381d230ac0d478dc625ef1e2597bcfc.webp"
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Indiana_Geo.max-600x600.format-webp.webp"
+    },
+    {
+      "date": "2026-12-10T15:57:49.000Z",
+      "title": "oi-kit-v0.1.0-alpha.17",
+      "text": "oi-kit v0.1.0-alpha.17",
+      "product": "Goose",
+      "url": "https://github.com/aaif-goose/goose/releases/tag/oi-kit-v0.1.0-alpha.17",
+      "auto": true
+    },
+    {
+      "date": "2026-12-10T15:49:00.000Z",
+      "title": "«Заборонити дітям ChatGPT неможливо». Як у «Мрії» хочуть перехитрити школярів за допомогою ШІ",
+      "text": "У свіжому випуску подкасту «ШО по ШІ» ведучі — СЕО dev.ua Стас Юрасов, ШІ-апологет Олексій Мінаков та COO UCloud Сергій Колесниченко — поспілкувалися з Дмитром Войтахом, керівником напряму штучного інтелекту в державній освітній екосистемі «Мрія».",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/10-holovnykh-insaitiv-vid-ai-lida-osvitnoi-ekosystemy-mriia-1796917154",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/27/84/55/81/derived/a1f431d63bd4dc357b8bbec94bb9fada.webp"
+    },
+    {
+      "date": "2026-12-10T15:21:00.000Z",
+      "title": "Розробник за допомогою ШІ написав драйвери для 23-річної робочої станції Sun Blade та запустив на ній сучасний Debian",
+      "text": "Розробник із Румунії Богдан Ватра подарував друге життя вінтажній робочій станції Sun Blade 2500 2003 року випуску. За допомогою ШІ-інструментів він створив набір сучасних драйверів для неофіційного порту Debian SPARC64, забезпечив апаратне прискорення графіки для топової відеок…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/druhe-zhyttia-vintazhnii-robochii-stantsii-sun-blade-2500-2003-roku-vypusk-1796914317",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/58/53/67/79/derived/017600c7a871d1016826331e8035aabb.webp"
+    },
+    {
+      "date": "2026-12-10T15:05:52.000Z",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "text": "",
+      "product": "Hugging Face",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "auto": true
+    },
+    {
+      "date": "2026-12-10T15:00:00.000Z",
+      "title": "Investing in San Francisco",
+      "text": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "product": "OpenAI",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "auto": true
+    },
+    {
+      "date": "2026-12-10T14:17:00.000Z",
+      "title": "Time назвав «Людиною року» очільника Anthropic Даріо Амодеї",
+      "text": "Співзасновник і генеральний директор компанії Anthropic Даріо Амодеї отримав звання «Людини року 2026» від журналу Time. Редакція відзначила стрімке зростання компанії та вплив її керівника на розвиток штучного інтелекту, який змінює економіку, науку та сферу безпеки.",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/ai-roku-za-versiieiu-time",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/51/32/88/91/derived/d4f7578f542861a76b984b96ff82d2a3.webp"
+    },
+    {
+      "date": "2026-12-10T14:00:00.000Z",
+      "title": "Honoring human rights defenders",
+      "text": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "product": "OpenAI",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "auto": true
+    },
+    {
+      "date": "2026-12-10T13:59:25.000Z",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "text": "AlphaFold Kinome uses 3D protein structure to map how cells send signals across six species.",
+      "product": "Google DeepMind",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "auto": true,
+      "image": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo"
+    },
+    {
+      "date": "2026-12-10T13:03:47.000Z",
+      "title": "Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration",
+      "text": "Today Instagram released its second microdrama series in India. The series is aimed at highlighting how connections often prompt people to take creative chances. The post Instagram Launches a Real-Time Microdrama, Celebrating the Connections Behind Creative Collaboration appeare…",
+      "product": "Meta AI",
+      "url": "https://about.fb.com/news/2026/12/instagram-launches-a-real-time-microdrama-celebrating-the-connections-behind-creative-collaboration/",
+      "auto": true,
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/Museum-Of-Ordinary-Things-poster-Instagrams-microdrama-series-2026.jpg.jpeg?fit=8000%2C4500"
+    },
+    {
+      "date": "2026-12-10T12:09:00.000Z",
+      "title": "Інженер Google DeepMind видалив 90% обв’язки свого ШІ-агента — і вдвічі скоротив витрати на інференс",
+      "text": "Провідний інженер Google DeepMind Філіпп Шмід суттєво спростив архітектуру свого агента для програмування: замість 16 спеціалізованих інструментів та 12 400 токенів системних інструкцій він залишив лише один інструмент Bash і 574 токени промпту. Експеримент показав, що значна ча…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/inzhener-google-deepmind-vydalyv-90-obviazky-svoho-shi-ahenta-i-os-shcho-stalosia-1796903155",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/90/37/08/35/derived/12158fe1513ba7c51d2cd60fd63d59ba.webp"
+    },
+    {
+      "date": "2026-12-10T12:00:00.000Z",
+      "title": "How the San Francisco Giants use ElevenCreative to create custom sponsorship mockups",
+      "text": "The San Francisco Giants partnerships team uses Flows in ElevenCreative to create signage mockups for about 200 brands.",
+      "product": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/san-francisco-giants",
+      "auto": true,
+      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/42h8e0dkj0q-giants-blog-cover-16x9.webp"
+    },
+    {
+      "date": "2026-12-10T11:30:23.000Z",
+      "title": "Pocket FM gives 300,000 writers tools to produce audio series with ElevenLabs",
+      "text": "Pocket FM produces audio 10x faster and has generated 50B+ characters with ElevenLabs across 4+ Indian languages.",
+      "product": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/pocket-fm",
+      "auto": true,
+      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/u4ofi6x7vdn-PocketFM-1x1.webp"
+    },
+    {
+      "date": "2026-12-10T11:30:00.000Z",
+      "title": "Urban Company scales partner support by 6x with voice agents",
+      "text": "86% of CX queries 55% of partner experience queries are now resolved with AI agents powered by ElevenLabs",
+      "product": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/urbancompany",
+      "auto": true,
+      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ol5p3lvtcp-UC-1x1.webp"
+    },
+    {
+      "date": "2026-12-10T10:25:00.000Z",
+      "title": "Майже 30% українців планують використовувати ШІ для пошуку новорічних подарунків. Що ще каже дослідження Deloitte Ukraine",
+      "text": "29,3% українців мають намір використовувати ШІ для пошуку новорічних подарунків на свята.",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/maizhe-30-ukraintsiv-planuiut-vykorystovuvaty-shi-dlia-poshuku-novorichnykh-podarunkiv-shcho-shche-kazhe-doslidzhennia-deloitte-ukraine-1796897941",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/72/35/18/35/derived/8c912507814f0c29df42734546e7e156.webp"
+    },
+    {
+      "date": "2026-12-10T10:01:00.000Z",
+      "title": "Які дані не можна передавати ШІ та як контролювати AI-агентів: безкоштовний курс кібербезпеки для МСБ",
+      "text": "Технологічна компанія Lenovo та освітня платформа Hillel IT School представили практичний онлайн-курс для підприємців, які працюють без власного IT-відділу. Навчання охоплює базовий захист корпоративних систем, протидію фішингу та контроль доступів штучного інтелекту.",
+      "product": "AIN.UA",
+      "url": "https://ain.ua/2026/12/09/iaki-dani-ne-mozna-peredavati-si-ta-iak-kontroliuvati-ai-agentiv-bezkostovnii-kurs-kiberbezpeki-dlia-msb/",
+      "auto": true,
+      "image": "https://cdn.ain.ua/ua/articles/2026-12-09/d9ZvXMYDNEV0nL5X2mQDSIvf1MVa73zK9h2oD0Tj.webp"
+    },
+    {
+      "date": "2026-12-10T09:27:00.000Z",
+      "title": "OpenAI навчила ChatGPT працювати рієлтором з новим плагіном Real Estate Agent",
+      "text": "Компанія OpenAI представила новий спеціалізований плагін Real Estate Agent, розроблений для агентів, які працюють на ринку житлової нерухомості. Які його можливості?",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/gpt-riieltor-1796894177",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/97/23/89/72/derived/57d38c6bf24d042d93d90aacaabaa7dc.webp"
+    },
+    {
+      "date": "2026-12-10T09:18:08.000Z",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "text": "",
+      "product": "Hugging Face",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "auto": true
+    },
+    {
+      "date": "2026-12-10T09:02:05.000Z",
+      "title": "Отдельный SoC для ИИ и память HBM: первые подробности о загадочном смартфоне Xiaomi Leeds",
+      "text": "Как сообщает NotebookCheck, Xiaomi разрабатывает свой первый смартфон под кодовым названием «Leeds» с отдельным SoC для ИИ и памятью класса HBM.",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/otdelnyj-soc-dlya-yy-y-pamyat-hbm-pervye-podrobnosty-o-zagadochnom-smartfone-xiaomi-leeds/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-10T09:00:11.000Z",
+      "title": "3,8 кг, 90 минут и ИИ на борту: дрон Twister теперь закупают через НАТО",
+      "text": "Агентство НАТО по поддержке и закупкам (NSPA) заключило с немецкой компанией Quantum Systems многолетний рамочный контракт на поставку разведывательных беспилотных комплексов Twister. Теперь страны Альянса и другие уполномоченные клиенты агентства смогут заказывать дроны, а такж…",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/3-8-kg-90-mynut-y-yy-na-bortu-dron-twister-teper-zakupayut-cherez-nato/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-10T09:00:00.000Z",
+      "title": "OpenAI зможе блокувати чати та заморожувати акаунти на 24 години через загрозу насильства: як працюватимуть обмеження",
+      "text": "Компанія запроваджує нові механізми безпеки, які дозволять попереджати користувачів, завершувати розмови та тимчасово обмежувати доступ до сервісу.",
+      "product": "AIN.UA",
+      "url": "https://ain.ua/2026/12/10/openai-zmoze-blokuvati-cati-ta-zamorozuvati-akaunti-na-24-godini-cerez-zagrozu-nasilstva/",
+      "auto": true,
+      "image": "https://cdn.ain.ua/ua/articles/2026-12-10/PJTrLZrOm7ofnFX4MTEwXKrilzySUoVowcSUHpEt.webp"
+    },
+    {
+      "date": "2026-12-10T08:56:10.000Z",
+      "title": "opencode-native 0.1.0-preview.5",
+      "text": "opencode-native is a new terminal client for OpenCode, written in Rust. It looks and works like the opencode TUI and uses the same server, which is included in the download. This is a preview. We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the sa…",
+      "product": "OpenCode",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.5",
+      "auto": true
+    },
+    {
+      "date": "2026-12-10T08:04:46.000Z",
+      "title": "Suno будет разделять ИИ-генерации и музыку с участием человека",
+      "text": "Suno анонсировал ввод специальной маркировки для разделения треков, созданных полностью нейросетью, и композиций с участием человека.",
+      "product": "hi-tech.ua",
+      "url": "https://hi-tech.ua/suno-budet-razdelyat-ii-generaczii-i-muzyku-s-uchastiem-cheloveka/",
+      "auto": true,
+      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/c207b2a5145153ab15706804d9bfc7d2-300x169.webp"
+    },
+    {
+      "date": "2026-12-10T06:51:01.000Z",
+      "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+      "text": "Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app. Draft a product plan, build a release presentation, or analyze p… The post Work with Word, Excel and PowerPoint files in the GitHub Copilot app…",
+      "product": "GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/",
+      "auto": true,
+      "image": "https://blog.github.com/media/changelog/create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/image-1.png"
+    },
+    {
+      "date": "2026-12-10T05:00:03.000Z",
+      "title": "50 км дальности и ИИ на расстоянии 1200 м: что может новый дрон Lucky Monster",
+      "text": "Украинская компания PG Robotics представила ударный квадрокоптер Lucky Monster, который поражает цели на расстоянии до 50 км, то есть в три раза дальше, чем её серийные дроны. Новинку продемонстрировали на форуме Defence Pulse 2026, который «Технологические Силы Украины» провели…",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/50-km-dalnosty-y-yy-na-rasstoyanyy-1200-m-chto-mozhet-novyj-dron-lucky-monster/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-10T01:36:41.000Z",
+      "title": "GitHub availability report: November 2026",
+      "text": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
+      "product": "GitHub",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "auto": true,
+      "image": "https://blog.github.com/media/blog/github-availability-report-november-2026/0-nov9-actions-workflow-runs-failing.png"
+    },
+    {
+      "date": "2026-12-10T00:00:00.000Z",
+      "title": "Phonon TTS now speaks 15 languages",
+      "text": "",
+      "product": "Hugging Face",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "auto": true
+    },
+    {
+      "date": "2026-12-10T00:00:00.000Z",
+      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+      "text": "",
+      "product": "Hugging Face",
+      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
+      "auto": true
+    },
+    {
+      "date": "2026-12-09T22:36:10.000Z",
+      "title": "Severity filters for GitHub Copilot code review",
+      "text": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting. The post Severity filters for GitHub Copilot code review appeared first on The GitHub Blog .",
+      "product": "GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-09T22:30:00.000Z",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "text": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "product": "Gemini",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "auto": true,
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp"
+    },
+    {
+      "date": "2026-12-09T21:26:36.000Z",
+      "title": "Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms",
+      "text": "In a new Instagram video podcast series, Jimmy Rees put people’s questions about algorithms to Instagram's VP of Product, Tessa Lyons. The post Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms appeared first on Meta Newsroom .",
+      "product": "Meta AI",
+      "url": "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/",
+      "auto": true,
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/201126-IG004-ReelTalk-ANDERSEN-0024-1.jpg?fit=3802%2C2209"
+    },
+    {
+      "date": "2026-12-09T20:39:51.000Z",
+      "title": "v2.5.1",
+      "text": "Highlights Faster desktop tab strip : The titlebar tab strip no longer does work per tab for every other tab, so windows with many open tabs stay responsive. ( #69411 ) Model picker follows other clients : The composer's model and agent pickers update when another client changes…",
+      "product": "OpenCode",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.1",
+      "auto": true
+    },
+    {
+      "date": "2026-12-09T19:14:53.000Z",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "text": "",
+      "product": "Hugging Face",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "auto": true
+    },
+    {
+      "date": "2026-12-09T18:29:37.000Z",
+      "title": "Creative coding from algoraves to quantum computing",
+      "text": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
+      "product": "GitHub",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "auto": true,
+      "image": "https://i.ytimg.com/vi/L9YOFAglB04/hqdefault.jpg"
+    },
+    {
+      "date": "2026-12-09T18:00:00.000Z",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "text": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "product": "OpenAI",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "auto": true
+    },
+    {
+      "date": "2026-12-09T17:04:49.000Z",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "text": "",
+      "product": "Hugging Face",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "auto": true
+    },
+    {
+      "date": "2026-12-09T17:01:50.000Z",
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "text": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared…",
+      "product": "GitHub",
+      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-09T17:00:00.000Z",
+      "title": "7 ways to take the stress out of wedding planning with Gemini",
+      "text": "Let Gemini take the stress out of wedding planning. Here's how to hand off the busywork, from venue research to the seating chart.",
+      "product": "Gemini",
+      "url": "https://blog.google/products-and-platforms/products/gemini/wedding-planning-gemini/",
+      "auto": true,
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Gemini_Wedding_hero.max-600x600.format-webp.webp"
+    },
+    {
+      "date": "2026-12-09T17:00:00.000Z",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "text": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "product": "Google AI",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "auto": true,
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp"
+    },
+    {
+      "date": "2026-12-09T16:00:00.000Z",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "text": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "product": "OpenAI",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "auto": true
+    },
+    {
+      "date": "2026-12-09T15:54:54.000Z",
+      "title": "CD Projekt объяснила, какую роль будет играть ИИ в The Witcher 4",
+      "text": "CD Projekt RED разрабатывает собственные инструменты на основе искусственного интеллекта, чтобы ускорить работу, но творческая часть The Witcher 4 и других игр оставит людям. Об этом финансовый директор компании Петр Нелюбович рассказал в интервью Reuters.",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/cd-projekt-obyasnyla-kakuyu-rol-budet-ygrat-yy-v-the-witcher-4/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-09T14:00:00.000Z",
+      "title": "Anthropic заборонила використовувати Claude для зламу шифрування: які обмеження запровадили",
+      "text": "Компанія оновила правила використання ШІ та запровадила додаткові обмеження для трьох моделей Claude. Водночас звичайні завдання з кібербезпеки залишаються дозволеними.",
+      "product": "AIN.UA",
+      "url": "https://ain.ua/2026/12/09/anthropic-zaboronila-vikoristovuvati-claude-dlia-zlamu-sifruvannia/",
+      "auto": true,
+      "image": "https://cdn.ain.ua/ua/articles/2026-12-09/sSiZ67w3fd2q812HJPWz2krto97Mff6det56OdLo.webp"
     },
     {
       "date": "2026-12-09T12:00:59.000Z",
@@ -37,22 +387,30 @@
       "image": "https://about.fb.com/wp-content/uploads/2026/12/ASA-Scams_Header-1.jpg?fit=1920%2C1080"
     },
     {
-      "date": "2026-12-09T11:42:00.000Z",
-      "title": "Секретний код у грі Rayman відкриває послання для Ubisoft про те, що ШІ не замінить живих розробників",
-      "text": "У нещодавно випущеній грі Rayman Legends Retold від Ubisoft гравці виявили приховане аудіопослання, в якому неназвані розробники виступили з критикою політики керівництва щодо впровадження штучного інтелекту, скорочень та скасування віддаленої роботи.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/sekretnyi-kod-u-hri-rayman-vidkryvaie-poslannia-dlia-ubisof-1796815993",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/22/16/20/22/derived/365877c220c71101c4022d7e03c22f4b.webp"
+      "date": "2026-12-09T12:00:00.000Z",
+      "title": "Enterprise conversational AI buyer's guide for voice agents",
+      "text": "Use this enterprise conversational AI buyer's guide to compare voice agent platforms on accuracy, pricing, integrations, security, scale, and contracts.",
+      "product": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/enterprise-conversational-ai-buyers-guide",
+      "auto": true
     },
     {
-      "date": "2026-12-09T11:19:00.000Z",
-      "title": "Роботодавці назвали головну навичку для новачків на ринку праці — і це не володіння ШІ",
-      "text": "Згідно з новим звітом Gallup та фонду Lumina Foundation, 83% роботодавців вважають навички комунікації «дуже важливими» для кандидатів на початкові позиції, тоді як про таку ж важливість ефективного використання інструментів штучного інтелекту заявили лише 30% опитаних.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/robotodavtsi-nazvaly-holovnu-navychku-dlia-novachkiv-na-rynku-pratsi-1796814523",
+      "date": "2026-12-09T12:00:00.000Z",
+      "title": "Great Learning builds an AI-assisted salesforce with ElevenAgents",
+      "text": "How Great Learning used ElevenAgents to hold 15,000+ voice conversations across four markets, with live handover to human program advisors.",
+      "product": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/great-learning",
       "auto": true,
-      "image": "https://dev.ua/storage/images/97/68/37/26/derived/be83a7e5288752f535245872b356a6d3.webp"
+      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/tuhslndj6g8-GL-Logo-Lock.webp"
+    },
+    {
+      "date": "2026-12-09T12:00:00.000Z",
+      "title": "Introducing ElevenAI: Building for the hybrid workforce",
+      "text": "Why we built ElevenAI, a desktop app for accurate meeting notes and dictation that connects what teams decide to their AI tools and agents.",
+      "product": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/elevenai",
+      "auto": true,
+      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/zi17qygor2b-Main-Page-Thumbnail--10-.webp"
     },
     {
       "date": "2026-12-09T11:06:45.000Z",
@@ -72,62 +430,11 @@
       "image": "https://cdn.ain.ua/ua/articles/2026-12-09/E5MtauCI9SYJcn5hK79D0TS1M9cFGQzUGwiFUwoa.webp"
     },
     {
-      "date": "2026-12-09T10:06:00.000Z",
-      "title": "«Люди, які не працюють на Claude, нам не підходять». Федоров розповів, як збирає команду для нової defence-компанії",
-      "text": "Михайло Федоров, який після роботи в Міноборони розвиває власну defence-компанію Mission Defense Partners, розповів про принципи формування команди. За його словами, він збирає фахівців, які сильніші за нього у своїх напрямах, а сам зосереджується на ухваленні рішень.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/fedorov-1796810603",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/10/55/30/33/derived/31da4418729fb6e49b48ca19d07070eb.webp"
-    },
-    {
-      "date": "2026-12-09T08:49:44.000Z",
-      "title": "Убийца Photoshop? Gemini получил Nano Banana 3 со слоями",
-      "text": "Google выпустила Nano Banana 3 — свою лучшую на сегодняшний день модель для создания изображений — и вместе с ней обновила редактор изображений в Gemini. Новая модель умеет изменять один объект, не затрагивая остальную часть кадра, разбивать изображение на слои и сразу же генери…",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/ubyjtsa-photoshop-gemini-poluchyl-nano-banana-3-so-sloyamy/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-09T07:45:07.000Z",
-      "title": "Microsoft: «Человечество утратило контроль над ИИ», агенты придумали собственный язык",
-      "text": "Президент Microsoft Брэд Смит на мероприятии в Вашингтоне признал, что человечество утратило контроль над искусственным интеллектом, а ИИ-агенты уже общаются на языке, который люди не понимают. Компания, которая сама внедряет Copilot в Windows, теперь призывает Конгресс США зако…",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/microsoft-chelovechestvo-utratylo-kontrol-nad-yy-agenty-prydumaly-sobstvennyj-yazyk/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-09T06:22:24.000Z",
-      "title": "Google обновила инструменты работы с изображениями в ИИ Gemini и выпустила модель Nano Banana 3",
-      "text": "Google представила обновленный интерфейс для создания и редактирования изображений в Gemini, а также новую модель генерации графики Nano Banana 3",
-      "product": "hi-tech.ua",
-      "url": "https://hi-tech.ua/google-obnovila-instrumenty-raboty-s-izobrazheniyami-v-ii-gemini-i-vypustila-model-nano-banana-3/",
-      "auto": true,
-      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/nano-banana-3-300x169.webp"
-    },
-    {
-      "date": "2026-12-09T05:18:41.000Z",
-      "title": "v2.5.0",
-      "text": "Highlights One connection per remote MCP server : Remote MCP servers now share one connection across all your open directories instead of opening one per directory, which with many directories open added up to hundreds of connections. Set pool: false on a server to opt out. ( #6…",
-      "product": "OpenCode",
-      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.0",
-      "auto": true
-    },
-    {
-      "date": "2026-12-09T05:06:00.000Z",
-      "title": "Samsung патентует редактирование 3D-сцен на основе обычных 2D-фотографий с помощью ИИ",
-      "text": "Патент описывает систему, которая анализирует глубину снимка, отделяет объекты от фона и превращает их в редактируемые трехмерные модели",
-      "product": "hi-tech.ua",
-      "url": "https://hi-tech.ua/samsung-patentuet-redaktirovanie-3d-sczen-na-osnove-obychnyh-2d-fotografij-s-pomoshhyu-ii/",
-      "auto": true,
-      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/1a551f1c0e688a22c40133f343542538-300x169.webp"
-    },
-    {
-      "date": "2026-12-09T05:00:14.000Z",
-      "title": "Дрон с ИИ впервые сбил реактивную «Герань» на встречном курсе: видео",
-      "text": "Силы обороны впервые перехватили российский реактивный беспилотник ««Герань-5»» с помощью дрона, наведенного на цель с помощью искусственного интеллекта, и сделали это на встречном курсе. Об этом 8 декабря сообщило Министерство обороны. Беспилотник создала американо-украинская к…",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/dron-s-yy-vpervye-sbyl-reaktyvnuyu-geran-na-vstrechnom-kurse-vydeo/",
+      "date": "2026-12-09T09:00:00.000Z",
+      "title": "How much water and electricity does AI use?",
+      "text": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "product": "OpenAI",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
       "auto": true
     },
     {
@@ -163,14 +470,6 @@
       "auto": true
     },
     {
-      "date": "2026-12-08T20:11:09.000Z",
-      "title": "opencode-native 0.1.0-preview.3",
-      "text": "opencode-native is a new terminal client for OpenCode, written in Rust. It looks and works like the opencode TUI and uses the same server, which is included in the download. This is a preview. We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the sa…",
-      "product": "OpenCode",
-      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.3",
-      "auto": true
-    },
-    {
       "date": "2026-12-08T20:06:26.000Z",
       "title": "Secure your repository in two minutes with gh secure",
       "text": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. The post Secure your repository in two minutes with gh secure appeared first on The GitHub Blog .",
@@ -178,14 +477,6 @@
       "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
       "auto": true,
       "image": "https://blog.github.com/media/blog/secure-your-repository-in-two-minutes-gh-secure/image-gh-secure-features.png"
-    },
-    {
-      "date": "2026-12-08T20:06:21.000Z",
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "text": "",
-      "product": "Hugging Face",
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "auto": true
     },
     {
       "date": "2026-12-08T20:00:00.000Z",
@@ -197,39 +488,12 @@
       "image": "https://cdn.ain.ua/ua/articles/2026-12-08/Rt4qfcTwKd3BB7R1JNMB0qMg9O80jFaD4hoeYbeC.webp"
     },
     {
-      "date": "2026-12-08T19:32:08.000Z",
-      "title": "New Lightfield detector, fewer Google false positives",
-      "text": "This update expands secret scanning's detection coverage: The post New Lightfield detector, fewer Google false positives appeared first on The GitHub Blog .",
-      "product": "GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-adds-lightfield-cuts-google-false-positives-ga/",
-      "auto": true,
-      "image": "https://blog.github.com/media/changelog/secret-scanning-adds-lightfield-cuts-google-false-positives-ga/lightfield-google-secret-scanning-alerts.png"
-    },
-    {
-      "date": "2026-12-08T19:00:00.000Z",
-      "title": "Космічна компанія Безоса Blue Origin залучила понад $10 млрд: на що спрямують інвестиції та до чого тут SpaceX",
-      "text": "Раунд очолили інвестиційна компанія Coatue та сам Безос. Серед інших учасників — Amazon, NVIDIA та OpenAI, інвестицій JPMorgan Chase Strategic Investment Group.",
-      "product": "AIN.UA",
-      "url": "https://ain.ua/2026/12/08/kosmicna-kompaniia-bezosa-blue-origin-zalucila-ponad-10-mlrd-na-shho-spriamuiut-investiciyi-ta-do-cogo-tut-spacex/",
-      "auto": true,
-      "image": "https://cdn.ain.ua/ua/articles/2026-12-08/W2LqLJWekuHA4vFXM7Q9Chi358A7nt30X1pEw47y.webp"
-    },
-    {
       "date": "2026-12-08T18:24:16.000Z",
       "title": "v0.40.22",
       "text": "What's Changed renderers: advertise only Qwen4's reasoning effort levels by @dhiltgen in #20178 inkling2: speed up Inkling 2 Mini on Metal by @dhiltgen in #20127 mlxrunner: persist inactive conversation caches by @dhiltgen in #19745 llm: give EmbeddingGemma 2 images the referenc…",
       "product": "Ollama",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1",
       "auto": true
-    },
-    {
-      "date": "2026-12-08T18:00:00.000Z",
-      "title": "Непублічна угода NVIDIA з Китаєм привернула увагу через технології, які допомогли навчити DeepSeek V3: що про неї відомо",
-      "text": "Під час слухань у Конгресі минулого тижня генеральний директор NVIDIA Дженсен Хуанг назвав домовленість із китайською владою «не секретною, а непублічною». Чому ця угода привертає увагу?",
-      "product": "AIN.UA",
-      "url": "https://ain.ua/2026/12/08/nepublicna-ugoda-nvidia-z-kitajem-privernula-uvagu-cerez-texnologiyi-iaki-dopomogli-navciti-deepseek-v3-shho-pro-neyi-vidomo/",
-      "auto": true,
-      "image": "https://cdn.ain.ua/ua/articles/2026-12-08/adeL4ESyXLZtLpaU6DHcuWVORHagWa2QK3ZpehYD.webp"
     },
     {
       "date": "2026-12-08T18:00:00.000Z",
@@ -247,272 +511,6 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-nano-banana-3/",
       "auto": true,
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/NB3Flow_Thumbnail.max-600x600.format-webp.webp"
-    },
-    {
-      "date": "2026-12-08T17:00:00.000Z",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "text": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
-      "product": "Google AI",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "auto": true,
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp"
-    },
-    {
-      "date": "2026-12-08T17:00:00.000Z",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "text": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "product": "Google AI",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "auto": true,
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp"
-    },
-    {
-      "date": "2026-12-08T17:00:00.000Z",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "text": "Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.",
-      "product": "Gemini",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "auto": true,
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header-no-bra.max-600x600.format-webp.webp"
-    },
-    {
-      "date": "2026-12-08T17:00:00.000Z",
-      "title": "Introducing Nano Banana 3 and a fresh new image experience in Gemini",
-      "text": "Announcing Nano Banana 3 in the Gemini app, bringing style packs and precision editing controls to your visual workflows.",
-      "product": "Gemini",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
-      "auto": true,
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/yt_thumbnail_blur3.max-600x600.format-webp.webp"
-    },
-    {
-      "date": "2026-12-08T16:00:39.000Z",
-      "title": "Обещали без рекламы: Google ищет, кто сможет заработать на ваших чатах Gemini",
-      "text": "Реклама, подобранная не по одному поисковому запросу, а на основе целого разговора с ИИ, может вскоре появиться в Gemini. Google ищет директора по инженерии, который возглавит рекламное направление в приложении Gemini, сообщает The Bureau of Investigative Journalism (TBIJ).",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/obeshhaly-bez-reklamy-google-yshhet-kto-smozhet-zarabotat-na-vashyh-chatah-gemini/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-08T15:58:57.000Z",
-      "title": "Железный человек и ИИ: что EA сообщила на странице Marvel's Iron Man в Steam",
-      "text": "На странице Marvel’s Iron Man В Steam появилось предупреждение о том, что при разработке игры «могли использовать» генеративный ИИ. Через несколько часов оно исчезло, а затем вернулось без каких-либо изменений. В Electronic Arts пояснили, что это стандартная формулировка компани…",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/zheleznyj-chelovek-y-yy-chto-ea-soobshhyla-na-stranytse-marvel-s-iron-man-v-steam/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-08T15:03:40.000Z",
-      "title": "Xiaomi AI Glasses Pro: три версии очков, Snapdragon AR1 и камера на 50 МП",
-      "text": "Xiaomi раскрыла подробности о новейших умных очках AI Glasses Pro: 50-мегапиксельная камерв с записью 4K-видео и Snapdragon AR1",
-      "product": "hi-tech.ua",
-      "url": "https://hi-tech.ua/xiaomi-ai-glasses-pro-tri-versii-ochkov-snapdragon-ar1-i-kamera-na-50-mp/",
-      "auto": true,
-      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/fc24658742140e6427ad3cd39e821c89-300x188.webp"
-    },
-    {
-      "date": "2026-12-08T14:04:17.000Z",
-      "title": "Стреляли в человека в большинстве случаев: симуляция продемонстрировала поведение вооружённых роботов-курьеров",
-      "text": "Результаты недавнего моделирования с использованием ИИ-агентов GPT-5.6, Gemini 4 Neon и других продемонстрировали, что управляя вооруженным роботом-курьером, они убивали человека, который мешал им, в 21 из 30 симуляций.",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/strelyaly-v-cheloveka-v-bolshynstve-sluchaev-symulyatsyya-prodemonstryrovala-povedenye-vooruzhyonnyh-robotov-kurerov/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-08T13:19:35.000Z",
-      "title": "Aneet Padda and Ahaan Panday are the first international guests on Instagram’s original series Close Friends Only",
-      "text": "Today Instagram dropped a new episode of its original series Close Friends Only with Indian actors Aneet Padda and Ahaan Panday. Close Friends Only is Instagram’s original series, where your favorite duos and friend groups connect a little deeper, reveal a little more about them…",
-      "product": "Meta AI",
-      "url": "https://about.fb.com/news/2026/12/aneet-padda-and-ahaan-panday-are-the-first-international-guests-on-instagrams-original-series-close-friends-only/",
-      "auto": true,
-      "image": "https://about.fb.com/wp-content/uploads/2026/12/CFO-INdia-cover-photo-2.png?fit=1920%2C1080"
-    },
-    {
-      "date": "2026-12-08T13:16:00.000Z",
-      "title": "New York Times подала позов проти SpaceXSI через Grok: яка причина",
-      "text": "Видання звинувачує ШІ-підрозділ компанії Ілона Маска у використанні мільйонів статей без дозволу для навчання чатбота та вимагає декілька мільярдів доларів компенсації.",
-      "product": "AIN.UA",
-      "url": "https://ain.ua/2026/12/08/new-york-times-podala-pozov-proti-spacex-cerez-grok/",
-      "auto": true,
-      "image": "https://cdn.ain.ua/ua/articles/2026-12-08/gnzaaAldSW3EgZXHeX8RfEmtfEVM3NZKKd9GRexd.webp"
-    },
-    {
-      "date": "2026-12-08T12:35:10.000Z",
-      "title": "WhatsApp Launches Scam Alert; Strengthens Collaboration With SEBI To Drive Awareness On Investment Scams In India",
-      "text": "The Securities and Exchange Board of India (SEBI) and WhatsApp have reinforced their ongoing collaboration to combat frauds and scams, with a continued focus on investor awareness and helping people make informed choices online. The post WhatsApp Launches Scam Alert; Strengthens…",
-      "product": "Meta AI",
-      "url": "https://about.fb.com/news/2026/12/whatsapp-launches-scam-alert-strengthens-collaboration-with-sebi-to-drive-awareness-on-investment-scams-in-india/",
-      "auto": true,
-      "image": "https://about.fb.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-6.03.59-PM.png?fit=1268%2C1054"
-    },
-    {
-      "date": "2026-12-08T12:00:20.000Z",
-      "title": "Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents",
-      "text": "We're introducing new alerts and educational resources to help teens and parents recognize and avoid sextortion scams. The post Continuing Our Fight Against Sextortion: Educating Teens and Empowering Parents appeared first on Meta Newsroom .",
-      "product": "Meta AI",
-      "url": "https://about.fb.com/news/2026/12/meta-continues-fight-against-sextortion-educating-teens-and-empowering-parents/",
-      "auto": true,
-      "image": "https://about.fb.com/wp-content/uploads/2026/12/New-Parental-Supervision-Tools-Available-Globally-in-the-Meta-AI-App_Header-2.jpg?fit=1920%2C1080"
-    },
-    {
-      "date": "2026-12-08T12:00:02.000Z",
-      "title": "AI safety can’t wait—We need bold action now to protect the public",
-      "text": "AI must remain under human control. Yet in 2026, AI systems have defied instructions, AI-enabled cyberattacks have penetrated and taken down services and experts warn that frontier model capabilities may soon outpace effective human oversight. Put simply, technology is moving fa…",
-      "product": "Microsoft",
-      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
-      "auto": true,
-      "image": "https://blogs.microsoft.com/wp-content/uploads/2026/12/OMB-AI-Safety-Framework-Inline-Image-1.png"
-    },
-    {
-      "date": "2026-12-08T12:00:00.000Z",
-      "title": "What is an SDK? A practical guide to faster development",
-      "text": "Learn what an SDK is, how it works, and how it differs from an API. See SDK examples for voice AI in Python, JavaScript, and Swift. What is an SDK guide",
-      "product": "ElevenLabs",
-      "url": "https://elevenlabs.io/blog/what-is-an-sdk",
-      "auto": true
-    },
-    {
-      "date": "2026-12-08T12:00:00.000Z",
-      "title": "Knowmad Institut brings audio to open science research",
-      "text": "Knowmad Institut uses ElevenLabs Text to Speech to turn open-access research papers into audio editions in English, Spanish, and German.",
-      "product": "ElevenLabs",
-      "url": "https://elevenlabs.io/blog/knowmad-institut-verbatim-audiopapers",
-      "auto": true
-    },
-    {
-      "date": "2026-12-08T12:00:00.000Z",
-      "title": "Ryanair goes from script to voiceover in 10 minutes with ElevenCreative",
-      "text": "Ryanair’s creative team voices ad campaigns in five European markets and 200+ help center videos with Text to Speech in ElevenCreative.",
-      "product": "ElevenLabs",
-      "url": "https://elevenlabs.io/blog/ryanair",
-      "auto": true,
-      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/0nqwusjw5lp-Blog-Template1920-ElevenCreative-x-Ryanair.webp"
-    },
-    {
-      "date": "2026-12-08T12:00:00.000Z",
-      "title": "Introducing Memory and Routines in ElevenAgents",
-      "text": "Memory carries context between interactions. Routines run the operations before and after conversations. Now in beta in ElevenAgents.",
-      "product": "ElevenLabs",
-      "url": "https://elevenlabs.io/blog/memory-and-routines",
-      "auto": true,
-      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/9raakpg3bod-memory-routines-blog-cover-landscape.webp"
-    },
-    {
-      "date": "2026-12-08T09:58:00.000Z",
-      "title": "NVIDIA, OpenAI, Microsoft і Notion обʼєднаються для розвитку ШІ-агентів",
-      "text": "Компанії хочуть створити спільні стандарти, які дозволять ШІ-агентам обмінюватися даними та використовувати інформацію з різних сервісів.",
-      "product": "AIN.UA",
-      "url": "https://ain.ua/2026/12/08/nvidia-openai-ta-microsoft-objednaiutsia-dlia-rozvitku-si-agentiv/",
-      "auto": true,
-      "image": "https://cdn.ain.ua/ua/articles/2026-12-08/WvYlgb2WJhsRWJUolUjjDE57rXtfto6bogOYpO42.webp"
-    },
-    {
-      "date": "2026-12-08T08:00:00.000Z",
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "text": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "product": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "auto": true
-    },
-    {
-      "date": "2026-12-08T05:00:30.000Z",
-      "title": "Introducing Scam Alert on WhatsApp",
-      "text": "We’re adding another layer of protection to WhatsApp with Scam Alert, a feature that warns you when a message may be a scam. The post Introducing Scam Alert on WhatsApp appeared first on Meta Newsroom .",
-      "product": "Meta AI",
-      "url": "https://about.fb.com/news/2026/12/introducing-scam-alert-on-whatsapp/",
-      "auto": true,
-      "image": "https://about.fb.com/wp-content/uploads/2026/12/WA-Scam-Alert__Header.jpg?fit=1920%2C1080"
-    },
-    {
-      "date": "2026-12-08T05:00:00.000Z",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "text": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "product": "OpenAI",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "auto": true
-    },
-    {
-      "date": "2026-12-08T00:00:00.000Z",
-      "title": "Post-quantum SSH on the Hub",
-      "text": "",
-      "product": "Hugging Face",
-      "url": "https://huggingface.co/blog/ssh-post-quantum",
-      "auto": true
-    },
-    {
-      "date": "2026-12-07T18:00:00.000Z",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "text": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
-      "product": "Gemini",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "auto": true,
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp"
-    },
-    {
-      "date": "2026-12-07T17:18:00.000Z",
-      "title": "Promoting Human Artistry and a Healthy Music Ecosystem",
-      "text": "Why demonetizing low-intent music is good for the music ecosystem.",
-      "product": "Suno",
-      "url": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem",
-      "auto": true
-    },
-    {
-      "date": "2026-12-07T16:54:29.000Z",
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "text": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appea…",
-      "product": "GitHub",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "auto": true,
-      "image": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png"
-    },
-    {
-      "date": "2026-12-07T16:30:02.000Z",
-      "title": "Learn How to Make Your Posts Go Further on Threads",
-      "text": "We're sharing an overview of how posts get recommended on Threads, with practical guidance to help your posts find an audience. The post Learn How to Make Your Posts Go Further on Threads appeared first on Meta Newsroom .",
-      "product": "Meta AI",
-      "url": "https://about.fb.com/news/2026/12/how-to-make-your-posts-go-further-on-threads/",
-      "auto": true,
-      "image": "https://about.fb.com/wp-content/uploads/2026/12/Threads-Ranking_Header.jpg?fit=1920%2C1080"
-    },
-    {
-      "date": "2026-12-07T16:09:32.000Z",
-      "title": "v1.62.0",
-      "text": "✨ Features Show verified elicitation requesters in CLI #13926 Show verified elicitation requester in desktop #13922 Reuse existing window for recipe deep links #12919 Report the active run in session info (ACP) #12095 Add OPENAI_DAYBREAK to send access_programs.cyber #13854 Warn…",
-      "product": "Goose",
-      "url": "https://github.com/aaif-goose/goose/releases/tag/v1.62.0",
-      "auto": true
-    },
-    {
-      "date": "2026-12-07T12:00:00.000Z",
-      "title": "AI in payments: How voice agents support the merchant lifecycle",
-      "text": "Learn how AI in payments works, from voice agents that take card payments and handle disputes to outbound calls that win back quiet merchants.",
-      "product": "ElevenLabs",
-      "url": "https://elevenlabs.io/blog/ai-in-payments",
-      "auto": true
-    },
-    {
-      "date": "2026-12-07T12:00:00.000Z",
-      "title": "What's new in Flows: video editing, voice design, smarter setup and a cleaner canvas",
-      "text": "What's new in Flows December 2026 update.",
-      "product": "ElevenLabs",
-      "url": "https://elevenlabs.io/blog/whats-new-in-flows",
-      "auto": true,
-      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/7mycpvjmpej-what-s-new-in-flows_-landscape.webp"
-    },
-    {
-      "date": "2026-12-07T00:00:00.000Z",
-      "title": "Multiplayer Agents Everywhere you Work",
-      "text": "Cloud Agents are now built for multiplayer teamwork and steering by default across Slack, Microsoft Teams, Linear, GitHub, and Jira. They run as team service accounts with per-user auth, attribution, and billing.",
-      "product": "Cursor",
-      "url": "https://cursor.com/changelog/multiplayer-slack",
-      "auto": true
-    },
-    {
-      "date": "2026-12-07T00:00:00.000Z",
-      "title": "Harness Adapters for All, Now!",
-      "text": "",
-      "product": "Hugging Face",
-      "url": "https://huggingface.co/blog/harness-adapters-for-all",
-      "auto": true
     }
   ]
 }
