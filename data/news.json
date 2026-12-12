@@ -1,6 +1,82 @@
 {
   "items": [
     {
+      "date": "2026-12-12T09:34:00.000Z",
+      "title": "AI на ринку праці 2027–2032: кого замінять алгоритми, чому падає попит на кодинг і які навички рятують кар'єру",
+      "text": "Всесвітній економічний форум (WEF) опублікував шостий звіт Future of Jobs Report 2027 (підготовлений у грудні 2026 року на основі опитування понад 1500 глобальних роботодавців із 55 країн та 28 індустрій, де сукупно працюють понад 24 млн людей). Головний висновок для техноіндуст…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/ai-na-rynku-pratsi-2027-2032-koho-zaminiat-alhorytmy-chomu-padaie-popyt-na-kodynh-i-iaki-navychky-riatuiut-karieru-1797067345",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/18/41/86/14/derived/3766255ecd6781e032d7258a1f57ff1b.webp"
+    },
+    {
+      "date": "2026-12-12T08:58:00.000Z",
+      "title": "OpenAI випустила GPT-6.3 Astra. Що вона вміє?",
+      "text": "OpenAI представила нову флагманську модель GPT-6.3 Astra. Вона має краще справлятися з програмуванням і інженерними завданнями. Також вона може краще обробляти відео й аудіо, зокрема, розпізнавати інтонації співрозмовника, відстежувати рух об’єктів на відео. Ще вона зможе самост…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/gpt-63-astra-1797063683",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/46/88/44/92/derived/3f7c910da097ffa333ffbabab03c0392.webp"
+    },
+    {
+      "date": "2026-12-12T07:01:52.000Z",
+      "title": "ChatGPT заметил нарушения речи у 60-летнего мужчины во время разговора о настройке ПК",
+      "text": "В Иерусалиме врачи подтвердили у мужчины транзиторную ишемическую атаку после того, как ChatGPT обратил внимание на нарушения речи в обычном диалоге.",
+      "product": "hi-tech.ua",
+      "url": "https://hi-tech.ua/chatgpt-zametil-narusheniya-rechi-u-60-letnego-muzhchiny-vo-vremya-razgovora-o-nastrojke-pk/",
+      "auto": true,
+      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/db97b5620c660e8dc1fae1c677be39cf-300x169.webp"
+    },
+    {
+      "date": "2026-12-12T00:36:06.000Z",
+      "title": "GPT-6.3 Astra in GitHub Copilot",
+      "text": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3 Astra in GitHub Copilot appeared first on The GitHub Blog .",
+      "product": "GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-12T00:11:13.000Z",
+      "title": "Improvements to GitHub Copilot usage reporting",
+      "text": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co… The post Improvements to GitHub Copilot usage reporting appeared first on The…",
+      "product": "GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-11T22:48:24.000Z",
+      "title": "process-daemon v0.6.1",
+      "text": "opencode-pty 0.6.1 (protocol 9) from packages/process-daemon, published to npm as @opencode/pty@0.6.1.",
+      "product": "OpenCode",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/process-daemon-v0.6.1",
+      "auto": true
+    },
+    {
+      "date": "2026-12-11T19:49:29.000Z",
+      "title": "opencode-native 0.1.0-preview.6",
+      "text": "opencode-native is a new terminal client for OpenCode, written in Rust. It looks and works like the opencode TUI and uses the same server, which is included in the download. This is a preview. We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the sa…",
+      "product": "OpenCode",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.6",
+      "auto": true
+    },
+    {
+      "date": "2026-12-11T19:00:00.000Z",
+      "title": "Introducing GPT‑6.3 Astra",
+      "text": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "product": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "auto": true
+    },
+    {
+      "date": "2026-12-11T17:00:00.000Z",
+      "title": "14 of the top Nano Banana trends of 2026",
+      "text": "Now that Nano Banana 3 is here, look back at 14 of the top Nano Banana trends of 2026 — like miniature worlds and travel posters.",
+      "product": "Gemini",
+      "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
+      "auto": true,
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/unnamed_2_ssSgq1S.max-600x600.format-webp.webp"
+    },
+    {
       "date": "2026-12-11T16:04:00.000Z",
       "title": "Anthropic шукає інженера-дослідника у сфері ШІ та кібербезпеки із зарплатою до $71 000 на місяць. Кого готові найняти?",
       "text": "Anthropic шукає фахівця, який допоможе штучному інтелекту опанувати навички кіберзахисту. За таку роботу розробник Claude готовий платити від $500 000 до $850 000 на рік.",
@@ -62,12 +138,29 @@
     },
     {
       "date": "2026-12-11T12:00:00.000Z",
+      "title": "LLM-as-a-judge: How to evaluate AI agents reliably at scale",
+      "text": "Learn how LLM-as-a-judge scores AI agent conversations at scale, from writing rubrics to validating against human reviewers and improving QA iteratively.",
+      "product": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/llm-as-a-judge",
+      "auto": true
+    },
+    {
+      "date": "2026-12-11T12:00:00.000Z",
       "title": "UniCredit clients accept offers tailored by ElevenLabs AI agents more than three times the bank's target",
       "text": "UniCredit's AI agents on ElevenAgents answer client questions in its mobile app, and clients accept their offers over three times as often as planned.",
       "product": "ElevenLabs",
       "url": "https://elevenlabs.io/blog/unicredit",
       "auto": true,
       "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/kw1ln684dc-elevenlabs-x-unicredit-cover.webp"
+    },
+    {
+      "date": "2026-12-11T12:00:00.000Z",
+      "title": "Build with ElevenLabs in Rust, Go, Java, C#, Ruby, and PHP",
+      "text": "The ElevenLabs API's new official SDKs for Rust, Go, Java, C#, Ruby, and PHP, generated from the same OpenAPI spec as the Python and TypeScript SDKs.",
+      "product": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/sdks-rust-go-java-csharp-ruby-php",
+      "auto": true,
+      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/4enqjjc9pwi-new-sdks-16-9.webp"
     },
     {
       "date": "2026-12-11T12:00:00.000Z",
@@ -105,24 +198,6 @@
       "image": "https://dev.ua/storage/images/88/88/42/18/derived/22161854db1c2fa980b0c686183f3808.webp"
     },
     {
-      "date": "2026-12-11T10:16:00.000Z",
-      "title": "AI в рекрутингу: де проходить межа між автоматизацією та витоком персональних даних",
-      "text": "Ще кілька років тому в резюме писали «впевнений користувач Google-пакета». Сьогодні так само звично звучить «вміє працювати з AI». Штучним інтелектом користуються майже всі: маркетологи, фінансисти, розробники і, звісно, ми, рекрутери.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/ai-v-rekrutynhu-de-prokhodyt-mezha-mizh-avtomatyzatsiieiu-ta-vytokom-personalnykh-danykh-1796984108",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/10/96/12/77/derived/f95df2ab4007d0e40fed0da8399dc14e.webp"
-    },
-    {
-      "date": "2026-12-11T09:49:00.000Z",
-      "title": "Понад 5 українських інженерних команд працюють над автономністю НРК. Військові вже випробували НРК із ШІ у бойових умовах",
-      "text": "Українські військові вже випробували на фронті НРК, здатні самостійно долати складні маршрути й оминати перешкоди за допомогою ШІ. Над рішеннями, які дозволять зробити наземні дрони більш автономними, в Україні працюють понад 5 інженерних команд.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/nrk-shi-1796981465",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/10/26/86/00/derived/fb061b7b7cf5a2bc770b90958a0317e5.webp"
-    },
-    {
       "date": "2026-12-11T07:40:00.000Z",
       "title": "Anthropic запустила каталог Explore для обміну ШІ-інструментами Claude: як він працює",
       "text": "Команди зможуть знаходити інструменти, створені колегами за допомогою Claude, користуватися ними або адаптувати під власні потреби.",
@@ -137,6 +212,14 @@
       "text": "Агрегатор DefiLlama запустил трекер квантовой готовности блокчейнов. Он показывает, насколько каждая сеть уязвима перед будущими квантовыми компьютерами и насколько продвинулся её переход на постквантовую криптографию. Запуск совпал с двумя другими новостями: сервис Bitview подс…",
       "product": "ITC.ua",
       "url": "https://itc.ua/news/defillama-bitview-y-google-otreagyrovaly-na-kvantovuyu-ugrozu-dlya-btc/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-11T00:00:00.000Z",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "text": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "product": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
       "auto": true
     },
     {
@@ -231,22 +314,6 @@
       "image": "https://blog.github.com/media/changelog/view-and-remove-organization-access-to-your-npm-packages/image-1.jpg"
     },
     {
-      "date": "2026-12-10T17:56:49.000Z",
-      "title": "GitHub Desktop 4.0: Copilot-assisted and per-account commits",
-      "text": "GitHub Desktop 4.0 is here, with two big changes to how you commit: each account gets its own commit identity, and GitHub Copilot groups your changes into focused commits for you. The post GitHub Desktop 4.0: Copilot-assisted and per-account commits appeared first on The GitHub…",
-      "product": "GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-10-github-desktop-4-0-account-aware-authorship-and-copilot-assisted-commits-ga-ga/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-10T17:42:01.000Z",
-      "title": "Image generation in GitHub Copilot is generally available",
-      "text": "You can describe the image you need in chat and get a file you can use in your project now that this feature is generally available. The post Image generation in GitHub Copilot is generally available appeared first on The GitHub Blog .",
-      "product": "GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-10-image-generation-in-copilot-ga/",
-      "auto": true
-    },
-    {
       "date": "2026-12-10T17:00:00.000Z",
       "title": "Hand off more to-dos with new connected apps in Gemini.",
       "text": "We’ve launched more than 70 connected apps in Gemini to date, making it easier to hand off busywork and get more done. Instead of switching between different apps, you c…",
@@ -327,14 +394,6 @@
       "auto": true
     },
     {
-      "date": "2026-12-10T15:50:35.000Z",
-      "title": "ИИ по одной фотографии лица определяет риск смерти, который упустили из виду врачи",
-      "text": "Обычная фотография, которую делают в приемном отделении больницы, чтобы не перепутать пациентов, может дать врачам гораздо больше информации. Ученые Копенгагенского университета научили искусственный интеллект по одному снимку лица определять, может ли человек умереть в течение…",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/yy-po-odnoj-fotografyy-lytsa-opredelyaet-rysk-smerty-kotoryj-upustyly-yz-vydu-vrachy/",
-      "auto": true
-    },
-    {
       "date": "2026-12-10T15:05:52.000Z",
       "title": "Training the next Olmo with Google Cloud TPUs",
       "text": "",
@@ -386,24 +445,6 @@
     },
     {
       "date": "2026-12-10T12:00:00.000Z",
-      "title": "How Acorn Insurance put an AI agent on the overnight shift in eight weeks",
-      "text": "Acorn Insurance built Alex, an out-of-hours AI agent, in eight weeks. On its first night, it answered 573 calls and resolved 209 without an advisor.",
-      "product": "ElevenLabs",
-      "url": "https://elevenlabs.io/blog/acorn-insurance",
-      "auto": true,
-      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/e561h01exa-acorn-insurance-elevenlabs-cover.webp"
-    },
-    {
-      "date": "2026-12-10T12:00:00.000Z",
-      "title": "ElevenAgents helps Spring Financial give customers a path to building credit, at 58% lower cost per funded account",
-      "text": "Spring Financial uses ElevenAgents to guide customers toward qualifying for loans, cutting cost per funded account by 58% and going live in 45 days.",
-      "product": "ElevenLabs",
-      "url": "https://elevenlabs.io/blog/spring-financial",
-      "auto": true,
-      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/4s3j7abn3ih-elevenlabs-x-spring-financial-cover.webp"
-    },
-    {
-      "date": "2026-12-10T12:00:00.000Z",
       "title": "Additional privacy information for Australian users",
       "text": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
       "product": "OpenAI",
@@ -445,15 +486,6 @@
       "auto": true
     },
     {
-      "date": "2026-12-10T08:04:46.000Z",
-      "title": "Suno будет разделять ИИ-генерации и музыку с участием человека",
-      "text": "Suno анонсировал ввод специальной маркировки для разделения треков, созданных полностью нейросетью, и композиций с участием человека.",
-      "product": "hi-tech.ua",
-      "url": "https://hi-tech.ua/suno-budet-razdelyat-ii-generaczii-i-muzyku-s-uchastiem-cheloveka/",
-      "auto": true,
-      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/c207b2a5145153ab15706804d9bfc7d2-300x169.webp"
-    },
-    {
       "date": "2026-12-10T08:00:00.000Z",
       "title": "Reconstructing molecular structures with AI",
       "text": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
@@ -477,41 +509,6 @@
       "product": "Hugging Face",
       "url": "https://huggingface.co/blog/phonon-15-languages",
       "auto": true
-    },
-    {
-      "date": "2026-12-09T22:30:00.000Z",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "text": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "product": "Gemini",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "auto": true,
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp"
-    },
-    {
-      "date": "2026-12-09T21:26:36.000Z",
-      "title": "Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms",
-      "text": "In a new Instagram video podcast series, Jimmy Rees put people’s questions about algorithms to Instagram's VP of Product, Tessa Lyons. The post Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms appeared first on Meta Newsroom .",
-      "product": "Meta AI",
-      "url": "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/",
-      "auto": true,
-      "image": "https://about.fb.com/wp-content/uploads/2026/12/201126-IG004-ReelTalk-ANDERSEN-0024-1.jpg?fit=3802%2C2209"
-    },
-    {
-      "date": "2026-12-09T20:39:51.000Z",
-      "title": "v2.5.1",
-      "text": "Highlights Faster desktop tab strip : The titlebar tab strip no longer does work per tab for every other tab, so windows with many open tabs stay responsive. ( #69411 ) Model picker follows other clients : The composer's model and agent pickers update when another client changes…",
-      "product": "OpenCode",
-      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.5.1",
-      "auto": true
-    },
-    {
-      "date": "2026-12-09T18:29:37.000Z",
-      "title": "Creative coding from algoraves to quantum computing",
-      "text": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
-      "product": "GitHub",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-      "auto": true,
-      "image": "https://i.ytimg.com/vi/L9YOFAglB04/hqdefault.jpg"
     }
   ]
 }
