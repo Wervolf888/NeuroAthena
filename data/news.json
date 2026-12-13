@@ -1,6 +1,49 @@
 {
   "items": [
     {
+      "date": "2026-12-13T13:31:00.000Z",
+      "title": "Google відкрила доступ до Verify AI API для масової перевірки зображень на використання ШІ й оновила SynthID Detector",
+      "text": "Google оновила SynthID Detector — сервіс, за допомогою якого можна перевірити, чи доклав штучний інтелект руку до створення фото, відео або аудіозапису. Тепер інструмент шукатиме цифрові «паспорти» файлів, які зможуть розповісти більше про їхнє походження. Google Cloud також пов…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/synthid-onovlennia-1797167467",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/20/96/59/86/derived/686cf31ce509821c296e5edf63b4c589.webp"
+    },
+    {
+      "date": "2026-12-13T13:00:52.000Z",
+      "title": "«Кризис уже наступил»: Маск заявил о крахе финансирования дата-центров ИИ",
+      "text": "Илон Маск заявил, что кризис финансирования дата-центров для искусственного интеллекта уже наступил.",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/kryzys-uzhe-nastupyl-mask-zayavyl-o-krahe-fynansyrovanyya-data-tsentrov-yy/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-13T09:39:00.000Z",
+      "title": "«Мені потрібно десь сховатися разом із родиною». Чому працівники Anthropic і OpenAI шукають маєтки за десятки мільйонів доларів?",
+      "text": "Працівники провідних ШІ-компаній, які завдяки буму штучного інтелекту стали мультимільйонерами, дедалі частіше хочуть купувати цілі закриті маєтки, де могли б оселитися кілька поколінь їхніх родин. На придбання такої нерухомості вони готові витрачати $10–20 млн. Однією з причин…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/maietky-vlasnykiv-shi-kompanii-1797152267",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/30/16/63/55/derived/d82ab635867487e486128a17084e3d69.webp"
+    },
+    {
+      "date": "2026-12-13T07:03:51.000Z",
+      "title": "Доверие к ИИ в США снижается: чего опасаются жители страны",
+      "text": "Масштабный опрос Исследовательского центра Pew показал существенный рост негативного отношения граждан США к ИИ.",
+      "product": "hi-tech.ua",
+      "url": "https://hi-tech.ua/doverie-k-ii-v-ssha-snizhaetsya-chego-opasayutsya-zhiteli-strany/",
+      "auto": true,
+      "image": "https://hi-tech.ua/wp-content/uploads/2026/11/9eb49b3999c96cbb8af7255d9bdd0a4c-300x169.webp"
+    },
+    {
+      "date": "2026-12-12T20:14:56.000Z",
+      "title": "Decision models in GitHub Copilot",
+      "text": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog .",
+      "product": "GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "auto": true
+    },
+    {
       "date": "2026-12-12T09:34:00.000Z",
       "title": "AI на ринку праці 2027–2032: кого замінять алгоритми, чому падає попит на кодинг і які навички рятують кар'єру",
       "text": "Всесвітній економічний форум (WEF) опублікував шостий звіт Future of Jobs Report 2027 (підготовлений у грудні 2026 року на основі опитування понад 1500 глобальних роботодавців із 55 країн та 28 індустрій, де сукупно працюють понад 24 млн людей). Головний висновок для техноіндуст…",
@@ -112,15 +155,6 @@
       "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo"
     },
     {
-      "date": "2026-12-11T13:40:00.000Z",
-      "title": "ШІ-агент попередив розробника про можливу промпт-ін’єкцію. Виявилося, що приховані інструкції додала сама платформа GitLab",
-      "text": "Під час роботи з GitLab ШІ-агент попередив розробника про потенційну промпт-ін’єкцію. Проте, як виявилося, сторонні інструкції додала сама платформа GitLab. Вони з’являються навіть у компаній, які використовують GitLab на власних серверах, а не у хмарі GitLab. Штатного способу ї…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/gitlab-prykhovani-instruktsii-1796994068",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/96/79/49/53/derived/c61d0c52ed3c3c7c96d3f3bb44e96d4b.webp"
-    },
-    {
       "date": "2026-12-11T13:00:52.000Z",
       "title": "13,8 кг и 600 м: Китай показал переносной лазер с ИИ для борьбы с дронами",
       "text": "На авиасалоне Airshow China в Чжухае продемонстрировали лазерное оружие для борьбы с дронами, которое один солдат может носить на спине. Устройство весит 13,8 кг, имеет мощность 1,5 кВт и, по заявлениям китайских СМИ, способно повреждать небольшие беспилотники на расстоянии до 6…",
@@ -189,13 +223,12 @@
       "image": "https://cdn.ain.ua/ua/articles/2026-12-11/C61Is8f5hMUJfZqt2uWpyh0LYZUWlg6PTgvvXpzE.webp"
     },
     {
-      "date": "2026-12-11T11:01:00.000Z",
-      "title": "«Наступним кроком стане поява гуманоїдних роботів». Командир 225-го ОШП спрогнозував трансформацію поля бою через ШІ та робототехніку",
-      "text": "Характер сучасної війни стрімко змінюється через масове впровадження повітряних, наземних і морських дронів, а наступним технологічним етапом на полі бою стануть автономні гуманоїдні роботи зі штучним інтелектом. Про це заявив командир 225-го окремого штурмового полку Олег Ширяє…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/nastupnym-krokom-stane-poiava-humanoidnykh-robotiv-komandyr-225-ho-oshp-sprohnozuvav-transformatsiiu-polia-boiu-cherez-shi-ta-robototekhniku",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/88/88/42/18/derived/22161854db1c2fa980b0c686183f3808.webp"
+      "date": "2026-12-11T09:56:15.000Z",
+      "title": "«Немедленно вызывайте скорую»: ChatGPT обнаружил микроинсульт во время разговора о ПК",
+      "text": "60-летний мужчина просил ChatGPT помощи с компьютером, а получил совет немедленно вызвать скорую помощь. Чат-бот заметил, что сообщения звучат бессвязно, и заподозрил неврологическую проблему. В больнице подтвердили микроинсульт, и, по словам врачей, это первый известный случай,…",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/nemedlenno-vyzyvajte-skoruyu-chatgpt-obnaruzhyl-mykroynsult-vo-vremya-razgovora-o-pk/",
+      "auto": true
     },
     {
       "date": "2026-12-11T07:40:00.000Z",
@@ -303,15 +336,6 @@
       "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
       "auto": true,
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Skills_Blog_Thumbnail.max-600x600.format-webp.webp"
-    },
-    {
-      "date": "2026-12-10T17:57:14.000Z",
-      "title": "View and remove organization access to your npm packages",
-      "text": "You can now view and remove organization access from a new Organizations section in your package settings on npmjs.com. This section is available if you maintain an npm package and have access grante… The post View and remove organization access to your npm packages appeared fir…",
-      "product": "GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-10-view-and-remove-organization-access-to-your-npm-packages/",
-      "auto": true,
-      "image": "https://blog.github.com/media/changelog/view-and-remove-organization-access-to-your-npm-packages/image-1.jpg"
     },
     {
       "date": "2026-12-10T17:00:00.000Z",
@@ -483,31 +507,6 @@
       "text": "opencode-native is a new terminal client for OpenCode, written in Rust. It looks and works like the opencode TUI and uses the same server, which is included in the download. This is a preview. We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the sa…",
       "product": "OpenCode",
       "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.5",
-      "auto": true
-    },
-    {
-      "date": "2026-12-10T08:00:00.000Z",
-      "title": "Reconstructing molecular structures with AI",
-      "text": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "product": "OpenAI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "auto": true
-    },
-    {
-      "date": "2026-12-10T01:36:41.000Z",
-      "title": "GitHub availability report: November 2026",
-      "text": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
-      "product": "GitHub",
-      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
-      "auto": true,
-      "image": "https://blog.github.com/media/blog/github-availability-report-november-2026/0-nov9-actions-workflow-runs-failing.png"
-    },
-    {
-      "date": "2026-12-10T00:00:00.000Z",
-      "title": "Phonon TTS now speaks 15 languages",
-      "text": "",
-      "product": "Hugging Face",
-      "url": "https://huggingface.co/blog/phonon-15-languages",
       "auto": true
     }
   ]
