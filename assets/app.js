@@ -24,7 +24,7 @@ const I18N = {
     'desc.local': 'Работа на своём устройстве',
     'desc.prices': 'Все цены по странам', 'desc.offers': 'Акции сервисов',
     'desc.discounts': 'Скидки и распродажи', 'desc.coupons': 'Промокоды и купоны',
-    'desc.sales': 'Акции по датам и дедлайнам',
+    'desc.sales': 'Календарь сезонов распродаж',
     'brandHome': 'НейроАфина — на главную', 'navMain': 'Основная навигация', 'qrAlt': 'QR-код сайта НейроАфина', 'athenaAlt': 'Афина', 'allPages': 'Все страницы',
     'desc.news': 'Главное из мира ИИ', 'desc.compare': 'Сравнение моделей',
     'desc.free': 'Бесплатные тарифы и триалы', 'desc.rankings': 'Лучшие под каждую задачу',
@@ -118,7 +118,7 @@ const I18N = {
     'foundCount': 'Найдено моделей: {n}',
     'noModelsFound': 'По этим фильтрам ничего не найдено.',
     'offersIntro': 'Предложения из файла куратора — продукт, суть, срок и ссылка на официальный источник.',
-    'salesIntro': 'Когда у нейросервисов настоящие распродажи: что идёт прямо сейчас и какие сезоны скидок впереди.', 'salesNow': 'Идёт сейчас', 'salesSeasons': 'Сезоны распродаж', 'salesNote': 'Конкретные предложения живут в разделах «Акции», «Скидки» и «Купоны» — здесь собраны только сроки.', 'salesLive': 'Идёт сейчас', 'salesSoon': 'Скоро', 'salesDone': 'Завершено', 'salesS1Name': 'Black Friday у ElevenLabs', 'salesS1Desc': '−55% на годовые планы ElevenLabs: Creator — $99 за первый год.', 'salesS2Name': 'Чёрная пятница', 'salesS2Desc': 'Главный день распродаж года: скидки у большинства сервисов — смотреть разделы «Акции» и «Скидки».', 'salesS3Name': 'Киберпонедельник', 'salesS3Desc': 'День скидок на цифровые товары и подписки.', 'salesS4Name': 'Рождественские и новогодние распродажи', 'salesS4Desc': 'Праздничное окно скидок у большинства сервисов.', 'pricesCurLabel': 'Валюта пересчёта цен',
+    'salesIntro': 'Следите за лучшими периодами скидок', 'salesSeasons': 'Сезоны распродаж', 'salesNote': 'Конкретные предложения находятся в разделах «Акции», «Скидки» и «Купоны» — здесь только даты сезонов.', 'salesLive': 'Идёт сейчас', 'salesSoon': 'Скоро', 'salesDone': 'Завершено', 'salesS2Name': 'Чёрная пятница', 'salesS2Desc': 'Главный день распродаж года: скидки у большинства сервисов — смотреть разделы «Акции» и «Скидки».', 'salesS3Name': 'Киберпонедельник', 'salesS3Desc': 'День скидок на цифровые товары и подписки.', 'salesS4Name': 'Рождественские и новогодние распродажи', 'salesS4Desc': 'Праздничное окно скидок у большинства сервисов.', 'pricesCurLabel': 'Валюта пересчёта цен',
     'offersEmpty': 'Сейчас здесь пусто. Предложения обновляются каждый день.',
     'offersLoading': 'Загружаем предложения…',
     'offersLoadFail': 'Не удалось загрузить предложения. Попробуйте позже.',
@@ -196,7 +196,7 @@ const I18N = {
     'desc.local': 'Робота на власному пристрої',
     'desc.prices': 'Усі ціни за країнами', 'desc.offers': 'Акції сервісів',
     'desc.discounts': 'Знижки та розпродажі', 'desc.coupons': 'Промокоди й купони',
-    'desc.sales': 'Акції за датами й дедлайнами',
+    'desc.sales': 'Календар сезонів розпродажів',
     'brandHome': 'НейроАфіна — на головну', 'navMain': 'Основна навігація', 'qrAlt': 'QR-код сайту НейроАфіна', 'athenaAlt': 'Афіна', 'allPages': 'Всі сторінки',
     'desc.news': 'Головне зі світу ШІ', 'desc.compare': 'Порівняння моделей',
     'desc.free': 'Безкоштовні тарифи й тріали', 'desc.rankings': 'Найкращі під кожне завдання',
@@ -290,7 +290,7 @@ const I18N = {
     'foundCount': 'Знайдено моделей: {n}',
     'noModelsFound': 'За цими фільтрами нічого не знайдено.',
     'offersIntro': 'Пропозиції з файлу куратора — продукт, суть, термін і посилання на офіційне джерело.',
-    'salesIntro': 'Коли в нейросервісів справжні розпродажі: що триває просто зараз і які сезони знижок попереду.', 'salesNow': 'Триває зараз', 'salesSeasons': 'Сезони розпродажів', 'salesNote': 'Конкретні пропозиції живуть у розділах «Акції», «Знижки» та «Купони» — тут зібрані лише строки.', 'salesLive': 'Триває зараз', 'salesSoon': 'Незабаром', 'salesDone': 'Завершено', 'salesS1Name': 'Black Friday в ElevenLabs', 'salesS1Desc': '−55% на річні плани ElevenLabs: Creator — $99 за перший рік.', 'salesS2Name': 'Чорна п’ятниця', 'salesS2Desc': 'Головний день розпродажів року: знижки в більшості сервісів — дивитися розділи «Акції» та «Знижки».', 'salesS3Name': 'Кіберпонеділок', 'salesS3Desc': 'День знижок на цифрові товари та підписки.', 'salesS4Name': 'Різдвяні та новорічні розпродажі', 'salesS4Desc': 'Святкове вікно знижок у більшості сервісів.', 'pricesCurLabel': 'Валюта перерахунку цін',
+    'salesIntro': 'Стежте за найкращими періодами знижок', 'salesSeasons': 'Сезони розпродажів', 'salesNote': 'Конкретні пропозиції в розділах «Акції», «Знижки» та «Купони» — тут лише дати сезонів.', 'salesLive': 'Триває зараз', 'salesSoon': 'Незабаром', 'salesDone': 'Завершено', 'salesS2Name': 'Чорна п’ятниця', 'salesS2Desc': 'Головний день розпродажів року: знижки в більшості сервісів — дивитися розділи «Акції» та «Знижки».', 'salesS3Name': 'Кіберпонеділок', 'salesS3Desc': 'День знижок на цифрові товари та підписки.', 'salesS4Name': 'Різдвяні та новорічні розпродажі', 'salesS4Desc': 'Святкове вікно знижок у більшості сервісів.', 'pricesCurLabel': 'Валюта перерахунку цін',
     'offersEmpty': 'Зараз тут порожньо. Пропозиції оновлюються щодня.',
     'offersLoading': 'Завантажуємо пропозиції…',
     'offersLoadFail': 'Не вдалося завантажити пропозиції. Спробуйте пізніше.',
@@ -368,7 +368,7 @@ const I18N = {
     'desc.local': 'Run on your own device',
     'desc.prices': 'All prices by country', 'desc.offers': 'Service promotions',
     'desc.discounts': 'Discounts & sales', 'desc.coupons': 'Promo codes & coupons',
-    'desc.sales': 'Promotions by date & deadline',
+    'desc.sales': 'Sale season calendar',
     'brandHome': 'NeuroAthena — home', 'navMain': 'Main navigation', 'qrAlt': 'NeuroAthena website QR code', 'athenaAlt': 'Athena', 'allPages': 'All pages',
     'desc.news': 'Top AI news', 'desc.compare': 'Model comparison',
     'desc.free': 'Free tiers and trial access', 'desc.rankings': 'Best pick for every task',
@@ -462,7 +462,7 @@ const I18N = {
     'foundCount': 'Models found: {n}',
     'noModelsFound': 'Nothing matches these filters.',
     'offersIntro': 'Offers from the curator file — product, terms, validity and a link to the official source.',
-    'salesIntro': 'When AI services run real sales: what is live right now and which discount seasons are ahead.', 'salesNow': 'Live now', 'salesSeasons': 'Sale seasons', 'salesNote': 'The actual offers live in the Deals, Discounts and Coupons sections — this page keeps only the dates.', 'salesLive': 'Live now', 'salesSoon': 'Upcoming', 'salesDone': 'Ended', 'salesS1Name': 'ElevenLabs Black Friday', 'salesS1Desc': '−55% on ElevenLabs annual plans: Creator is $99 for the first year.', 'salesS2Name': 'Black Friday', 'salesS2Desc': 'The biggest sale day of the year: discounts at most services — see the Deals and Discounts sections.', 'salesS3Name': 'Cyber Monday', 'salesS3Desc': 'A day of discounts on digital goods and subscriptions.', 'salesS4Name': 'Christmas and New Year sales', 'salesS4Desc': 'The holiday discount window at most services.', 'pricesCurLabel': 'Price conversion currency',
+    'salesIntro': 'Track the best discount periods', 'salesSeasons': 'Sale seasons', 'salesNote': 'Specific offers are in the Deals, Discounts and Coupons sections — this page keeps only the season dates.', 'salesLive': 'Live now', 'salesSoon': 'Upcoming', 'salesDone': 'Ended', 'salesS2Name': 'Black Friday', 'salesS2Desc': 'The biggest sale day of the year: discounts at most services — see the Deals and Discounts sections.', 'salesS3Name': 'Cyber Monday', 'salesS3Desc': 'A day of discounts on digital goods and subscriptions.', 'salesS4Name': 'Christmas and New Year sales', 'salesS4Desc': 'The holiday discount window at most services.', 'pricesCurLabel': 'Price conversion currency',
     'offersEmpty': 'Nothing here right now. Offers are updated every day.',
     'offersLoading': 'Loading offers…',
     'offersLoadFail': 'Could not load the offers. Try again later.',
@@ -1129,22 +1129,12 @@ function seasonStatus(s) {
 }
 function salesPage() {
   const seasons = [
-    { from: '2026-11-16', to: '2026-12-01', name: 'salesS1Name', desc: 'salesS1Desc' },
-    { from: '2026-11-27', to: '2026-11-27', name: 'salesS2Name', desc: 'salesS2Desc' },
-    { from: '2026-11-30', to: '2026-11-30', name: 'salesS3Name', desc: 'salesS3Desc' },
-    { from: '2026-12-24', to: '2027-01-02', name: 'salesS4Name', desc: 'salesS4Desc' }
+    { from: '2026-12-24', to: '2027-01-02', name: 'salesS4Name', desc: 'salesS4Desc' },
+    { from: '2027-11-26', to: '2027-11-26', name: 'salesS2Name', desc: 'salesS2Desc' },
+    { from: '2027-11-29', to: '2027-11-29', name: 'salesS3Name', desc: 'salesS3Desc' }
   ];
-  const cards = seasons.map(s => `<article class="offer-card"><h3>${t(s.name)}</h3><p>${t(s.desc)}</p><p class="offer-until">${esc(fmtDay(s.from))} — ${esc(fmtDay(s.to))}</p><p class="offer-until">${t(seasonStatus(s))}</p></article>`).join('');
-  return `<div class="container route page-route">${pageHead('sales', 'salesIntro')}<h2 class="sales-h">${t('salesNow')}</h2><div class="offer-list" id="salesNow"><p class="muted">${t('offersLoading')}</p></div><h2 class="sales-h">${t('salesSeasons')}</h2><div class="offer-list">${cards}</div><p class="muted">${t('salesNote')}</p></div>`;
-}
-async function initSales() {
-  const box = document.getElementById('salesNow');
-  if (!box) return;
-  const data = await loadOffers();
-  if (data.error) { box.innerHTML = `<p class="search-empty">${t('offersLoadFail')}</p>`; return; }
-  const items = (data.items || []).filter(it => ['offers', 'discounts'].includes(offerKind(it)));
-  if (!items.length) { box.innerHTML = `<div class="empty offers-empty"><p>${t('offersEmpty')}</p></div>`; return; }
-  box.innerHTML = items.map(offerCard).join('');
+  const cards = seasons.filter(s => seasonStatus(s) !== 'salesDone').map(s => `<article class="offer-card"><h3>${t(s.name)}</h3><p>${t(s.desc)}</p><p class="offer-until">${esc(fmtDay(s.from))} — ${esc(fmtDay(s.to))}</p><p class="offer-until">${t(seasonStatus(s))}</p></article>`).join('');
+  return `<div class="container route page-route">${pageHead('sales', 'salesIntro')}<h2 class="sales-h">${t('salesSeasons')}</h2><div class="offer-list">${cards}</div><p class="muted">${t('salesNote')}</p></div>`;
 }
 function freePage() {
   const items = dataItems().filter(({ m }) => m.free === true || !!m.trial);
@@ -1690,7 +1680,6 @@ function route() {
     initConverter('conv');
   } else if (id === 'sales') {
     main.innerHTML = salesPage();
-    initSales();
   } else if (id === 'offers' || id === 'discounts' || id === 'coupons') {
     main.innerHTML = offersPage(id);
     initOffers(id);
