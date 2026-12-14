@@ -1,13 +1,91 @@
 {
   "items": [
     {
-      "date": "2026-12-13T13:31:00.000Z",
-      "title": "Google відкрила доступ до Verify AI API для масової перевірки зображень на використання ШІ й оновила SynthID Detector",
-      "text": "Google оновила SynthID Detector — сервіс, за допомогою якого можна перевірити, чи доклав штучний інтелект руку до створення фото, відео або аудіозапису. Тепер інструмент шукатиме цифрові «паспорти» файлів, які зможуть розповісти більше про їхнє походження. Google Cloud також пов…",
+      "date": "2026-12-14T16:53:00.000Z",
+      "title": "v6.1 and v6.1-wild: crisper vocals and more control",
+      "text": "v6.1 is rolling out to subscribers today with specific improvements stemming from community feedback",
+      "product": "Suno",
+      "url": "https://suno.com/blog/v6-1-and-v6-1-wild-crisper-vocals-more-control-and-bigger-exploration",
+      "auto": true
+    },
+    {
+      "date": "2026-12-14T13:17:00.000Z",
+      "title": "OpenAI додала в ChatGPT модель GPT-6.3 Astra зі вбудованим розпізнаванням відео та аудіо",
+      "text": "Компанія OpenAI випустила нову ШІ-модель GPT-6.3 Astra, яка отримала нативне розуміння завантажених аудіо- та відеофайлів, а також розширені можливості для програмування, інженерії, візуального дизайну та професійних робочих процесів.",
       "product": "dev.ua",
-      "url": "https://dev.ua/news/synthid-onovlennia-1797167467",
+      "url": "https://dev.ua/news/openai-dodala-v-chatgpt-model-gpt-63-astra-1797252055",
       "auto": true,
-      "image": "https://dev.ua/storage/images/20/96/59/86/derived/686cf31ce509821c296e5edf63b4c589.webp"
+      "image": "https://dev.ua/storage/images/10/10/60/47/derived/cdb31eb92f93cad273cb7ac3c59b74de.webp"
+    },
+    {
+      "date": "2026-12-14T12:14:00.000Z",
+      "title": "Uklon інтегрувався з ChatGPT та Claude. Тепер вартість поїздки можна дізнатися просто в чаті з AI",
+      "text": "Український сервіс виклику авто Uklon запустив інтеграції з ChatGPT та Claude. Тепер користувачі можуть прямо в чаті з AI-асистентом розрахувати орієнтовну вартість поїздки, порівняти класи автомобілів і перейти до замовлення в застосунку Uklon.",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/uklon-1797250318",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/87/04/69/10/derived/5f60d4968e918c4ca65a71351301c211.webp"
+    },
+    {
+      "date": "2026-12-14T12:00:00.000Z",
+      "title": "Motorway handles 30% of seller conversations autonomously with ElevenAgents",
+      "text": "How Motorway built Hattie, a conversational agent on ElevenAgents that routes seller conversations and hands over to specialists, resolving up to 30% autonomously.",
+      "product": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/motorway",
+      "auto": true,
+      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/vx4a41nbz-motorway-agents-cover-16x9.webp"
+    },
+    {
+      "date": "2026-12-14T10:14:46.000Z",
+      "title": "Пончик с ИИ от OpenAI: инсайдер раскрыл характеристики и дату выпуска",
+      "text": "Первый компактный гаджет с ИИ от OpenAI получает предварительную информацию о характеристиках и дате выпуска.",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/ponchyk-s-yy-ot-openai-ynsajder-raskryl-harakterystyky-y-datu-vypuska/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-14T10:07:00.000Z",
+      "title": "Український айтівець розробив локальний open-source інструмент interview-review для аналізу технічних співбесід",
+      "text": "Fullstack Engineer Влад Маслянко розробив та відкрив вихідний код інструмента interview-review — скіл для Claude Code, який також підтримує роботу в Gemini та Antigravity CLI. Це рішення допоможе ІТ-фахівцям об'єктивно оцінювати свої відповіді під час технічних співбесід.",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/open-source-instrument-interview-review-dlia-analizu-tekhnichnykh-spivbesid-1797241459",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/40/04/75/17/derived/94f08656cb5c88640fe179f38142f78b.webp"
+    },
+    {
+      "date": "2026-12-14T10:02:00.000Z",
+      "title": "«ШІ прибирає всю дурну, нудну роботу». Українська студія RetroStyle Games звільнила всіх розробників і QA та замінила їх ШІ-агентами",
+      "text": "Українська ігрова студія RetroStyle Games перейшла на принцип роботи AI-first і повністю відмовилася від внутрішнього відділу розробки та тестування. Замість програмістів код пишуть і деплоять ШІ-агенти, а СЕО компанії Павло Константинов розповів, як автоматизовані «ноди» вже на…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/retrostyle-games-zaminyla-rozrobnykiv-shi-ahentamy-1797241376",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/76/94/67/70/derived/dc5bd6fcae6585d970c78622c7233955.webp"
+    },
+    {
+      "date": "2026-12-14T09:46:00.000Z",
+      "title": "Як AI допоміг мені оцінити ефективність команди й перейти від спостережень до рішень",
+      "text": "Останні пів року я вибудовую маркетингову функцію в KSE Business School. Робота дуже динамічна і потребує швидкого росту і розвитку команди, а також найефективніших людей на своїх місяцях. Моя задача як керівниці — знайти таких фахівців або допомогти їм вирости всередині команди…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/yak-ai-dopomih-meni-otsinyty-efektyvnist-komandy-i-pereity-vid-sposterezhen-do-rishen-1797241492",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/28/10/30/68/derived/f8deed37773b64fe00ff169e48be0bd5.webp"
+    },
+    {
+      "date": "2026-12-14T08:30:00.000Z",
+      "title": "ElevenLabs opens office in Bengaluru, signs second MOU with Government of Karnataka",
+      "text": "ElevenLabs opens its first office in India, in Bengaluru, and signs a second MOU with the Government of Karnataka",
+      "product": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/elevenlabs-bengaluru-office-karnataka-mou",
+      "auto": true,
+      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/mavmbn7xc8p-first-office-in-india-now-open-portrait.webp"
+    },
+    {
+      "date": "2026-12-14T06:00:44.000Z",
+      "title": "На что способен новый GPT-6.3 Astra: слух, теннис в 3D и слабые стороны модели",
+      "text": "11 декабря OpenAI представила GPT-6.3 Astra, которую называет своей новой флагманской моделью. Главная новинка этого релиза заключается не в тестах на программирование, а в том, что модель научилась воспринимать звук и видео напрямую. Доступ уже открыт в ChatGPT и Codex для подп…",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/na-chto-sposoben-novyj-gpt-6-3-astra-sluh-tennys-v-3d-y-slabye-storony-modely/",
+      "auto": true
     },
     {
       "date": "2026-12-13T13:00:52.000Z",
@@ -18,57 +96,12 @@
       "auto": true
     },
     {
-      "date": "2026-12-13T09:39:00.000Z",
-      "title": "«Мені потрібно десь сховатися разом із родиною». Чому працівники Anthropic і OpenAI шукають маєтки за десятки мільйонів доларів?",
-      "text": "Працівники провідних ШІ-компаній, які завдяки буму штучного інтелекту стали мультимільйонерами, дедалі частіше хочуть купувати цілі закриті маєтки, де могли б оселитися кілька поколінь їхніх родин. На придбання такої нерухомості вони готові витрачати $10–20 млн. Однією з причин…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/maietky-vlasnykiv-shi-kompanii-1797152267",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/30/16/63/55/derived/d82ab635867487e486128a17084e3d69.webp"
-    },
-    {
-      "date": "2026-12-13T07:03:51.000Z",
-      "title": "Доверие к ИИ в США снижается: чего опасаются жители страны",
-      "text": "Масштабный опрос Исследовательского центра Pew показал существенный рост негативного отношения граждан США к ИИ.",
-      "product": "hi-tech.ua",
-      "url": "https://hi-tech.ua/doverie-k-ii-v-ssha-snizhaetsya-chego-opasayutsya-zhiteli-strany/",
-      "auto": true,
-      "image": "https://hi-tech.ua/wp-content/uploads/2026/11/9eb49b3999c96cbb8af7255d9bdd0a4c-300x169.webp"
-    },
-    {
       "date": "2026-12-12T20:14:56.000Z",
       "title": "Decision models in GitHub Copilot",
       "text": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog .",
       "product": "GitHub Copilot",
       "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
       "auto": true
-    },
-    {
-      "date": "2026-12-12T09:34:00.000Z",
-      "title": "AI на ринку праці 2027–2032: кого замінять алгоритми, чому падає попит на кодинг і які навички рятують кар'єру",
-      "text": "Всесвітній економічний форум (WEF) опублікував шостий звіт Future of Jobs Report 2027 (підготовлений у грудні 2026 року на основі опитування понад 1500 глобальних роботодавців із 55 країн та 28 індустрій, де сукупно працюють понад 24 млн людей). Головний висновок для техноіндуст…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/ai-na-rynku-pratsi-2027-2032-koho-zaminiat-alhorytmy-chomu-padaie-popyt-na-kodynh-i-iaki-navychky-riatuiut-karieru-1797067345",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/18/41/86/14/derived/3766255ecd6781e032d7258a1f57ff1b.webp"
-    },
-    {
-      "date": "2026-12-12T08:58:00.000Z",
-      "title": "OpenAI випустила GPT-6.3 Astra. Що вона вміє?",
-      "text": "OpenAI представила нову флагманську модель GPT-6.3 Astra. Вона має краще справлятися з програмуванням і інженерними завданнями. Також вона може краще обробляти відео й аудіо, зокрема, розпізнавати інтонації співрозмовника, відстежувати рух об’єктів на відео. Ще вона зможе самост…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/gpt-63-astra-1797063683",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/46/88/44/92/derived/3f7c910da097ffa333ffbabab03c0392.webp"
-    },
-    {
-      "date": "2026-12-12T07:01:52.000Z",
-      "title": "ChatGPT заметил нарушения речи у 60-летнего мужчины во время разговора о настройке ПК",
-      "text": "В Иерусалиме врачи подтвердили у мужчины транзиторную ишемическую атаку после того, как ChatGPT обратил внимание на нарушения речи в обычном диалоге.",
-      "product": "hi-tech.ua",
-      "url": "https://hi-tech.ua/chatgpt-zametil-narusheniya-rechi-u-60-letnego-muzhchiny-vo-vremya-razgovora-o-nastrojke-pk/",
-      "auto": true,
-      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/db97b5620c660e8dc1fae1c677be39cf-300x169.webp"
     },
     {
       "date": "2026-12-12T00:36:06.000Z",
@@ -120,30 +153,12 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/unnamed_2_ssSgq1S.max-600x600.format-webp.webp"
     },
     {
-      "date": "2026-12-11T16:04:00.000Z",
-      "title": "Anthropic шукає інженера-дослідника у сфері ШІ та кібербезпеки із зарплатою до $71 000 на місяць. Кого готові найняти?",
-      "text": "Anthropic шукає фахівця, який допоможе штучному інтелекту опанувати навички кіберзахисту. За таку роботу розробник Claude готовий платити від $500 000 до $850 000 на рік.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/anthropic-cyber-sec-1797003749",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/44/09/59/79/derived/61b9b4ef434c3319a0c20d7861fc1071.webp"
-    },
-    {
       "date": "2026-12-11T15:53:01.000Z",
       "title": "v0.40.22",
       "text": "Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reproces…",
       "product": "Ollama",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
       "auto": true
-    },
-    {
-      "date": "2026-12-11T15:06:00.000Z",
-      "title": "ВПС США обмежили доступ до військової ІТ-платформи, у якій ШІ знайшов код китайських компаній і російського «Яндекса»",
-      "text": "Військово-повітряні сили США обмежили доступ до Platform One — середовища для розгортання військового програмного забезпечення. Дослідники за допомогою ШІ знайшли в її програмних компонентах код китайських технологічних гігантів і навіть російського «Яндекса».",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/platform-one-kytaitsi-rusnia-1796999721",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/70/93/27/03/derived/2e6fa386999daf2e0e2e6484fdf50b38.webp"
     },
     {
       "date": "2026-12-11T14:59:34.000Z",
@@ -155,37 +170,12 @@
       "image": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo"
     },
     {
-      "date": "2026-12-11T13:00:52.000Z",
-      "title": "13,8 кг и 600 м: Китай показал переносной лазер с ИИ для борьбы с дронами",
-      "text": "На авиасалоне Airshow China в Чжухае продемонстрировали лазерное оружие для борьбы с дронами, которое один солдат может носить на спине. Устройство весит 13,8 кг, имеет мощность 1,5 кВт и, по заявлениям китайских СМИ, способно повреждать небольшие беспилотники на расстоянии до 6…",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/13-8-kg-y-600-m-kytaj-pokazal-perenosnoj-lazer-s-yy-dlya-borby-s-dronamy/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-11T12:00:29.000Z",
-      "title": "45 кг на борту и 1900 л на выходе: в США представили пожарный дрон с ИИ",
-      "text": "Американская компания Seneca представила AX-1 — автономный тяжелый беспилотник для тушения лесных пожаров. Самая впечатляющая цифра в анонсе кажется почти неправдоподобной: пять аппаратов вместе доставляют в очаг пожара более 500 галлонов, то есть около 1900 л, готовой пены под…",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/45-kg-na-bortu-y-1900-l-na-vyhode-v-ssha-predstavyly-pozharnyj-dron-s-yy/",
-      "auto": true
-    },
-    {
       "date": "2026-12-11T12:00:00.000Z",
       "title": "LLM-as-a-judge: How to evaluate AI agents reliably at scale",
       "text": "Learn how LLM-as-a-judge scores AI agent conversations at scale, from writing rubrics to validating against human reviewers and improving QA iteratively.",
       "product": "ElevenLabs",
       "url": "https://elevenlabs.io/blog/llm-as-a-judge",
       "auto": true
-    },
-    {
-      "date": "2026-12-11T12:00:00.000Z",
-      "title": "UniCredit clients accept offers tailored by ElevenLabs AI agents more than three times the bank's target",
-      "text": "UniCredit's AI agents on ElevenAgents answer client questions in its mobile app, and clients accept their offers over three times as often as planned.",
-      "product": "ElevenLabs",
-      "url": "https://elevenlabs.io/blog/unicredit",
-      "auto": true,
-      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/kw1ln684dc-elevenlabs-x-unicredit-cover.webp"
     },
     {
       "date": "2026-12-11T12:00:00.000Z",
@@ -223,14 +213,6 @@
       "image": "https://cdn.ain.ua/ua/articles/2026-12-11/C61Is8f5hMUJfZqt2uWpyh0LYZUWlg6PTgvvXpzE.webp"
     },
     {
-      "date": "2026-12-11T09:56:15.000Z",
-      "title": "«Немедленно вызывайте скорую»: ChatGPT обнаружил микроинсульт во время разговора о ПК",
-      "text": "60-летний мужчина просил ChatGPT помощи с компьютером, а получил совет немедленно вызвать скорую помощь. Чат-бот заметил, что сообщения звучат бессвязно, и заподозрил неврологическую проблему. В больнице подтвердили микроинсульт, и, по словам врачей, это первый известный случай,…",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/nemedlenno-vyzyvajte-skoruyu-chatgpt-obnaruzhyl-mykroynsult-vo-vremya-razgovora-o-pk/",
-      "auto": true
-    },
-    {
       "date": "2026-12-11T07:40:00.000Z",
       "title": "Anthropic запустила каталог Explore для обміну ШІ-інструментами Claude: як він працює",
       "text": "Команди зможуть знаходити інструменти, створені колегами за допомогою Claude, користуватися ними або адаптувати під власні потреби.",
@@ -238,14 +220,6 @@
       "url": "https://ain.ua/2026/12/10/anthropic-zapustila-katalog-explore-dlia-obminu-si-instrumentami-claude/",
       "auto": true,
       "image": "https://cdn.ain.ua/ua/articles/2026-12-10/ePY7tIEP6CaqDcTKpylmH9ib9lnLiDvgIP9Hi0zl.webp"
-    },
-    {
-      "date": "2026-12-11T06:00:11.000Z",
-      "title": "DefiLlama, Bitview и Google отреагировали на квантовую угрозу для BTC",
-      "text": "Агрегатор DefiLlama запустил трекер квантовой готовности блокчейнов. Он показывает, насколько каждая сеть уязвима перед будущими квантовыми компьютерами и насколько продвинулся её переход на постквантовую криптографию. Запуск совпал с двумя другими новостями: сервис Bitview подс…",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/defillama-bitview-y-google-otreagyrovaly-na-kvantovuyu-ugrozu-dlya-btc/",
-      "auto": true
     },
     {
       "date": "2026-12-11T00:00:00.000Z",
@@ -461,14 +435,6 @@
     },
     {
       "date": "2026-12-10T12:00:00.000Z",
-      "title": "How to migrate a voice agent or speech to text provider",
-      "text": "Learn how to migrate a voice agent or speech to text provider with minimal downtime, from testing and traffic splitting to SIP trunking and rollback.",
-      "product": "ElevenLabs",
-      "url": "https://elevenlabs.io/blog/migrate-voice-agent-or-stt-provider",
-      "auto": true
-    },
-    {
-      "date": "2026-12-10T12:00:00.000Z",
       "title": "Additional privacy information for Australian users",
       "text": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
       "product": "OpenAI",
@@ -508,6 +474,40 @@
       "product": "OpenCode",
       "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.5",
       "auto": true
+    },
+    {
+      "date": "2026-12-10T08:00:00.000Z",
+      "title": "Reconstructing molecular structures with AI",
+      "text": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "product": "OpenAI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "auto": true
+    },
+    {
+      "date": "2026-12-10T01:36:41.000Z",
+      "title": "GitHub availability report: November 2026",
+      "text": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog .",
+      "product": "GitHub",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "auto": true,
+      "image": "https://blog.github.com/media/blog/github-availability-report-november-2026/0-nov9-actions-workflow-runs-failing.png"
+    },
+    {
+      "date": "2026-12-10T00:00:00.000Z",
+      "title": "Phonon TTS now speaks 15 languages",
+      "text": "",
+      "product": "Hugging Face",
+      "url": "https://huggingface.co/blog/phonon-15-languages",
+      "auto": true
+    },
+    {
+      "date": "2026-12-09T22:30:00.000Z",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "text": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "product": "Gemini",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "auto": true,
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp"
     }
   ]
 }
