@@ -1,6 +1,195 @@
 {
   "items": [
     {
+      "date": "2026-12-16T12:11:00.000Z",
+      "title": "Росіяни використовували Claude для вербування іноземців на війну проти України: як працювала схема",
+      "text": "Anthropic, OpenAI і Meta викрили схему вербування іноземців до російської армії. ШІ допомагав створювати застосунки, шукати кандидатів і планувати поїздки.",
+      "product": "AIN.UA",
+      "url": "https://ain.ua/2026/12/16/rosiiani-vikoristovuvali-claude-i-chatgpt-dlia-verbuvannia-inozemciv-na-viinu-proti-ukrayini/",
+      "auto": true,
+      "image": "https://cdn.ain.ua/ua/articles/2026-12-16/ZEK5wueEz3Xkr8ZywOrIQtq3HyNSxE9JqWhwMHJl.webp"
+    },
+    {
+      "date": "2026-12-16T12:00:00.000Z",
+      "title": "Introducing Voice Design v4",
+      "text": "Voice Design v4 produces more natural results and captures regional accents with greater nuance, from accents to sublte nuances like a lisp.",
+      "product": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/voice-design-v4",
+      "auto": true,
+      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/qzppggh28s8-voice-design_-landscape.webp"
+    },
+    {
+      "date": "2026-12-16T12:00:00.000Z",
+      "title": "How to get started with the ElevenLabs MCP",
+      "text": "Connect the ElevenLabs MCP to Claude, ChatGPT, or Codex with one sign-in, then create voiceovers, sound effects, music, and dubs from chat.",
+      "product": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/get-started-with-elevenlabs-mcp",
+      "auto": true,
+      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/tk5xqp3i5qj-MCP-guide-cover-v2-16x9.webp"
+    },
+    {
+      "date": "2026-12-16T12:00:00.000Z",
+      "title": "How xQc used the ElevenLabs MCP to add voices, sound effects, and music to his games",
+      "text": "See how xQc used the ElevenLabs MCP to add a narrator, sound effects, and music to his games, plus prompts to try in your own projects.",
+      "product": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/xqc-elevenlabs-mcp",
+      "auto": true,
+      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/5c780a7pweq-xQc-MCP-cover-v2-16x9.webp"
+    },
+    {
+      "date": "2026-12-16T11:50:25.000Z",
+      "title": "Weekly scheduled AI scans for repositories",
+      "text": "You can now schedule AI Scan for repositories to run weekly on the default branch, so you can keep scans running without manually starting each one. Weekly scans can be enabled in repository settings… The post Weekly scheduled AI scans for repositories appeared first on The GitH…",
+      "product": "GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-16-code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/",
+      "auto": true,
+      "image": "https://blog.github.com/media/changelog/code-scanning-automatic-triggers-for-full-repo-ai-scans-public-preview/weekly-scan-settings.png"
+    },
+    {
+      "date": "2026-12-16T11:00:36.000Z",
+      "title": "Истребитель Mirage 2000D впервые взлетел с ИИ",
+      "text": "Французский истребитель Mirage 2000D впервые поднялся в небо с ИИ на борту, но тот управлял не самолётом, а маршрутом. Тест, который ВВС Франции провели 8 декабря, был направлен на проверку программы, прокладывающей наиболее безопасный маршрут через вражескую противовоздушную об…",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/ystrebytel-mirage-2000d-vpervye-vzletel-s-yy/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-16T11:00:12.000Z",
+      "title": "Disrupting the Connectivity Behind Myanmar-Based Scam Centers",
+      "text": "Meta worked with leading tech companies, the Royal Thai Police, the FBI, and other partners to disrupt criminal scam centers around the world. The post Disrupting the Connectivity Behind Myanmar-Based Scam Centers appeared first on Meta Newsroom .",
+      "product": "Meta AI",
+      "url": "https://about.fb.com/news/2026/12/disrupting-the-connectivity-behind-myanmar-based-scam-center/",
+      "auto": true,
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/Disrupting-the-Connectivity-Behind-Myanmar-Based-Scam-Centers_Header.jpg?fit=1920%2C1080"
+    },
+    {
+      "date": "2026-12-16T07:38:00.000Z",
+      "title": "Google зробила функцію «виконання рутинних завдань» у Gemini на Mac доступною для безплатних користувачів",
+      "text": "Тепер власники Mac можуть доручати ШІ багатоетапні задачі у фоновому режимі, не втрачаючи контролю над курсором і власним екраном.",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/gemini-na-mac-1797406135",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/47/86/60/17/derived/519176fb4623ae7be77fabebd42b8809.webp"
+    },
+    {
+      "date": "2026-12-16T06:47:07.000Z",
+      "title": "v0.40.23",
+      "text": "What's Changed docs: add 5 additional errors and improve context by @anra8571 in #20368 mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in #20343 docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in #162…",
+      "product": "Ollama",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2",
+      "auto": true
+    },
+    {
+      "date": "2026-12-16T06:35:00.000Z",
+      "title": "російська Skala Technologies використовувала ШІ-моделі Anthropic, OpenAI і ‌Meta для заманювання на війну в Україну «гарматного м’яса» з країн третього світу. Як це виявили",
+      "text": "російська компанія-розробник програмного забезпечення Skala Technologies неправомірно використовувала моделі штучного інтелекту Anthropic, OpenAI і ‌Meta для заманювання чоловіків з Африки, Азії та Південної Америки на війну росії проти України на боці країни-агресора.",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/rosiiska-skala-technologies-vykorystovuvala-shi-modeli-anthropic-openai-i-meta-dlia-zamaniuvannia-na-viinu-v-ukrainu-harmatnoho-miasa-z-krain-tretoho-svitu-yak-tse-vyiavyly-1797400967",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/19/96/42/06/derived/bafba79968d5adea9fe0fdac0ee2c7f7.webp"
+    },
+    {
+      "date": "2026-12-16T06:16:36.000Z",
+      "title": "Обзор iOS 27.3: что нового и особенности использования в Украине",
+      "text": "Apple официально выпустила бесплатное обновление iOS 27.3, а также iPadOS 27.3, macOS 27.3, watchOS 27.3, tvOS 27.3, visionOS 27.3 и апдейты для систем HomePod и Apple HomeView. Обновление принесло значительное расширение возможностей искусственного интеллекта Siri AI, разблокир…",
+      "product": "hi-tech.ua",
+      "url": "https://hi-tech.ua/article/obzor-ios-27-3-chto-novogo-i-osobennosti-ispolzovaniya-v-ukraine/",
+      "auto": true,
+      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/69fcb7e08fbb5bfbe7be64d63d3904a5-300x200.webp"
+    },
+    {
+      "date": "2026-12-16T05:24:13.000Z",
+      "title": "Muse is Now in India and Connects People with the Brands they Love and Use Daily",
+      "text": "Connectors and Website Experiences Available At Launch. The post Muse is Now in India and Connects People with the Brands they Love and Use Daily appeared first on Meta Newsroom .",
+      "product": "Meta AI",
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-in-india-and-connects-people-with-the-brands-they-love-and-use-daily/",
+      "auto": true,
+      "image": "https://about.fb.com/wp-content/uploads/2026/11/Meta-logo.png?fit=2174%2C1216"
+    },
+    {
+      "date": "2026-12-16T05:16:27.000Z",
+      "title": "Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone",
+      "text": "Muse, Meta’s personal AI agent is now available in India. The post Muse Is Now Available in India: The World’s First Personal AI Agent Built for Everyone appeared first on Meta Newsroom .",
+      "product": "Meta AI",
+      "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/",
+      "auto": true,
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/India_Jolly_01_16x9b2.png?fit=2720%2C1530"
+    },
+    {
+      "date": "2026-12-16T05:02:30.000Z",
+      "title": "OpenAI укрепляет позиции на рынке ИИ благодаря успешному запуску GPT-6.3 Astra",
+      "text": "Новая модель OpenAI заняла второе место в рейтинге Artificial Analysis, а её запуск положительно повлиял на котировки акций SoftBank.",
+      "product": "hi-tech.ua",
+      "url": "https://hi-tech.ua/openai-ukreplyaet-poziczii-na-rynke-ii-blagodarya-uspeshnomu-zapusku-gpt-6-3-astra/",
+      "auto": true,
+      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/1230860c948b6155d1300a7e6cfc1b7d-300x169.webp"
+    },
+    {
+      "date": "2026-12-16T04:13:44.000Z",
+      "title": "v0.40.23-rc1: mlx: add Nemotron 3.5 Decision 8B support (#20553)",
+      "text": "Score each System One question with a bidirectional Ministral read and use the checkpoint's label tokens. Reuse Llama weights and MLP layers without changing causal Llama attention or its cache behavior. Import the decision metadata and trained template for BF16 and mixed NVFP4…",
+      "product": "Ollama",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc1",
+      "auto": true
+    },
+    {
+      "date": "2026-12-16T02:20:04.000Z",
+      "title": "Secret scanning adds detectors for Datadog and Siemens",
+      "text": "Secret scanning now alerts you when it detects Datadog v2 application keys or Siemens code tokens in your repositories. The post Secret scanning adds detectors for Datadog and Siemens appeared first on The GitHub Blog .",
+      "product": "GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-15-new-secret-scanning-alerts-for-datadog-and-siemens-ga/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-16T02:12:13.000Z",
+      "title": "On-demand secret scanning expands to VS Code Chat",
+      "text": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in… The post On-demand secret scanning expands to VS Code Chat appeared first on T…",
+      "product": "GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-16T00:00:00.000Z",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "text": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "product": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "auto": true
+    },
+    {
+      "date": "2026-12-15T21:59:30.000Z",
+      "title": "GitHub Copilot models deprecated on December 14, 2026",
+      "text": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku… The post GitHub Copilot models deprecated on December 14, 2026 appeared first o…",
+      "product": "GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-15T21:31:11.000Z",
+      "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+      "text": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot. The post Kimi K3.1 Pro is now available in GitHub Copilot appeared first on The GitHub Blog .",
+      "product": "GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-15T21:10:27.000Z",
+      "title": "GitHub Enterprise Cloud with data residency in India and Brazil is generally available",
+      "text": "GitHub Enterprise Cloud with data residency in Brazil and India is now generally available, allowing GitHub Enterprise Cloud customers greater flexibility in choosing where their code and repository… The post GitHub Enterprise Cloud with data residency in India and Brazil is gen…",
+      "product": "GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-enterprise-cloud-with-data-residency-in-brazil-is-generally-available/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-15T21:00:00.000Z",
+      "title": "Gemini Decision 2: A frontier decision model",
+      "text": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
+      "product": "Gemini",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "auto": true,
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlocku.max-600x600.format-webp.webp"
+    },
+    {
       "date": "2026-12-15T19:08:41.000Z",
       "title": "Игру как GTA 6 за несколько месяцев? В Epic Games верят, что ИИ это сможет",
       "text": "Операционный директор Epic Games Дэниел Фогель заявил, что генеративный ИИ уже в скором времени позволит создать игру такого масштаба GTA 6 через несколько месяцев. Генеральный директор компании Тим Свини поддержал его. Заявление появилось через несколько дней после того, как GT…",
@@ -109,57 +298,6 @@
       "auto": true
     },
     {
-      "date": "2026-12-15T15:42:40.000Z",
-      "title": "Pull request artifacts are now in public preview",
-      "text": "Pull requests now have an Artifacts tab, a dedicated place for people, apps, and agents to attach analysis, demos, and other kinds of interactive evidence about a change. Pull request artifacts are n… The post Pull request artifacts are now in public preview appeared first on Th…",
-      "product": "GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
-      "auto": true,
-      "image": "https://blog.github.com/media/changelog/pull-request-artifacts-public-preview/visual-diff-dark.png"
-    },
-    {
-      "date": "2026-12-15T15:42:40.000Z",
-      "title": "Agent Merge in the cloud adds review fixes and easier rollout",
-      "text": "With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and… The post Agent Merge in the cloud adds review fixes and easier rollout appeared…",
-      "product": "GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/",
-      "auto": true,
-      "image": "https://blog.github.com/media/changelog/agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale/merge-box@2x.png"
-    },
-    {
-      "date": "2026-12-15T15:42:40.000Z",
-      "title": "Copilot code review: Max, Adaptive, security scans generally available, new 30% off discount",
-      "text": "In this changelog, five features in Copilot Code Review including Adaptive review effort, Max review effort, and Secret Protection AI Scan, are now generally available. A new 30% off discount for aut… The post Copilot code review: Max, Adaptive, security scans generally availabl…",
-      "product": "GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-15-copilot-code-review-max-adaptive-security-scans-and-holiday-discount/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-15T15:42:40.000Z",
-      "title": "Copilot Automations: easier sharing and new tools",
-      "text": "You can now copy automations between repositories and share them with others using a link. Automations can also work with issue and pull request artifacts and switch between branches. The post Copilot Automations: easier sharing and new tools appeared first on The GitHub Blog .",
-      "product": "GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-15-copilot-automations-easier-sharing-and-new-tools/",
-      "auto": true,
-      "image": "https://blog.github.com/media/changelog/copilot-automations-easier-sharing-and-new-tools/automations-menu@2x.png"
-    },
-    {
-      "date": "2026-12-15T15:42:40.000Z",
-      "title": "GitHub Noodles is in technical preview",
-      "text": "GitHub became the system of record for code through commits, pull requests, reviews, and checks. Those primitives gave teams a shared way to trust software together. The post GitHub Noodles is in technical preview appeared first on The GitHub Blog .",
-      "product": "GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-noodles-in-technical-preview/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-15T15:42:40.000Z",
-      "title": "GitHub Copilot now supports computer use in cloud sessions",
-      "text": "You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine. The post GitHub Copilot now supports computer use in cloud sessions appeared first on The GitHub Blog .",
-      "product": "GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
-      "auto": true
-    },
-    {
       "date": "2026-12-15T15:30:00.000Z",
       "title": "У Anthropic одночасно працюють 43 000 ШІ-агентів — у вісім разів більше, ніж людей у штаті",
       "text": "У жовтні на найпопулярнішій внутрішній платформі Anthropic одночасно працювали близько 43 000 ШІ-агентів, тоді як у штаті компанії налічується приблизно 5 300 людей. За вісім місяців обсяг роботи, яку виконують агенти, зріс майже у 195 разів — тепер вони пишуть понад 90% коду дл…",
@@ -167,15 +305,6 @@
       "url": "https://dev.ua/news/lehion-shi-ahentiv-anthropic-1797347376",
       "auto": true,
       "image": "https://dev.ua/storage/images/25/01/84/25/derived/4e69440702927f36a856920e71055878.webp"
-    },
-    {
-      "date": "2026-12-15T15:18:00.000Z",
-      "title": "Як будувати складні проєкти з ШІ-агентами: інженер OpenAI поділився підходом із 5 кроків",
-      "text": "Інженер технічного персоналу OpenAI Тарік Шіхіпар, який раніше працював над Claude Code до звільнення з Anthropic у жовтні, описав власний алгоритм роботи зі ШІ-агентами під час створення складних проєктів.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/yak-buduvaty-skladni-proiekty-z-shi-ahentamy-1797347203",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/71/50/86/67/derived/6d9cb469277c11b9f28d6572dd928d3d.webp"
     },
     {
       "date": "2026-12-15T15:13:08.000Z",
@@ -195,15 +324,6 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp"
     },
     {
-      "date": "2026-12-15T14:30:00.000Z",
-      "title": "«На нас чекають два роки потрясінь». Гендиректор Cloudflare попередив про хвилю зломів, бо ШІ швидко знаходить старі вразливості",
-      "text": "CEO компанії Cloudflare Метью Принс попередив, що інтернет пройде через період масштабних кіберінцидентів, але згодом стане безпечнішим. У найближчі два роки непідготовлені банки та організації можуть стати жертвами зломів, оскільки штучний інтелект дедалі швидше знаходить давно…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/cloudflare-vanhuie-tiazhki-roky-dlia-kiberbezpeky-1797344631",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/23/11/56/89/derived/7bb6f846e96bb22edb0a4c16c744801b.webp"
-    },
-    {
       "date": "2026-12-15T14:00:00.000Z",
       "title": "3 things we learned from 60 million AI interactions",
       "text": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
@@ -220,15 +340,6 @@
       "url": "https://ain.ua/2026/12/15/openai-zapustila-skydive-iakii-keruje-kompiuterom-u-realnomu-casi/",
       "auto": true,
       "image": "https://cdn.ain.ua/ua/articles/2026-12-15/SMxGLg5tcKDHnR1wAqPgFQXh4mhJQCy3LD69onKY.webp"
-    },
-    {
-      "date": "2026-12-15T13:06:00.000Z",
-      "title": "Папа Римський засудив автоматизовані системи наведення на ціль із ШІ у війнах та закликав світових лідерів створити правила для технології",
-      "text": "Папа Римський Лев засудив використання автоматизованих систем наведення на ціль на основі штучного інтелекту у військовій справі, попередивши, що такі технології можуть призвести до грубих порушень міжнародного права та спровокувати цикл нескінченних світових воєн. У своєму щорі…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/papa-lev-zasudyv-avtomatyzovani-systemy-navedennia-na-tsil-iz-shi-u-viinakh-1797338745",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/15/71/63/26/derived/1e57077e84f3fb93fe590a1ca7894ae6.webp"
     },
     {
       "date": "2026-12-15T12:00:36.000Z",
@@ -263,23 +374,6 @@
       "url": "https://about.fb.com/news/2026/12/metas-scam-se-bacho-goes-musical-as-adnan-sami-takes-on-adnan-scammy/",
       "auto": true,
       "image": "https://about.fb.com/wp-content/uploads/2026/12/Scam-Se-Bacho_Adad-Sami_header-image.png?fit=1280%2C720"
-    },
-    {
-      "date": "2026-12-15T11:26:00.000Z",
-      "title": "Операційний директор Epic Games заявив, що ШІ зможе створити гру рівня GTA VI за кілька місяців",
-      "text": "COO Epic Games Деніел Фогель заявив, що штучний інтелект уже найближчим часом зможе створити гру масштабу Grand Theft Auto VI за лічені місяці. Його слова підтримав генеральний директор компанії Тім Свіні, що спровокувало шквал критики з боку гравців і розробників.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/operatsiinyi-dyrektor-epic-games-zaiavyv-shcho-shi-zmozhe-stvoryty-hru-rivnia-gta-6-za-kilka-misiatsiv-1797333250",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/36/23/43/72/derived/2cac65b5094ed8d33b7120d915d5b646.webp"
-    },
-    {
-      "date": "2026-12-15T10:50:24.000Z",
-      "title": "Попросил ИИ ускорить ПК, а Codex нашел майнер, который год прятался от Defender",
-      "text": "Пользователь Reddit попросил Codex от OpenAI почистить диск и ускорить загрузку Windows. Вместо обычной уборки ИИ-агент нашел скрытый криптомайнер XMRig, который незаметно работал на компьютере как минимум с марта 2025 года. Все это время его не видел встроенный антивирус Micros…",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/poprosyl-yy-uskoryt-pk-a-codex-nashel-majner-kotoryj-god-pryatalsya-ot-defender/",
-      "auto": true
     },
     {
       "date": "2026-12-15T08:47:50.000Z",
@@ -332,14 +426,6 @@
       "auto": true
     },
     {
-      "date": "2026-12-14T20:48:44.000Z",
-      "title": "v0.40.23",
-      "text": "What's Changed docs: add 5 additional errors and improve context by @anra8571 in #20368 mlxrunner: stage Qwen4 and 3.8 flash next PLE rows from host files off the MLX thread by @dhiltgen in #20343 docs: add missing fields to ChatStreamEvent in openapi.yaml by @ltianyi992 in #162…",
-      "product": "Ollama",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
-      "auto": true
-    },
-    {
       "date": "2026-12-14T20:00:00.000Z",
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "text": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
@@ -348,11 +434,11 @@
       "auto": true
     },
     {
-      "date": "2026-12-14T18:00:00.000Z",
-      "title": "Meet Skydive",
-      "text": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "product": "OpenAI",
-      "url": "https://openai.com/index/meet-skydive",
+      "date": "2026-12-14T19:57:38.000Z",
+      "title": "v0.40.23-rc0",
+      "text": "llama.cpp: version bump b13269 ( #20489 )",
+      "product": "Ollama",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc0",
       "auto": true
     },
     {
@@ -383,38 +469,11 @@
     },
     {
       "date": "2026-12-14T12:00:00.000Z",
-      "title": "Motorway handles 30% of seller conversations autonomously with ElevenAgents",
-      "text": "How Motorway built Hattie, a conversational agent on ElevenAgents that routes seller conversations and hands over to specialists, resolving up to 30% autonomously.",
-      "product": "ElevenLabs",
-      "url": "https://elevenlabs.io/blog/motorway",
-      "auto": true,
-      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/vx4a41nbz-motorway-agents-cover-16x9.webp"
-    },
-    {
-      "date": "2026-12-14T12:00:00.000Z",
       "title": "Call center metrics that improve customer experience",
       "text": "Learn which key call center metrics to track for human and AI agents, from service level and customer satisfaction to automated resolution and escalations.",
       "product": "ElevenLabs",
       "url": "https://elevenlabs.io/blog/call-center-metrics",
       "auto": true
-    },
-    {
-      "date": "2026-12-14T12:00:00.000Z",
-      "title": "New in ElevenAgents Architect: self-improving mode, goals, reports, and more",
-      "text": "Set a goal and ElevenAgents Architect analyzes your conversations and proposes agent changes, routines and campaigns to reach it.",
-      "product": "ElevenLabs",
-      "url": "https://elevenlabs.io/blog/new-in-elevenagents-architect",
-      "auto": true,
-      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/o5gyfqx27mq-architect-launch-blog-cover.webp"
-    },
-    {
-      "date": "2026-12-14T08:30:00.000Z",
-      "title": "ElevenLabs opens office in Bengaluru, signs second MOU with Government of Karnataka",
-      "text": "ElevenLabs opens its first office in India, in Bengaluru, and signs a second MOU with the Government of Karnataka",
-      "product": "ElevenLabs",
-      "url": "https://elevenlabs.io/blog/elevenlabs-bengaluru-office-karnataka-mou",
-      "auto": true,
-      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/mavmbn7xc8p-first-office-in-india-now-open-portrait.webp"
     },
     {
       "date": "2026-12-11T22:48:24.000Z",
@@ -430,23 +489,6 @@
       "text": "opencode-native is a new terminal client for OpenCode, written in Rust. It looks and works like the opencode TUI and uses the same server, which is included in the download. This is a preview. We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the sa…",
       "product": "OpenCode",
       "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.6",
-      "auto": true
-    },
-    {
-      "date": "2026-12-11T17:00:00.000Z",
-      "title": "14 of the top Nano Banana trends of 2026",
-      "text": "Now that Nano Banana 3 is here, look back at 14 of the top Nano Banana trends of 2026 — like miniature worlds and travel posters.",
-      "product": "Gemini",
-      "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026/",
-      "auto": true,
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/unnamed_2_ssSgq1S.max-600x600.format-webp.webp"
-    },
-    {
-      "date": "2026-12-11T15:53:01.000Z",
-      "title": "v0.40.22",
-      "text": "Conversation paging Ollama's MLX runtime now pages inactive conversations to disk and restores them when you come back. Returning to a long chat after the model was unloaded, another model was used, or Ollama restarted, picks up from the last saved checkpoint instead of reproces…",
-      "product": "Ollama",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
       "auto": true
     },
     {
@@ -466,47 +508,6 @@
       "url": "https://ain.ua/2026/12/11/deepseek-planuje-viiti-na-birzu-z-ocinkoiu-250-mlrd/",
       "auto": true,
       "image": "https://cdn.ain.ua/ua/articles/2026-12-11/C61Is8f5hMUJfZqt2uWpyh0LYZUWlg6PTgvvXpzE.webp"
-    },
-    {
-      "date": "2026-12-11T07:40:00.000Z",
-      "title": "Anthropic запустила каталог Explore для обміну ШІ-інструментами Claude: як він працює",
-      "text": "Команди зможуть знаходити інструменти, створені колегами за допомогою Claude, користуватися ними або адаптувати під власні потреби.",
-      "product": "AIN.UA",
-      "url": "https://ain.ua/2026/12/10/anthropic-zapustila-katalog-explore-dlia-obminu-si-instrumentami-claude/",
-      "auto": true,
-      "image": "https://cdn.ain.ua/ua/articles/2026-12-10/ePY7tIEP6CaqDcTKpylmH9ib9lnLiDvgIP9Hi0zl.webp"
-    },
-    {
-      "date": "2026-12-11T00:00:00.000Z",
-      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-      "text": "",
-      "product": "Hugging Face",
-      "url": "https://huggingface.co/blog/training-swarms-part-2",
-      "auto": true
-    },
-    {
-      "date": "2026-12-10T23:47:56.000Z",
-      "title": "v0.40.22-rc2: mlx: expire unused disk caches and clarify disk limits (#20323)",
-      "text": "mlx: expire unused disk caches and clarify disk limits Expire unused disk checkpoints after 24 hours by default, configurable with OLLAMA_KV_CACHE_DISK_TTL. Clean up at startup, on model loads and unloads, and every five minutes. Stop cleanup during server shutdown. Refine the s…",
-      "product": "Ollama",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2",
-      "auto": true
-    },
-    {
-      "date": "2026-12-10T22:01:44.000Z",
-      "title": "Update on the May 2026 GitHub security incident",
-      "text": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. The post Update on the May 2026 GitHub security incident appeared first on The GitHub Blog .",
-      "product": "GitHub",
-      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-10T18:12:38.000Z",
-      "title": "v1.63.0",
-      "text": "🐛 Bug Fixes Deliver subdirectory hints in tool results to preserve the prompt cache #14144 Avoid reloading ancestor hints #13223 Default to Claude Sonnet 5.5 for Anthropic provider #14126 Preserve reasoning item id in ThinkingContentBlock and replay #13683 Omit description fiel…",
-      "product": "Goose",
-      "url": "https://github.com/aaif-goose/goose/releases/tag/v1.63.0",
-      "auto": true
     }
   ]
 }
