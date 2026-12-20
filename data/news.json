@@ -1,6 +1,47 @@
 {
   "items": [
     {
+      "date": "2026-12-20T06:36:25.000Z",
+      "title": "v2.6.6",
+      "text": "release: v2.6.6",
+      "product": "OpenCode",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.6",
+      "auto": true
+    },
+    {
+      "date": "2026-12-19T21:22:27.000Z",
+      "title": "v2.6.5",
+      "text": "Highlights Configurable Prompt Shortcuts : In Settings › Shortcuts › Prompt , you can rebind all five send and newline actions, including using Mod+Enter to send and Enter for a newline. ( #73023 ) Project Sidebar Actions : Hover a project group’s header to start a session in th…",
+      "product": "OpenCode",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.5",
+      "auto": true
+    },
+    {
+      "date": "2026-12-19T21:04:12.000Z",
+      "title": "v0.40.25",
+      "text": "What's Changed mlxrunner: draft the next block behind a lone verification by @jaingaurav in #20590 mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in #20649 cmd: skip opening a browser for signin on headless Linux by @BruceMacD in #20662 mlxrunner…",
+      "product": "Ollama",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+      "auto": true
+    },
+    {
+      "date": "2026-12-19T12:45:00.000Z",
+      "title": "Google представила Gemini Helium, яка замінила ШІ-модель Hydrogen у застосунку Gemini. Вона вдвічі швидша за попередницю у програмуванні",
+      "text": "Компанія Google запустила нову модель штучного інтелекту Gemini Helium, орієнтовану на великі обсяги завдань, паралельну роботу субагентів і багатоетапні робочі процеси. Вона вже доступна розробникам, корпоративним клієнтам і всім користувачам Gemini. Що дає платна підписка?",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/google-zaminyla-hidrohen-na-helii-v-gemini-1797682840",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/25/25/60/20/derived/9dffc0802cfaefe24e9db7e7f3b251a5.webp"
+    },
+    {
+      "date": "2026-12-19T07:55:59.000Z",
+      "title": "v0.40.25-rc0: Add muse-glimmer-1.5 (#20680)",
+      "text": "mlxrunner: support Muse Glimmer 1.5 Normalize Hugging Face embeddings after lookup and use split-half RoPE for text and vision. Respect the vision position indexing flag while retaining the original flat checkpoint layout. Select the Glimmer 1.5 renderer for numeric reasoning bu…",
+      "product": "Ollama",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
+      "auto": true
+    },
+    {
       "date": "2026-12-19T04:06:00.000Z",
       "title": "iOS 27.4: что известно о новой ОС",
       "text": "Компания Apple выпустила первую бета-версию iOS 27.4, в коде которой обнаружены новые функции умного поиска Ask Music и Ask the App Store. Также обновление приносит обратный поиск по изображениям в Safari и расширенные настройки речи для Siri AI.",
@@ -190,15 +231,6 @@
       "auto": true
     },
     {
-      "date": "2026-12-18T11:27:00.000Z",
-      "title": "ШІ Claude виявив сотні потенційних біологічних відкриттів — Anthropic оприлюднила їх і виділяє до $100 млн на гранти",
-      "text": "Протягом двох місяців тисячі ШІ-агентів Claude аналізували відкриті геномні дані. У результаті вони виявили десятки тисяч потенційних знахідок, які свідчать про те, що деякі організми можуть використовувати ДНК у раніше невідомі способи.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/shi-claude-vyiavyv-sotni-potentsiinykh-biolohichnykh-vidkryttiv-1797591105",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/29/61/35/04/derived/5095bf8fac67103bd4f5a09658611377.webp"
-    },
-    {
       "date": "2026-12-18T11:23:36.000Z",
       "title": "ФБР не смогло, а ИИ смог: документы Эпштейна собрали из 10 000 клочков",
       "text": "ФБР так и не смогло собрать измельченные документы Джеффри Эпштейна, а 20-летний студент справился с этой задачей с помощью ИИ. Тейс Симониан, студент Стэнфорда и бывший стажер OpenAI, прогнал через модель GPT-6.3 Astra фотографии тысяч полосок бумаги и получил 182 страницы текс…",
@@ -257,27 +289,11 @@
       "auto": true
     },
     {
-      "date": "2026-12-18T01:35:11.000Z",
-      "title": "v0.40.24-rc2",
-      "text": "llama.cpp: version bump b13448 ( #20648 )",
-      "product": "Ollama",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2",
-      "auto": true
-    },
-    {
       "date": "2026-12-18T00:58:37.000Z",
       "title": "Corrected VS Code agent counts in Copilot usage metrics",
       "text": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has. The post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub…",
       "product": "GitHub Copilot",
       "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-18T00:39:27.000Z",
-      "title": "v0.40.24-rc1: server: abort interrupted cloud responses after gin recovery (#20566)",
-      "text": "server: abort interrupted cloud responses after gin recovery server: combine early cloud response failure tests Co-authored-by: milennalim 6766266+milennalim@users.noreply.github.com",
-      "product": "Ollama",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1",
       "auto": true
     },
     {
@@ -306,6 +322,14 @@
     },
     {
       "date": "2026-12-18T00:00:00.000Z",
+      "title": "Bionic ties for #1 in Hugging Face's agentic harness evaluation",
+      "text": "Bionic had the lowest cost per trial of the six harnesses tied for first.",
+      "product": "LM Studio",
+      "url": "https://lmstudio.ai/blog/bionic-harness-leaderboard",
+      "auto": true
+    },
+    {
+      "date": "2026-12-18T00:00:00.000Z",
       "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
       "text": "",
       "product": "Hugging Face",
@@ -327,14 +351,6 @@
       "text": "Spin is a new way to create on Suno that lets you shape your song in real time.",
       "product": "Suno",
       "url": "https://suno.com/blog/start-a-spin-a-new-way-to-create-on-suno",
-      "auto": true
-    },
-    {
-      "date": "2026-12-17T20:43:56.000Z",
-      "title": "v2.6.3",
-      "text": "Highlights Home is back : Home returns to the Desktop sidebar and titlebar, listing every project's sessions by day, grouped by server, with Alt+Home / Cmd+B to open it. Settings now lives on Home instead of the sidebar and titlebar. ( #72242 ) Web UI auth and crash fixes : Send…",
-      "product": "OpenCode",
-      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.3",
       "auto": true
     },
     {
@@ -360,15 +376,6 @@
       "product": "Hugging Face",
       "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
       "auto": true
-    },
-    {
-      "date": "2026-12-17T17:08:33.000Z",
-      "title": "Университет не заметил подмены: ИИ-агент прошел за студента всю учебную программу",
-      "text": "Американский программист превратил обучение в эксперимент по автоматизации: ИИ выполнял задания, имитировал его стиль и отвечал преподавателям",
-      "product": "hi-tech.ua",
-      "url": "https://hi-tech.ua/universitet-ne-zametil-podmeny-ii-agent-proshel-za-studenta-vsyu-uchebnuyu-programmu/",
-      "auto": true,
-      "image": "https://hi-tech.ua/wp-content/uploads/2026/05/robota-ta-shi-300x169.webp"
     },
     {
       "date": "2026-12-17T17:00:00.000Z",
@@ -416,11 +423,11 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp"
     },
     {
-      "date": "2026-12-17T12:59:06.000Z",
-      "title": "v2.6.1",
-      "text": "Highlights Web UI upgrade fixes : Restore v2.5.1 web tabs and settings, show the real version and channel, and lazy-load secondary Wasm chunks. ( #72087 , #72078 , #72045 , #72081 , #72085 , #72092 ) WSL and Linux startup : Fix WSL sidecar hangs on Windows and fall back to the b…",
-      "product": "OpenCode",
-      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.1",
+      "date": "2026-12-17T12:00:29.000Z",
+      "title": "От аматорской камеры до ИИ и дронов: бывший режиссёр «Орла и решки» о том, как изменились съёмки",
+      "text": "Режиссёр-постановщик Евгений Синельников впервые стал известен после того, как начал работать в качестве режиссёра и соавтора проекта «Орел и решка», где впоследствии также попробовал себя в роли ведущего, запомнившегося зрителям своей харизмой. Сегодня Евгений снимает проекты,…",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/articles/ot-amatorskoj-kamery-do-yy-y-dronov-byvshyj-rezhyssyor-orla-y-reshky-o-tom-kak-yzmenylys-syomky/",
       "auto": true
     },
     {
@@ -458,22 +465,6 @@
       "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/u4m6g6qpb4-ai-agent-use-cases-in-banking-landscape.webp"
     },
     {
-      "date": "2026-12-17T08:20:57.000Z",
-      "title": "ИИ «воскресил» звезду «Унесенных ветром», и сын актера это одобрил",
-      "text": "«Король Голливуда» Кларк Гейбл, звезда «Унесенных ветром», снова сыграет главную роль, хотя умер в 1960 году. Его цифровую копию создали с помощью ИИ для короткого сериала, и разрешение на это дала семья актера. Пока Гильермо дель Торо говорит, что лучше умрет, чем прикоснется к…",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/yy-voskresyl-zvezdu-unesennyh-vetrom-y-syn-aktera-eto-odobryl/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-17T07:39:44.000Z",
-      "title": "Самая мощная модель ИИ от Google: на что способен Gemini Titanium",
-      "text": "Google представила Gemini Titanium — представила свою самую мощную на данный момент модель ИИ для кибербезопасности, доступ к которой ограничен.",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/samaya-moshhnaya-model-yy-ot-google-na-chto-sposoben-gemini-titanium/",
-      "auto": true
-    },
-    {
       "date": "2026-12-17T07:31:00.000Z",
       "title": "Інженер доручив ШІ навчатися замість нього й отримав диплом: як відреагували в університеті",
       "text": "Студент пройшов 22 курси без самостійного вивчення матеріалів, а під час обовʼязкових відеорозмов із викладачами зачитував відповіді, які генерував агент.",
@@ -506,6 +497,15 @@
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
       "auto": true,
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini.max-600x600.format-webp_jw3bj7r.webp"
+    },
+    {
+      "date": "2026-12-16T18:18:00.000Z",
+      "title": "Хакери створили вірус AI-Hulud, який заражає ШІ-агентів для написання коду",
+      "text": "Шкідлива програма поширюється через файли з інструкціями для ШІ та може викрадати облікові дані розробників. Наразі дослідники виявили зараження 385 репозиторіїв.",
+      "product": "AIN.UA",
+      "url": "https://ain.ua/2026/12/16/xakeri-stvorili-virus-ai-hulud-iakii-zarazaje-si-agentiv-dlia-napisannia-kodu/",
+      "auto": true,
+      "image": "https://cdn.ain.ua/ua/articles/2026-12-16/Co59GZmD9CJMmcoqhvEnmFtx1sbVUcPqpDZTJpOP.webp"
     }
   ]
 }
