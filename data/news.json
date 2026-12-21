@@ -1,9 +1,88 @@
 {
   "items": [
     {
-      "date": "2026-12-20T06:36:25.000Z",
+      "date": "2026-12-21T07:46:00.000Z",
+      "title": "Claude більше не допомагатиме навчати нові LLM. Anthropic побоюється, що ШІ прискорить створення моделей, які люди не зможуть контролювати",
+      "text": "Anthropic посилює обмеження на використання Claude для досліджень у сфері штучного інтелекту. Починаючи з наступної моделі Opus, чатбот блокуватиме частину запитів, пов’язаних зі створенням і навчанням великих мовних моделей (LLM). У компанії побоюються, що ШІ може прискорити ро…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/claude-bilshe-ne-dopomahatyme-navchaty-novi-llm-anthropic-poboiuietsia-shcho-shi-pryskoryt-stvorennia-modelei-iaki-liudy-ne-zmozhut-kontroliuvaty-1797829941",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/19/09/06/04/derived/8d3df2aa98e7a195abe4d51a00165c5f.webp"
+    },
+    {
+      "date": "2026-12-21T07:30:00.000Z",
+      "title": "Більше не треба шукати SMM-ника? Українець, який допомагав створювати Reface, запустив Muza AI для малого бізнесу. Стартап з п'ятьма ШІ-помічниками залучив $100 000",
+      "text": "Український підприємець Андрій Коноваленко, чия компанія ONCREATE брала участь у створенні першої версії застосунку Reface, запустив Muza AI. Це ШІ-сервіс для малого бізнесу та кріейторів, який допомагає аналізувати сторінки в соцмережах, планувати публікації та створювати відео…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/muza-ai-1797831765",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/26/40/42/60/derived/f71c2d85932a70c9ad9949be9510fc7d.webp"
+    },
+    {
+      "date": "2026-12-21T07:10:00.000Z",
+      "title": "OpenAI заявила, що її ШІ розв'язав 60-річну математичну задачу за $1 млн. Доказ займає 900 сторінок",
+      "text": "OpenAI повідомила про ще один прорив у математичних дослідженнях: внутрішня модель компанії нібито довела гіпотезу Бірча — Свіннертона-Даєра (Birch and Swinnerton-Dyer conjecture). Це одна із семи найскладніших математичних задач тисячоліття, за розв’язання якої передбачена наго…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/openai-1797829417",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/14/86/67/68/derived/408dbc6338f55c9ac64ec7484cadfba1.webp"
+    },
+    {
+      "date": "2026-12-21T06:00:00.000Z",
+      "title": "ШІ забирає роботу в джунів? Anthropic зафіксувала тривожні сигнали на ринку праці",
+      "text": "Компанія Anthropic опублікувала новий звіт Economic Index, у якому дослідила вплив штучного інтелекту на продуктивність, зарплати та зайнятість у США. Поки що статистика не свідчить про масове витіснення працівників через ШІ. Водночас дослідники помітили погіршення ситуації з пр…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/shi-zabyraie-robotu-v-dzhuniv-anthropic-zafiksuvala-tryvozhni-syhnaly-na-rynku-pratsi-ssha-1797828772",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/54/29/69/73/derived/94cf95c4dbd7aa4dbb17b9a223b9cd84.webp"
+    },
+    {
+      "date": "2026-12-21T05:08:38.000Z",
+      "title": "Gemini Helium обошла предыдущую модель Google в тестах",
+      "text": "Google анонсировала новую модель ИИ Gemini Helium, которая работает значительно быстрее и дешевле предшественницы Hydrogen.",
+      "product": "hi-tech.ua",
+      "url": "https://hi-tech.ua/gemini-helium-oboshla-predydushhuyu-model-google-v-testah/",
+      "auto": true,
+      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/797e21e48a2882952e35fa255afdd2a7-300x169.webp"
+    },
+    {
+      "date": "2026-12-20T15:57:13.000Z",
+      "title": "v2.6.7",
+      "text": "release: v2.6.7",
+      "product": "OpenCode",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
+      "auto": true
+    },
+    {
+      "date": "2026-12-20T12:33:00.000Z",
+      "title": "OpenAI додала ШІ-інтерфейс Skydive у застосунок ChatGPT Windows. Функція буде тимасово безплатна у тарифах Plus і Business Standard",
+      "text": "Компанія OpenAI додала режим голосового керування комп’ютером Skydive у десктопний застосунок ChatGPT для Windows. До 2 січня 2027 року передплатники тарифів ChatGPT Plus і Business Standard можуть безплатно користуватися функцією на Windows та macOS до однієї години на тиждень.",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/skydive-na-windows-1797769361",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/64/81/22/23/derived/9ec2e23ddfe86a35231fad5fd78da80f.webp"
+    },
+    {
+      "date": "2026-12-20T08:57:00.000Z",
+      "title": "Керівник безпеки ШІ Google DeepMind звільнився і заявив, що «ШІ вже за рік може вийти з-під контролю», бо швидко вчиться приховувати свої наміри",
+      "text": "Дослідник Ніл Нанда залишив Google DeepMind, пояснивши це тим, що розвиток штучного інтелекту випереджає можливості контролю: за його прогнозом, уже за 6–12 місяців моделі навчаться приховувати свої наміри у внутрішніх станах, і відстежувати їх через «ланцюг думок» стане неможли…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/ai-doomsday-is-near-1797755874",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/40/56/70/03/derived/848748bc861a61c9b0f5d03e4bd10773.webp"
+    },
+    {
+      "date": "2026-12-20T07:40:46.000Z",
+      "title": "«Газлайтинг» и «отравление»: почему Anthropic умалчивала о бунте Claude Mythos",
+      "text": "Anthropic обнародовала эпизод из майских внутренних тестов: модель Claude Mythos Preview отказалась выполнять задание, сославшись на правило, которое сама записала в свой файл памяти, а когда человек удалил это правило, вернула его обратно и никого об этом не предупредила. Описа…",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/gazlajtyng-y-otravlenye-pochemu-anthropic-umalchyvala-o-bunte-claude-mythos/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-20T07:28:46.000Z",
       "title": "v2.6.6",
-      "text": "release: v2.6.6",
+      "text": "Highlights GUI plugins on Web and remote servers : Experimental GUI plugins now work in OpenCode Web and with remote servers in Desktop, isolated per server while your host server's plugins stay loaded. ( #73679 , #73713 ) Refined sidebar headers and grouping : Collapsible Pinne…",
       "product": "OpenCode",
       "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.6",
       "auto": true
@@ -23,15 +102,6 @@
       "product": "Ollama",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
       "auto": true
-    },
-    {
-      "date": "2026-12-19T12:45:00.000Z",
-      "title": "Google представила Gemini Helium, яка замінила ШІ-модель Hydrogen у застосунку Gemini. Вона вдвічі швидша за попередницю у програмуванні",
-      "text": "Компанія Google запустила нову модель штучного інтелекту Gemini Helium, орієнтовану на великі обсяги завдань, паралельну роботу субагентів і багатоетапні робочі процеси. Вона вже доступна розробникам, корпоративним клієнтам і всім користувачам Gemini. Що дає платна підписка?",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/google-zaminyla-hidrohen-na-helii-v-gemini-1797682840",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/25/25/60/20/derived/9dffc0802cfaefe24e9db7e7f3b251a5.webp"
     },
     {
       "date": "2026-12-19T07:55:59.000Z",
@@ -93,24 +163,6 @@
       "auto": true
     },
     {
-      "date": "2026-12-18T17:03:12.000Z",
-      "title": "Умерший в 1960 году Кларк Гейбл появится в новом сериале благодаря ИИ",
-      "text": "«Король Голливуда» Кларк Гейбл снова сыграет главную роль благодаря технологиям искусственного интеллекта.",
-      "product": "hi-tech.ua",
-      "url": "https://hi-tech.ua/ii-voskresil-klarka-gejbla-zvezda-unesennyh-vetrom-snova-sygraet-glavnuyu-rol-s-odobreniya-semi/",
-      "auto": true,
-      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/clark-gable-gone-with-the-wind-1-835x470-1-300x169.webp"
-    },
-    {
-      "date": "2026-12-18T16:00:00.000Z",
-      "title": "Шепіт, черги в кабінки та підслуховування промптів: як розмови з ШІ-агентами змінюють сучасні офіси",
-      "text": "По всьому світу стукіт клавіш поступово поступається іншому фоновому шуму. Використовуючи голосові інструменти на кшталт Wispr Flow та нещодавно запущеного OpenAI Skydive, одні працівники надиктовують нотатки замість того, щоб друкувати, а інші ставлять запитання, роздають завда…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/v-ofisakh-staie-huchnishe-zamist-stukotu-klavish-rozmovy-pratsivnykiv-iz-shi-ahentamy-1797607820",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/24/05/97/39/derived/fccc36f891cc7e7698003d5f388c18ac.webp"
-    },
-    {
       "date": "2026-12-18T16:00:00.000Z",
       "title": "Adding custom CodeQL queries to Code Scanning",
       "text": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
@@ -137,24 +189,6 @@
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp"
     },
     {
-      "date": "2026-12-18T15:56:00.000Z",
-      "title": "ШІ допоміг науковцям відновити втрачені рядки 3000-річного епосу. Твір могли використовувати як політичну пропаганду",
-      "text": "ШІ допоміг дослідниками відновити втрачені уривки стародавнього «Епосу про Ерру». Як виявилося, тисячі років тому цей твір могли використовувати для виправдання знищення Вавилонії.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/shi-shka-zibrala-vavylonskyi-tekst-1797608280",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/23/82/87/14/derived/deac101960c2b3be4178b6e3b394eb5c.webp"
-    },
-    {
-      "date": "2026-12-18T13:57:00.000Z",
-      "title": "Зірка OnlyFans звинуватила ШІ в падінні своїх доходів на 35%",
-      "text": "Американська авторка контенту для OnlyFans Софі Рейн, чий сукупний заробіток на платформі сягнув $121 млн, повідомила про зниження свого щомісячного доходу на 35% у період із травня по жовтень. Вона пов’язала це з поширенням ШІ-контенту та віртуальних компаньйонів.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/shi-vytisniaie-avtoriv-kontentu-dlia-doroslykh-1797600716",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/26/11/73/98/derived/79070a6500779bf5ddbe052ca1227b51.webp"
-    },
-    {
       "date": "2026-12-18T13:44:56.000Z",
       "title": "Siri найдет? Apple тестирует новый поиск в Apple Music и App Store",
       "text": "Apple работает над новым способом поиска в Apple Music и App Store на основе ИИ.",
@@ -179,24 +213,6 @@
       "auto": true
     },
     {
-      "date": "2026-12-18T12:52:00.000Z",
-      "title": "ЄС запровадив санкції проти сервісів, які допомагали росіянам оплачувати ChatGPT, Claude та інші закордонні підписки",
-      "text": "Росіянам може стати складніше оплачувати підписки на закордонні ШІ-сервіси, стримінгові платформи чи інші онлайн-сервіси. Під нові санкції ЄС потрапили платіжні сервіси, через які росіяни могли придбати доступ до популярних цифрових продуктів.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/yes-zaprovadyv-sanktsii-proty-servisiv-iaki-dopomahaly-rosiianam-oplachuvaty-chatgpt-claude-ta-inshi-zakordonni-pidpysky",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/48/27/30/62/derived/c1bddf7441d6e8a7b007b110503227d5.webp"
-    },
-    {
-      "date": "2026-12-18T12:45:00.000Z",
-      "title": "Meta відкрила доступ розробникам до голосової моделі Muse Realtime Voice: вона дешевша за Gemini Live від Google",
-      "text": "Компанія Meta у четвер відкрила розробникам доступ до Muse Realtime Voice — моделі мовлення, яка працює в основі її ШІ-агента Muse. Модель доступна через Meta Model API, а також на платформах LiveKit і Pipecat.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/muse-realtime-voice",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/32/54/44/90/derived/86b8b54a3a192d74a40d92ce20c78d02.webp"
-    },
-    {
       "date": "2026-12-18T12:00:00.000Z",
       "title": "How a dub knows how long each line has to be",
       "text": "Eleven Dubbing v2.5 uses a translation model built for dubbing, balancing meaning, natural phrasing, and timing. Read how researchers built it.",
@@ -215,14 +231,6 @@
       "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/pmygaaegw88-Logo_MyConnecting_Orange_Violet-01-9.webp"
     },
     {
-      "date": "2026-12-18T11:30:33.000Z",
-      "title": "v2.6.4",
-      "text": "Highlights Sessions sidebar is back and consolidated : Set it up your way: stick with top Tabs, or flip to the sidebar for a clean, ungrouped list of open tabs in your own order (or all recent sessions). Want more structure? Group open tabs by project, add shared sections, or gr…",
-      "product": "OpenCode",
-      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.4",
-      "auto": true
-    },
-    {
       "date": "2026-12-18T11:30:00.000Z",
       "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
       "text": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
@@ -237,15 +245,6 @@
       "product": "ITC.ua",
       "url": "https://itc.ua/news/fbr-ii-dokumenty-epshtejna-iz-10000-klochkov/",
       "auto": true
-    },
-    {
-      "date": "2026-12-18T08:05:13.000Z",
-      "title": "Google Поиск будет доступен учащимся школ США, но без ИИ",
-      "text": "Google заключила соглашение с FTC и выплатит $1 млрд из-за внедрения функций искусственного интеллекта для детей без согласия родителей.",
-      "product": "hi-tech.ua",
-      "url": "https://hi-tech.ua/google-poisk-budet-dostupen-uchashhimsya-shkol-ssha-no-bez-ii/",
-      "auto": true,
-      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/b156a7f527dbcd634bd0acbfa4e7dfaa-300x169.webp"
     },
     {
       "date": "2026-12-18T08:00:00.000Z",
