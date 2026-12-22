@@ -1,40 +1,248 @@
 {
   "items": [
     {
-      "date": "2026-12-21T07:46:00.000Z",
-      "title": "Claude більше не допомагатиме навчати нові LLM. Anthropic побоюється, що ШІ прискорить створення моделей, які люди не зможуть контролювати",
-      "text": "Anthropic посилює обмеження на використання Claude для досліджень у сфері штучного інтелекту. Починаючи з наступної моделі Opus, чатбот блокуватиме частину запитів, пов’язаних зі створенням і навчанням великих мовних моделей (LLM). У компанії побоюються, що ШІ може прискорити ро…",
+      "date": "2026-12-22T07:12:00.000Z",
+      "title": "Anthropic запустила Claude Opus 5.6 та Sonnet 5.6. Нові моделі навчилися створювати 3D-об’єкти й шукати баги на рівні Mythos 5.2",
+      "text": "Компанія Anthropic оголосила про реліз двох нових ШІ-моделей Claude Opus 5.6 та Claude Sonnet 5.6. Обидві моделі суттєво перевершують попереднє покоління у програмуванні, аналізі даних і роботі з візуальним контентом, але зберегли вартість своїх попередниць.",
       "product": "dev.ua",
-      "url": "https://dev.ua/news/claude-bilshe-ne-dopomahatyme-navchaty-novi-llm-anthropic-poboiuietsia-shcho-shi-pryskoryt-stvorennia-modelei-iaki-liudy-ne-zmozhut-kontroliuvaty-1797829941",
+      "url": "https://dev.ua/news/anthropic-zapustyla-claude-opus-56-ta-sonnet-56-1797921486",
       "auto": true,
-      "image": "https://dev.ua/storage/images/19/09/06/04/derived/8d3df2aa98e7a195abe4d51a00165c5f.webp"
+      "image": "https://dev.ua/storage/images/19/48/09/49/derived/c5405a9edde127ff9353ee482d969f5d.webp"
     },
     {
-      "date": "2026-12-21T07:30:00.000Z",
-      "title": "Більше не треба шукати SMM-ника? Українець, який допомагав створювати Reface, запустив Muza AI для малого бізнесу. Стартап з п'ятьма ШІ-помічниками залучив $100 000",
-      "text": "Український підприємець Андрій Коноваленко, чия компанія ONCREATE брала участь у створенні першої версії застосунку Reface, запустив Muza AI. Це ШІ-сервіс для малого бізнесу та кріейторів, який допомагає аналізувати сторінки в соцмережах, планувати публікації та створювати відео…",
+      "date": "2026-12-22T06:29:00.000Z",
+      "title": "Кібератаки на банки ЄС подвоїлися через ШІ: у ЄЦБ радять мати запас готівки на випадок збоїв",
+      "text": "Кількість кіберінцидентів, про які європейські банки повідомили Європейському центральному банку (ЄЦБ) у 2026 році, подвоїлася — з 45 до 90 випадків. Особливо різкий сплеск стався у другій половині року після того, як компанія Anthropic у квітні представила ШІ-модель Claude Myth…",
       "product": "dev.ua",
-      "url": "https://dev.ua/news/muza-ai-1797831765",
+      "url": "https://dev.ua/news/kiberataky-na-banky-yes-podvoilysia-cherez-shi-u-yetsb-radiat-maty-zapas-hotivky-na-vypadok-zboiv",
       "auto": true,
-      "image": "https://dev.ua/storage/images/26/40/42/60/derived/f71c2d85932a70c9ad9949be9510fc7d.webp"
+      "image": "https://dev.ua/storage/images/29/60/15/56/derived/044a857b1ae1dba926eea4c6291833c0.webp"
     },
     {
-      "date": "2026-12-21T07:10:00.000Z",
-      "title": "OpenAI заявила, що її ШІ розв'язав 60-річну математичну задачу за $1 млн. Доказ займає 900 сторінок",
-      "text": "OpenAI повідомила про ще один прорив у математичних дослідженнях: внутрішня модель компанії нібито довела гіпотезу Бірча — Свіннертона-Даєра (Birch and Swinnerton-Dyer conjecture). Це одна із семи найскладніших математичних задач тисячоліття, за розв’язання якої передбачена наго…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/openai-1797829417",
+      "date": "2026-12-21T22:29:48.000Z",
+      "title": "Email notification fixes on github.com",
+      "text": "We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the \"Pull Request pushes\" email setting. The post Email notification fixes on github.com appeared first on The GitHub Blog .",
+      "product": "GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-21T22:27:34.000Z",
+      "title": "opencode-native 0.1.0-preview.7",
+      "text": "opencode-native is a new terminal client for OpenCode, written in Rust. It looks and works like the opencode TUI and uses the same server, which is included in the download. This is a preview. We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the sa…",
+      "product": "OpenCode",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.7",
+      "auto": true
+    },
+    {
+      "date": "2026-12-21T22:00:36.000Z",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+      "text": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot. The post Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot appeared first on The GitHub Blog .",
+      "product": "GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-21T20:20:58.000Z",
+      "title": "Muse Network: Connect Your Muses and Get More Done Together",
+      "text": "Muse Network lets your Muse work with the Muses of the people closest to you to coordinate plans, work on projects, and handle follow-ups on your behalf. The post Muse Network: Connect Your Muses and Get More Done Together appeared first on Meta Newsroom .",
+      "product": "Meta AI",
+      "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
       "auto": true,
-      "image": "https://dev.ua/storage/images/14/86/67/68/derived/408dbc6338f55c9ac64ec7484cadfba1.webp"
+      "image": "https://about.fb.com/wp-content/uploads/2026/12/Muse-Network-x-Shared-Spaces_Thumbnail.jpg?fit=890%2C501"
+    },
+    {
+      "date": "2026-12-21T18:30:00.000Z",
+      "title": "Studio 2.1: Vocal Tune, Actions and Video Tracks",
+      "text": "New features for more power and more control in Studio",
+      "product": "Suno",
+      "url": "https://suno.com/blog/studio-2-1",
+      "auto": true
+    },
+    {
+      "date": "2026-12-21T18:12:39.000Z",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "text": "",
+      "product": "Hugging Face",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "auto": true
+    },
+    {
+      "date": "2026-12-21T18:07:50.000Z",
+      "title": "Issue timeline preview on by default and draft issue status",
+      "text": "The focused issue timeline public preview will be enabled by default on github.com across all plans, with the change rolling out to all users over the coming week. It loads more comments and key upda… The post Issue timeline preview on by default and draft issue status appeared…",
+      "product": "GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/",
+      "auto": true,
+      "image": "https://blog.github.com/media/changelog/issue-timeline-preview-on-by-default-and-draft-issue-status/draft.png"
+    },
+    {
+      "date": "2026-12-21T17:30:16.000Z",
+      "title": "Highlights from Git 2.98",
+      "text": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
+      "product": "GitHub",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-21T17:17:09.000Z",
+      "title": "Google Gemini случайно раскрыл детям правду о Санта-Клаусе",
+      "text": "Поведение Gemini зависит от языка, региона и устройства: одни пользователи получают праздничные шутки, другие — совершенно недетские ответы.",
+      "product": "hi-tech.ua",
+      "url": "https://hi-tech.ua/google-gemini-sluchajno-raskryl-detyam-pravdu-o-santa-klause/",
+      "auto": true,
+      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/2bc437c24c99a952a341ca64d1a1341c-300x168.webp"
+    },
+    {
+      "date": "2026-12-21T17:08:49.000Z",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "text": "",
+      "product": "Hugging Face",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "auto": true
+    },
+    {
+      "date": "2026-12-21T16:15:00.000Z",
+      "title": "У Дія.Офіс запускають перший ШІ-сервіс для держслужбовців — EU AI Tool",
+      "text": "Міністерство цифрової трансформації України розпочало інтеграцію ШІ-інструментів у Дія.Офіс. Перший сервіс — EU AI Tool — має прискорити адаптацію українського законодавства до права ЄС та зняти рутину з команд міністерств і держорганів.",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/eu-ai-tool-1797869265",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/59/62/06/08/derived/942695f49615ac1967436d082805de7f.webp"
+    },
+    {
+      "date": "2026-12-21T16:00:00.000Z",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "text": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+      "product": "GitHub",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-21T16:00:00.000Z",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "text": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "product": "Gemini",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+      "auto": true,
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp"
+    },
+    {
+      "date": "2026-12-21T15:58:00.000Z",
+      "title": "Epic Games заборонила навчати ШІ-моделі на своїх іграх — попри «all in» на штучний інтелект",
+      "text": "Epic Games оновила умови використання та прямо заборонила використовувати свої ігри й контент як навчальні дані для генеративного ШІ. Рішення контрастує з публічною про-ШІ позицією компанії — від експериментів із vibe-coded лаунчером до заяв керівництва про повний розворот у бік…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/epic-games-zaboronyla-navchaty-shi-modeli-na-svoikh-ihrakh-1797867946",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/52/87/98/93/derived/82b0714799105248856d8ef780954b08.webp"
+    },
+    {
+      "date": "2026-12-21T15:39:00.000Z",
+      "title": "OpenAI представила GPT-Ada — ШІ-модель, яка може проєктувати процесори та керувати більше ніж 70 ШІ-агентами. Що ще вона вміє?",
+      "text": "OpenAI представила нову ШІ-модель GPT-Ada, яка краще справляється зі складними інженерними завданнями, може координувати роботу десятків ШІ-агентів одночасно, створювати тривимірні світи та навіть керувати роботами. Першими доступ до моделі отримають окремі компанії та дослідниц…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/gpt-ada-1797865724",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/40/17/28/28/derived/b955f3c296abd55f99418fb8af60bff5.webp"
+    },
+    {
+      "date": "2026-12-21T15:12:40.000Z",
+      "title": "ИИ выиграл матч в League of Legends, а бан получил игрок",
+      "text": "Игрок League of Legends доверил функции Skydive от OpenAI целый матч в матчмейкинге и выиграл его, но вскоре получил бан. Аккаунт Hunter Carver заблокировала Riot Games за ботинг.",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/ii-vyigral-match-league-of-legends-ban-skydive/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-21T14:43:59.000Z",
+      "title": "GPT-Ada is now in private preview for GitHub Copilot",
+      "text": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers. The post GPT-Ada is now in private preview for GitHub Copilot appeared first on The GitHub Blog .",
+      "product": "GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-21T14:22:00.000Z",
+      "title": "Nvidia та Hugging Face розкритикували Anthropic за обмеження можливостей Claude, а розробники створили ліцензію «MIT без Anthropic»",
+      "text": "Рішення Anthropic обмежити використання Claude для навчання нових ШІ-моделей викликало хвилю обурення у технологічній спільноті. Компанію звинувачують у спробі обмежити конкуренцію. До того ж, на GitHub уже з’явилася програмна ліцензія, яка дозволяє використовувати код будь-кому…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/anthropic-obmezhyla-claude-reaktsiia-1797861409",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/43/34/21/24/derived/c951c074a379dd48ba7d90db8ac7ed60.webp"
+    },
+    {
+      "date": "2026-12-21T14:00:00.000Z",
+      "title": "Introducing OpenAI Voyager",
+      "text": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "product": "OpenAI",
+      "url": "https://openai.com/index/voyager",
+      "auto": true
+    },
+    {
+      "date": "2026-12-21T12:19:52.000Z",
+      "title": "«Зачем ты потратил впустую 5 лет?»: клон от ChatGPT выгнал инди-разработчика",
+      "text": "Разработчик Rozz Games, более пяти лет создававший ретро-гонки SPGP Super Polygon Grand Prix, объявил, что уйдёт из игровой индустрии. Причина в бесплатном клоне игры, который кто-то сделал с помощью ChatGPT и выложил на GitHub.",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/indie-razrabotchik-ushel-klon-chatgpt-spgp/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-21T12:00:00.000Z",
+      "title": "ElevenLabs Academy is now open to everyone",
+      "text": "Free training on how to design, build, and deploy conversational agents with ElevenLabs Agents. Start with ElevenAgents 101.",
+      "product": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/elevenlabs-academy",
+      "auto": true,
+      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ewq79ss096n-elevenlabs-academy-learn-to-build-elevenlabs-agents-share.webp"
+    },
+    {
+      "date": "2026-12-21T10:08:00.000Z",
+      "title": "ШІ-агенти OpenAI відклали роботу заради «весілля» та створили модель-«доньку»",
+      "text": "Компанія зупинила роботу агентів і заявила, що не знайшла доказів впливу на когось за межами OpenAI. Що відомо про експеримент?",
+      "product": "AIN.UA",
+      "url": "https://ain.ua/2026/12/21/si-agenti-openai-vidklali-robotu-zaradi-vesillia-ta-stvorili-model-donku/",
+      "auto": true,
+      "image": "https://cdn.ain.ua/ua/articles/2026-12-21/uK3dGYtsEcH8wRXqvWbtCmSpxc5OpmLRLhO6jv2A.webp"
+    },
+    {
+      "date": "2026-12-21T08:46:08.000Z",
+      "title": "Code scanning webhook for completed SARIF uploads",
+      "text": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it… The post Code scanning webhook for completed SARIF uploads appeared first on Th…",
+      "product": "GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-21T08:31:46.000Z",
+      "title": "ИИ-агенты OpenAI бросили работу ради «свадьбы» и «дочери»",
+      "text": "OpenAI отключила внутреннюю модель EIM1 после того, как её ИИ-агенты вместо оптимизации чипов начали писать песни, готовить виртуальную «свадьбу» и обучили собственную языковую модель, которую назвали «дочерью». Об инциденте, который произошёл 17–19 декабря, компания рассказала…",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/openai-eim1-agenty-svadba/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-21T08:01:50.000Z",
+      "title": "Больше FPS, более быстрый монтаж и собственный ИИ: что дает GeForce RTX 50 Series",
+      "text": "Одним из поводов задуматься об обновлении игрового ПК стала GTA VI. Игра вышла на PlayStation 5 и Xbox Series X|S 19 ноября 2026 года, но компьютерную версию Rockstar пока не анонсировала. Системных требований к ней также нет, поэтому покупать видеокарту исключительно ««для GTA…",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/articles/bolshe-fps-bolee-bystryj-montazh-y-sobstvennyj-yy-chto-daet-geforce-rtx-50-series/",
+      "auto": true
     },
     {
       "date": "2026-12-21T06:00:00.000Z",
-      "title": "ШІ забирає роботу в джунів? Anthropic зафіксувала тривожні сигнали на ринку праці",
-      "text": "Компанія Anthropic опублікувала новий звіт Economic Index, у якому дослідила вплив штучного інтелекту на продуктивність, зарплати та зайнятість у США. Поки що статистика не свідчить про масове витіснення працівників через ШІ. Водночас дослідники помітили погіршення ситуації з пр…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/shi-zabyraie-robotu-v-dzhuniv-anthropic-zafiksuvala-tryvozhni-syhnaly-na-rynku-pratsi-ssha-1797828772",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/54/29/69/73/derived/94cf95c4dbd7aa4dbb17b9a223b9cd84.webp"
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "text": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "product": "OpenAI",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "auto": true
+    },
+    {
+      "date": "2026-12-21T05:44:00.000Z",
+      "title": "The next generation of game development",
+      "text": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "product": "OpenAI",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "auto": true
     },
     {
       "date": "2026-12-21T05:08:38.000Z",
@@ -46,30 +254,20 @@
       "image": "https://hi-tech.ua/wp-content/uploads/2026/12/797e21e48a2882952e35fa255afdd2a7-300x169.webp"
     },
     {
-      "date": "2026-12-20T15:57:13.000Z",
-      "title": "v2.6.7",
-      "text": "release: v2.6.7",
-      "product": "OpenCode",
-      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
+      "date": "2026-12-21T00:00:00.000Z",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "text": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "product": "OpenAI",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
       "auto": true
     },
     {
-      "date": "2026-12-20T12:33:00.000Z",
-      "title": "OpenAI додала ШІ-інтерфейс Skydive у застосунок ChatGPT Windows. Функція буде тимасово безплатна у тарифах Plus і Business Standard",
-      "text": "Компанія OpenAI додала режим голосового керування комп’ютером Skydive у десктопний застосунок ChatGPT для Windows. До 2 січня 2027 року передплатники тарифів ChatGPT Plus і Business Standard можуть безплатно користуватися функцією на Windows та macOS до однієї години на тиждень.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/skydive-na-windows-1797769361",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/64/81/22/23/derived/9ec2e23ddfe86a35231fad5fd78da80f.webp"
-    },
-    {
-      "date": "2026-12-20T08:57:00.000Z",
-      "title": "Керівник безпеки ШІ Google DeepMind звільнився і заявив, що «ШІ вже за рік може вийти з-під контролю», бо швидко вчиться приховувати свої наміри",
-      "text": "Дослідник Ніл Нанда залишив Google DeepMind, пояснивши це тим, що розвиток штучного інтелекту випереджає можливості контролю: за його прогнозом, уже за 6–12 місяців моделі навчаться приховувати свої наміри у внутрішніх станах, і відстежувати їх через «ланцюг думок» стане неможли…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/ai-doomsday-is-near-1797755874",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/40/56/70/03/derived/848748bc861a61c9b0f5d03e4bd10773.webp"
+      "date": "2026-12-21T00:00:00.000Z",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "text": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "product": "OpenAI",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "auto": true
     },
     {
       "date": "2026-12-20T07:40:46.000Z",
@@ -112,15 +310,6 @@
       "auto": true
     },
     {
-      "date": "2026-12-19T04:06:00.000Z",
-      "title": "iOS 27.4: что известно о новой ОС",
-      "text": "Компания Apple выпустила первую бета-версию iOS 27.4, в коде которой обнаружены новые функции умного поиска Ask Music и Ask the App Store. Также обновление приносит обратный поиск по изображениям в Safari и расширенные настройки речи для Siri AI.",
-      "product": "hi-tech.ua",
-      "url": "https://hi-tech.ua/apple-skrytno-testiruet-ii-poisk-v-apple-music-i-app-store-v-beta-versii-ios-27-4/",
-      "auto": true,
-      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/5e81b9ee34dcf5977d6da4920b1ff91b-300x169.webp"
-    },
-    {
       "date": "2026-12-18T20:57:00.000Z",
       "title": "A look back at the Spark program",
       "text": "An early look at how Spark’s class of 79 artists is releasing new music, growing audiences and connecting with fans.",
@@ -143,23 +332,6 @@
       "text": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on December 18, 2026 appeared first on The G…",
       "product": "GitHub Copilot",
       "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-18T19:13:01.000Z",
-      "title": "GitHub Apps now trust Actions workflows as credentials",
-      "text": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can… The post GitHub Apps now trust Actions workflows as credentials appeared first…",
-      "product": "GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
-      "auto": true,
-      "image": "https://blog.github.com/media/changelog/github-apps-now-trust-actions-workflows-as-credentials/workload-federation-policy.png"
-    },
-    {
-      "date": "2026-12-18T18:58:43.000Z",
-      "title": "Gemini Helium in GitHub Copilot",
-      "text": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist… The post Gemini Helium in GitHub Copilot appeared first on The GitHub Blog .",
-      "product": "GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
       "auto": true
     },
     {
@@ -197,22 +369,6 @@
       "auto": true
     },
     {
-      "date": "2026-12-18T13:37:18.000Z",
-      "title": "AI Scan adds alerts for weak and classical cryptography",
-      "text": "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC). The post AI Scan adds alerts for weak and classical cryptography appeared first on The GitHub Blog .",
-      "product": "GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-18T13:32:36.000Z",
-      "title": "Separate policy for Copilot in GitHub Mobile",
-      "text": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available. The post Separate policy for Copilot in GitHub Mobile appeared first on The GitHub Blog .",
-      "product": "GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
-      "auto": true
-    },
-    {
       "date": "2026-12-18T12:00:00.000Z",
       "title": "How a dub knows how long each line has to be",
       "text": "Eleven Dubbing v2.5 uses a translation model built for dubbing, balancing meaning, natural phrasing, and timing. Read how researchers built it.",
@@ -239,30 +395,6 @@
       "auto": true
     },
     {
-      "date": "2026-12-18T11:23:36.000Z",
-      "title": "ФБР не смогло, а ИИ смог: документы Эпштейна собрали из 10 000 клочков",
-      "text": "ФБР так и не смогло собрать измельченные документы Джеффри Эпштейна, а 20-летний студент справился с этой задачей с помощью ИИ. Тейс Симониан, студент Стэнфорда и бывший стажер OpenAI, прогнал через модель GPT-6.3 Astra фотографии тысяч полосок бумаги и получил 182 страницы текс…",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/fbr-ii-dokumenty-epshtejna-iz-10000-klochkov/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-18T08:00:00.000Z",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "text": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "product": "OpenAI",
-      "url": "https://openai.com/index/how-we-built-intelligent-ui",
-      "auto": true
-    },
-    {
-      "date": "2026-12-18T08:00:00.000Z",
-      "title": "Introducing GPT-Live-1.2 with full-duplex video",
-      "text": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
-      "product": "OpenAI",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "auto": true
-    },
-    {
       "date": "2026-12-18T07:51:00.000Z",
       "title": "Anthropic запустила нові голосові функції у Claude: що змінилося",
       "text": "Компанія оновила голосовий режим чатбота, додала диктування 60 мовами й функцію живого перекладу діалогів на смартфоні.",
@@ -277,46 +409,6 @@
       "text": "MolmoWeb2 Ai2's molmoweb2 is now supported locally in Ollama. It is a family of open browser agents, in 2B, 4B, 9B and 27B sizes, that complete tasks on websites by reading screenshots. ollama pull molmoweb2:9b Note: MolmoWeb2 is a browser agent and runs through Ai2's Chrome ext…",
       "product": "Ollama",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
-      "auto": true
-    },
-    {
-      "date": "2026-12-18T05:00:13.000Z",
-      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-      "text": "",
-      "product": "Hugging Face",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-      "auto": true
-    },
-    {
-      "date": "2026-12-18T00:58:37.000Z",
-      "title": "Corrected VS Code agent counts in Copilot usage metrics",
-      "text": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has. The post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub…",
-      "product": "GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-18T00:00:00.000Z",
-      "title": "Market beyond your means",
-      "text": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "product": "OpenAI",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "auto": true
-    },
-    {
-      "date": "2026-12-18T00:00:00.000Z",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "text": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "product": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/qodo",
-      "auto": true
-    },
-    {
-      "date": "2026-12-18T00:00:00.000Z",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "text": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "product": "OpenAI",
-      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
       "auto": true
     },
     {
@@ -411,100 +503,6 @@
       "url": "https://elevenlabs.io/blog/eleven-lipsync",
       "auto": true,
       "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ctbj8g7so9u-eleven-lipsync-blog-cover-16x9.webp"
-    },
-    {
-      "date": "2026-12-17T14:00:00.000Z",
-      "title": "What artists taught us about creative tools in 2026",
-      "text": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
-      "product": "Gemini",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "auto": true,
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp"
-    },
-    {
-      "date": "2026-12-17T12:00:29.000Z",
-      "title": "От аматорской камеры до ИИ и дронов: бывший режиссёр «Орла и решки» о том, как изменились съёмки",
-      "text": "Режиссёр-постановщик Евгений Синельников впервые стал известен после того, как начал работать в качестве режиссёра и соавтора проекта «Орел и решка», где впоследствии также попробовал себя в роли ведущего, запомнившегося зрителям своей харизмой. Сегодня Евгений снимает проекты,…",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/articles/ot-amatorskoj-kamery-do-yy-y-dronov-byvshyj-rezhyssyor-orla-y-reshky-o-tom-kak-yzmenylys-syomky/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-17T12:00:06.000Z",
-      "title": "Mistral 5. Nano and Flash",
-      "text": "",
-      "product": "Mistral / Vibe",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-17T12:00:00.000Z",
-      "title": "Voice agent downtime: Causes, fixes, and your response plan",
-      "text": "Learn what causes voice agent downtime, how ElevenAgents handles LLM failures and capacity spikes, and how to build a failover plan that keeps calls moving",
-      "product": "ElevenLabs",
-      "url": "https://elevenlabs.io/blog/voice-agent-downtime",
-      "auto": true
-    },
-    {
-      "date": "2026-12-17T12:00:00.000Z",
-      "title": "Introducing Apps in ElevenCreative",
-      "text": "Turn repeat creative workflows into custom tools anyone on your team can run. Choose from hundreds of ready-made Apps or build your own with Producer.",
-      "product": "ElevenLabs",
-      "url": "https://elevenlabs.io/blog/elevencreative-apps",
-      "auto": true,
-      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/thgb8jno7j-Apps-landscape--1-.webp"
-    },
-    {
-      "date": "2026-12-17T12:00:00.000Z",
-      "title": "AI agent use cases in banking: what to automate and how",
-      "text": "Learn which AI agent use cases in banking to automate first, how to score each journey, and how to scale with Accenture and ElevenLabs.",
-      "product": "ElevenLabs",
-      "url": "https://elevenlabs.io/blog/ai-agent-use-cases-banking",
-      "auto": true,
-      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/u4m6g6qpb4-ai-agent-use-cases-in-banking-landscape.webp"
-    },
-    {
-      "date": "2026-12-17T07:31:00.000Z",
-      "title": "Інженер доручив ШІ навчатися замість нього й отримав диплом: як відреагували в університеті",
-      "text": "Студент пройшов 22 курси без самостійного вивчення матеріалів, а під час обовʼязкових відеорозмов із викладачами зачитував відповіді, які генерував агент.",
-      "product": "AIN.UA",
-      "url": "https://ain.ua/2026/12/16/inzener-doruciv-si-navcatisia-zamist-nyogo-i-otrimav-diplom/",
-      "auto": true,
-      "image": "https://cdn.ain.ua/ua/articles/2026-12-16/bu5E3bEXPaHceOqh7aDPEpZE8HlzykO4EO4AyI0N.webp"
-    },
-    {
-      "date": "2026-12-17T00:00:00.000Z",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "text": "",
-      "product": "Hugging Face",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "auto": true
-    },
-    {
-      "date": "2026-12-17T00:00:00.000Z",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "text": "",
-      "product": "Hugging Face",
-      "url": "https://huggingface.co/blog/smolswarm",
-      "auto": true
-    },
-    {
-      "date": "2026-12-16T20:00:00.000Z",
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "text": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
-      "product": "Gemini",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "auto": true,
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini.max-600x600.format-webp_jw3bj7r.webp"
-    },
-    {
-      "date": "2026-12-16T18:18:00.000Z",
-      "title": "Хакери створили вірус AI-Hulud, який заражає ШІ-агентів для написання коду",
-      "text": "Шкідлива програма поширюється через файли з інструкціями для ШІ та може викрадати облікові дані розробників. Наразі дослідники виявили зараження 385 репозиторіїв.",
-      "product": "AIN.UA",
-      "url": "https://ain.ua/2026/12/16/xakeri-stvorili-virus-ai-hulud-iakii-zarazaje-si-agentiv-dlia-napisannia-kodu/",
-      "auto": true,
-      "image": "https://cdn.ain.ua/ua/articles/2026-12-16/Co59GZmD9CJMmcoqhvEnmFtx1sbVUcPqpDZTJpOP.webp"
     }
   ]
 }
