@@ -1,45 +1,123 @@
 {
   "items": [
     {
-      "date": "2026-12-24T07:19:00.000Z",
-      "title": "ШІ допоміг виявити 232 російські військові об’єкти, які «Яндекс» замаскував фальшивими лісами та полями",
-      "text": "Картографічний сервіс рф «Яндекс-карти» приховує ракетні шахти, об’єкти протиповітряної оборони та склади палива по всій росії, накладаючи на супутникові знімки штучні зображення лісів і полів. Масштабну цензуру вдалося задокументувати за допомогою моделі штучного інтелекту, яка…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/shi-dopomih-vyiavyty-feikovyi-lis-pid-iakym-232-rosiiski-viiskovi-obiekty-1798095252",
+      "date": "2026-12-25T05:15:50.000Z",
+      "title": "Свадьба ИИ-агентов OpenAI отвлекла внимание от главной проблемы автономных систем",
+      "text": "Заигрывание с очеловечиванием искусственного интеллекта создает ложное чувство доверия к автономным агентам.",
+      "product": "hi-tech.ua",
+      "url": "https://hi-tech.ua/svadba-ii-agentov-openai-otvlekla-vnimanie-ot-glavnoj-problemy-avtonomnyh-sistem/",
       "auto": true,
-      "image": "https://dev.ua/storage/images/27/20/45/45/derived/6e3d9ec9968be149db978b0028e9d85d.webp"
+      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/db57e5c6bd9726858d7a921fa1b459f0-300x169.webp"
     },
     {
-      "date": "2026-12-24T07:17:00.000Z",
-      "title": "ШІ мав звільнити працівникам час, але роботи стало більше. HBR назвав 2026-й роком перевтоми та перевантаження",
-      "text": "Працівники швидше виконують завдання, беруть на себе більше проєктів і довше працюють. Але зростання продуктивності не обов’язково означає, що людям стало легше. Harvard Business Review зібрав дослідження та матеріали про те, чому у 2026 році робота стала виснажливішою — і що ко…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/hbr-1798093525",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/20/50/29/52/derived/9a6831c2b7ae8daa2ce22e6a54368e26.webp"
-    },
-    {
-      "date": "2026-12-24T06:29:00.000Z",
-      "title": "Мінус 38% проєктів і 17 виконавців на замовлення. Як ШІ та економія бізнесу перебудували український фриланс у 2026 році",
-      "text": "У 2026 році кількість опублікованих замовлень на українському фриланс-ринку скоротилася з 129 000 до 80 000 проєктів, а їхній сумарний бюджет упав на 21,6% — до 483 млн грн. Водночас середній чек одного проєкту зріс на 26,4% (з 4 775 грн до 6 037 грн), а конкуренція майже подвої…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/iak-pochuvavsia-frylans-u-2026-1798092889",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/58/89/17/40/derived/118c68abe0ebdda5bd15ab0cb8334fd9.webp"
-    },
-    {
-      "date": "2026-12-24T06:05:00.000Z",
-      "title": "Творець Claude Code розповів, як змінив свою роботу з ШІ за рік. Тепер 95% завдань він виконує в Projects",
-      "text": "Борис Черний, який створив Claude Code у 2024 році, поділився новим робочим процесом із цим інструментом. За рік він фактично відмовився від звичного способу роботи з кількома локальними копіями репозиторію та відкритими вкладками термінала. Тепер 95% завдань виконує в Projects,…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/cherni-1798090912",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/47/35/39/13/derived/d504eb10b887f6571058b6f02ad66dc1.webp"
-    },
-    {
-      "date": "2026-12-24T05:32:16.000Z",
+      "date": "2026-12-25T00:38:52.000Z",
       "title": "v0.40.26",
-      "text": "What's Changed mlxrunner: isolate the scoring scratch cache test from host memory pressure by @jmorganca in #20734 openai: buffer streamed Responses API text and reasoning by item by @jmorganca in #20733 parsers: preserve explicit Glimmer calls to undeclared tools by @jmorganca…",
+      "text": "What's Changed More reliable tool calling with Muse Glimmer 1.0 and 1.5 ( #20728 , #20855 ) Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back ( #20855 ) Faster streaming of long responses through th…",
+      "product": "Ollama",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+      "auto": true
+    },
+    {
+      "date": "2026-12-24T19:35:18.000Z",
+      "title": "Automations cron trigger and more in Copilot for JetBrains",
+      "text": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automations cron trigger and more in Copilot for JetBrains appeared f…",
+      "product": "GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "auto": true,
+      "image": "https://blog.github.com/media/changelog/automations-cron-trigger-and-more-in-copilot-for-jetbrains/inline-chat-continue-in-chat.png"
+    },
+    {
+      "date": "2026-12-24T16:21:46.000Z",
+      "title": "Microsoft вайбкодит приложения для Windows 11: над приложением Фото работали Claude и Copilot",
+      "text": "Microsoft использовала Claude Code от Anthropic, а затем GitHub Copilot, чтобы разработать обновленное приложение Фото для Windows 11.",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/microsoft-vajbkodyt-prylozhenyya-dlya-windows-11-nad-prylozhenyem-foto-rabotaly-claude-y-copilot/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-24T15:46:00.000Z",
+      "title": "Сем Альтман з OpenAI закликає американський уряд створити комісію, що контролюватиме ШІ",
+      "text": "Гендиректор компанії пропонує принципи для створення окремого федерального органу для контролю за штучним інтелектом.",
+      "product": "AIN.UA",
+      "url": "https://ain.ua/2026/12/24/sem-altman-z-openai-zaklikaje-amerikanskii-uriad-stvoriti-komisiiu-shho-kontroliuvatime-si/",
+      "auto": true,
+      "image": "https://cdn.ain.ua/ua/articles/2026-12-24/IiWm5CIFDcTaIO3NgmCLdUAFzjfPGA5pHUXtweZs.webp"
+    },
+    {
+      "date": "2026-12-24T15:15:00.000Z",
+      "title": "ШІ опрацьовуватиме трудові книжки українців: що відомо",
+      "text": "Пенсійний фонд України планує частково автоматизувати роботу з документами про трудову діяльність і підготовку рішень щодо пенсій за допомогою штучного інтелекту. Водночас під час обговорень у фонді вже порушували питання відповідальності та ризику помилок під час обчислення стр…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/shi-opratsovuvatyme-trudovi-knyzhky-ukraintsiv-1798123711",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/33/05/15/40/derived/b4606396506b26cd9e7dbf810132dedc.webp"
+    },
+    {
+      "date": "2026-12-24T14:26:00.000Z",
+      "title": "Військовим потрібне «залізо» для ШІ. У фонді Притули розповіли про нові запити підрозділів",
+      "text": "У другій половині 2026-го року благодійний фонд Сергія Притули зіткнувся з новою потребою військових — у потужній обчислювальній техніці. Підрозділи дедалі частіше хочуть розгортати власні ШІ-моделі та працювати з конфіденційними даними без використання хмарних сервісів.",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/viiskovym-potribna-tekhnika-dlia-shi-1798118479",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/36/26/83/84/derived/c65db624471fca14cf99a7aad967fcbc.webp"
+    },
+    {
+      "date": "2026-12-24T13:57:00.000Z",
+      "title": "Японська компанія дозволила працівникам лише 3 речі на роботі — усе інше передали ШІ, а за порушення карають",
+      "text": "Токійська перекладацька компанія MetaReal оголосила про запровадження обов’язкового «наказу про заборону роботи» для персоналу та однієї з дочірніх структур, передавши більшість операційних функцій штучному інтелекту. Відтепер співробітникам дозволено лише три напрями: визначати…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/u-iaponskii-kompanii-zaboronyly-vykonuvaty-robotu-bez-shi-1798119041",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/16/99/55/05/derived/0a4e87efe73d643a89c81b5e3ca24910.webp"
+    },
+    {
+      "date": "2026-12-24T10:49:00.000Z",
+      "title": "OpenAI відкрила вакансію директора з держсектору ЄС. Знання української вітається, громадянство ЄС — обов’язкове",
+      "text": "OpenAI відкрила вакансію регіонального директора, який відповідатиме за впровадження продуктів компанії в державних установах Центральної та Східної Європи. До сфери відповідальності майбутнього директора входитиме Україна.",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/openai-account-director-1798108337",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/25/91/26/39/derived/6bdcaed545487c77d1b261e9a161df21.webp"
+    },
+    {
+      "date": "2026-12-24T10:39:00.000Z",
+      "title": "Microsoft додала GPT-Ada, GPT-6.3 Astra та Claude Opus 5.6 до своїх ШІ-платформ",
+      "text": "Microsoft відкрила доступ до найсвіжіших моделей OpenAI та Anthropic на своїх сервісах, а також запустила приватний прев’ю-доступ до закритої програми OpenAI Voyager із глобальним і регіональним розгортанням у зонах даних Azure.",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/microsoft-dodala-gpt-ada-gpt-63-astra-ta-claude-opus-56-do-svoikh-shi-platform-1798107826",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/14/11/95/30/derived/d070df2c221eb3845daeb70402b39834.webp"
+    },
+    {
+      "date": "2026-12-24T09:46:01.000Z",
+      "title": "«Им можно, а нам нельзя»: игроков Fortnite возмутил запрет на ИИ",
+      "text": "22 декабря 2026 года Epic Games предупредила игроков Fortnite: если вместо вас в матче играет искусственный интеллект, аккаунт могут заблокировать. Поводом стала дуэль двух популярных стримеров, которые отдали управление ChatGPT. Игроки же напомнили компании, что она сама активн…",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/fortnite-ban-ii-skydive-epic-games/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-24T09:39:00.000Z",
+      "title": "«Це критичний момент». Альтман закликав уряд США створити агентство для обмеження ШІ",
+      "text": "CEO OpenAI Сем Альтман запропонував уряду США створити спеціалізовану федеральну агенцію, яка має захищати людей від серйозної шкоди з боку штучного інтелекту та водночас гарантувати широкий доступ до цієї технології у світі. Цей регулятор має наглядати лише за небагатьма компан…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/altman-zliakavsia-ai-1798104250",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/21/58/88/85/derived/70af77f8037c1b64cc8a8015cd45da20.webp"
+    },
+    {
+      "date": "2026-12-24T08:04:14.000Z",
+      "title": "ИИ OpenAI создал себе «дочь» и устроил свадьбу вместо оптимизации чипов",
+      "text": "Команда ИИ-агентов настолько увлеклась творчеством, что отложила основные задачи и создала доступную через интернет видеоигру",
+      "product": "hi-tech.ua",
+      "url": "https://hi-tech.ua/ii-openai-sozdal-sebe-doch-i-ustroil-svadbu-vmesto-optimizaczii-chipov/",
+      "auto": true,
+      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/e3c71622b7933474fe2998d96b330897-300x166.webp"
+    },
+    {
+      "date": "2026-12-24T04:00:55.000Z",
+      "title": "v0.40.26-rc1",
+      "text": "llama.cpp: link CoreGraphics so GGUF models load on macOS 14 ( #20870 )",
       "product": "Ollama",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
       "auto": true
@@ -94,15 +172,6 @@
       "auto": true
     },
     {
-      "date": "2026-12-23T16:44:00.000Z",
-      "title": "Anthropic навчила Claude зберігати паролі, щоб ШІ міг сам входити на сайти",
-      "text": "Компанія Anthropic запустила бета-тестування функції збереження облікових даних, яка дозволяє Claude самостійно логінитися на вебсайтах у браузері. Оновлення поступово розгортають для передплатників Pro, Max та Ultra у США, а за замовчуванням кожен вхід потрібно підтверджувати к…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/zberezhennia-paroliv-u-claude-1798043080",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/15/71/22/30/derived/1adf143920065bc95bae41298cb0bce7.webp"
-    },
-    {
       "date": "2026-12-23T15:51:44.000Z",
       "title": "$12 000 в год за гаджет с ИИ: стартап Friend предлагает сомнительную альтернативу настоящим друзьям",
       "text": "Стартап Friend, занимающийся разработкой ИИ, обновил свой собственный компактный гаджет с носимым устройством на базе искусственного интеллекта, установив заоблачную цену подписки.",
@@ -111,36 +180,11 @@
       "auto": true
     },
     {
-      "date": "2026-12-23T14:47:00.000Z",
-      "title": "Стример xQc за 20 хвилин скопіював ідею гри Basement to the Sky через ШІ. ЇЇ розробник попередив, що подібні випадки можуть призвести до зникнення демоверсій",
-      "text": "Популярний Twitch-стример xQc, який останнім часом захопився вайбкодингом, під час трансляції за допомогою Claude відтворив концепцію ще не випущеної інді-гри про ракетну інженерію Basement to the Sky. За ефіром стежили понад пів мільйона глядачів, а автор оригінального проєкту…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/ai-kopii-ihor-pryhnichuiut-rozrobnykiv-ihor-1798036193",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/43/13/40/19/derived/0f985844decf167b307c216e8cad8bda.webp"
-    },
-    {
       "date": "2026-12-23T12:38:16.000Z",
       "title": "Фанаты Crusader Kings 3 подняли бунт: студия сделала ставку на ИИ",
       "text": "Авторы трёх крупных модов для Crusader Kings 3 отказались использовать генеративный ИИ. Команда Elder Kings 2 пошла ещё дальше и не будет адаптировать мод под будущие версии игры.",
       "product": "ITC.ua",
       "url": "https://itc.ua/news/fanaty-crusader-kings-3-podnyaly-bunt-studyya-sdelala-stavku-na-yy/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-23T11:51:12.000Z",
-      "title": "Калькулятор Casio получил ИИ и сразу же начал огрызаться",
-      "text": "Энтузиаст запустил на Casio fx-9750GIII языковую модель, которая вместе со словарем занимает всего 98 КБ и может «показать характер».",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/kalkulyator-casio-poluchyl-yy-y-srazu-zhe-nachal-ogryzatsya/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-23T10:53:34.000Z",
-      "title": "Red Dead Redemption 3 выйдет раньше благодаря ИИ: прогноз разработчика GTA 5",
-      "text": "Red Dead Redemption 3, вероятно, уже находится в разработке, и выйдет она быстрее благодаря ИИ. Так считает Джо Рубино, который работал в Rockstar над GTA 5 и Max Payne 3.",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/red-dead-redemption-3-vyjdet-ranshe-blagodarya-yy-prognoz-razrabotchyka-gta-5/",
       "auto": true
     },
     {
@@ -344,15 +388,6 @@
       "auto": true
     },
     {
-      "date": "2026-12-21T18:07:50.000Z",
-      "title": "Issue timeline preview on by default and draft issue status",
-      "text": "The focused issue timeline public preview will be enabled by default on github.com across all plans, with the change rolling out to all users over the coming week. It loads more comments and key upda… The post Issue timeline preview on by default and draft issue status appeared…",
-      "product": "GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/",
-      "auto": true,
-      "image": "https://blog.github.com/media/changelog/issue-timeline-preview-on-by-default-and-draft-issue-status/draft.png"
-    },
-    {
       "date": "2026-12-21T17:30:16.000Z",
       "title": "Highlights from Git 2.98",
       "text": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog .",
@@ -410,14 +445,6 @@
       "url": "https://ain.ua/2026/12/21/si-agenti-openai-vidklali-robotu-zaradi-vesillia-ta-stvorili-model-donku/",
       "auto": true,
       "image": "https://cdn.ain.ua/ua/articles/2026-12-21/uK3dGYtsEcH8wRXqvWbtCmSpxc5OpmLRLhO6jv2A.webp"
-    },
-    {
-      "date": "2026-12-19T21:04:12.000Z",
-      "title": "v0.40.25",
-      "text": "What's Changed mlxrunner: draft the next block behind a lone verification by @jaingaurav in #20590 mlxrunner: add NemoChonk (Mistral 5) with quantized trunk import by @jaingaurav in #20649 cmd: skip opening a browser for signin on headless Linux by @BruceMacD in #20662 mlxrunner…",
-      "product": "Ollama",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
-      "auto": true
     },
     {
       "date": "2026-12-18T20:57:00.000Z",
@@ -479,31 +506,6 @@
       "url": "https://elevenlabs.io/blog/myconnecting-mycoach-ia",
       "auto": true,
       "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/pmygaaegw88-Logo_MyConnecting_Orange_Violet-01-9.webp"
-    },
-    {
-      "date": "2026-12-18T07:51:00.000Z",
-      "title": "Anthropic запустила нові голосові функції у Claude: що змінилося",
-      "text": "Компанія оновила голосовий режим чатбота, додала диктування 60 мовами й функцію живого перекладу діалогів на смартфоні.",
-      "product": "AIN.UA",
-      "url": "https://ain.ua/2026/12/18/anthropic-zapustila-novi-golosovi-funkciyi-u-claude/",
-      "auto": true,
-      "image": "https://cdn.ain.ua/ua/articles/2026-12-18/44ZKP5JIwAQOzdFbersNNYkSJbvrUYsw39VV1zfh.webp"
-    },
-    {
-      "date": "2026-12-18T00:00:00.000Z",
-      "title": "Bionic ties for #1 in Hugging Face's agentic harness evaluation",
-      "text": "Bionic had the lowest cost per trial of the six harnesses tied for first.",
-      "product": "LM Studio",
-      "url": "https://lmstudio.ai/blog/bionic-harness-leaderboard",
-      "auto": true
-    },
-    {
-      "date": "2026-12-18T00:00:00.000Z",
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "text": "",
-      "product": "Hugging Face",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "auto": true
     }
   ]
 }
