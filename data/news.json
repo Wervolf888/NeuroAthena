@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "date": "2026-12-25T17:27:55.000Z",
+      "title": "Поддельный пожар и +50% к цене: как чипы NVIDIA доставляют в Китай",
+      "text": "Запрещенные к экспорту чипы ИИ компании NVIDIA попадают в Китай с помощью инсценированных аварий, сообщников в различных компаниях и поддельных этикеток. Там их продают на 50% дороже. Схему описало издание The Information, которое поговорило с несколькими контрабандистами, перев…",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/poddelnyj-pozhar-y-50-k-tsene-kak-chypy-nvidia-dostavlyayut-v-kytaj/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-25T15:55:07.000Z",
+      "title": "Изменил всего 1 байт: Claude сломал игровой монитор GIGABYTE, чтобы восстановить яркость",
+      "text": "Геймер с помощью Claude Opus 5.5 изменил один байт в прошивке OLED-монитора GIGABYTE и восстановил заблокированную настройку яркости.",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/yzmenyl-vsego-1-bajt-claude-slomal-ygrovoj-monytor-gigabyte-chtoby-vosstanovyt-yarkost/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-25T09:15:00.000Z",
+      "title": "Українець запустив редакцію технологічних новин, якою повністю керує ШІ. Уся редакція працює на одному сервері, а витрати на ШІ становлять близько $50 на день",
+      "text": "Розпочало мовлення Silicon Machines Radio — це редакція технологічних новин, яка повністю керується штучним інтелектом. Зараз основним каналом мовлення є Youtube-канал, де здійснюється цілодобова трансляція.",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/fokin-1798186096",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/26/98/95/15/derived/de5af155c5c7d26ee1b87ed5f7c0365e.webp"
+    },
+    {
+      "date": "2026-12-25T09:03:58.000Z",
+      "title": "Xbox в кармане: моддер собрал портативную консоль Series S с 7\" AMOLED-дисплеем и двумя SSD",
+      "text": "Пользователь Reddit wewillmakeitnow превратил Xbox Series S в портативную консоль с 7″ AMOLED-дисплеем и двумя SSD.",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/xbox-v-karmane-modder-sobral-portatyvnuyu-konsol-series-s-s-7-amoled-dyspleem-y-dvumya-ssd/",
+      "auto": true
+    },
+    {
       "date": "2026-12-25T05:15:50.000Z",
       "title": "Свадьба ИИ-агентов OpenAI отвлекла внимание от главной проблемы автономных систем",
       "text": "Заигрывание с очеловечиванием искусственного интеллекта создает ложное чувство доверия к автономным агентам.",
@@ -97,15 +130,6 @@
       "auto": true
     },
     {
-      "date": "2026-12-24T09:39:00.000Z",
-      "title": "«Це критичний момент». Альтман закликав уряд США створити агентство для обмеження ШІ",
-      "text": "CEO OpenAI Сем Альтман запропонував уряду США створити спеціалізовану федеральну агенцію, яка має захищати людей від серйозної шкоди з боку штучного інтелекту та водночас гарантувати широкий доступ до цієї технології у світі. Цей регулятор має наглядати лише за небагатьма компан…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/altman-zliakavsia-ai-1798104250",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/21/58/88/85/derived/70af77f8037c1b64cc8a8015cd45da20.webp"
-    },
-    {
       "date": "2026-12-24T08:04:14.000Z",
       "title": "ИИ OpenAI создал себе «дочь» и устроил свадьбу вместо оптимизации чипов",
       "text": "Команда ИИ-агентов настолько увлеклась творчеством, что отложила основные задачи и создала доступную через интернет видеоигру",
@@ -161,30 +185,6 @@
       "text": "Как сообщает Business Insider, крупные технологические компании, занимающиеся разработкой ИИ, в частности, OpenAI, нанимают ведьм, экстрасенсов и астрологов для прогнозирования своего дальнейшего развития.",
       "product": "ITC.ua",
       "url": "https://itc.ua/news/openai-konsultyrovalas-s-vedmamy-astrologamy-y-ekstrasensamy-po-povodu-dalnejshego-razvytyya-eto-ne-shutka/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-23T16:50:47.000Z",
-      "title": "Геймпад PlayStation сможет нажимать кнопку раньше вас: что известно о новом патенте Sony",
-      "text": "Sony хочет, чтобы контроллер PlayStation реагировал ещё до того, как игрок нажмёт кнопку. Компания подала патентную заявку на систему, которая предусматривает нажатие с помощью ИИ и сокращает задержку управления.",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/gejmpad-playstation-smozhet-nazhymat-knopku-ranshe-vas-chto-yzvestno-o-novom-patente-sony/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-23T15:51:44.000Z",
-      "title": "$12 000 в год за гаджет с ИИ: стартап Friend предлагает сомнительную альтернативу настоящим друзьям",
-      "text": "Стартап Friend, занимающийся разработкой ИИ, обновил свой собственный компактный гаджет с носимым устройством на базе искусственного интеллекта, установив заоблачную цену подписки.",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/12-000-v-god-za-gadzhet-s-yy-startap-friend-predlagaet-somnytelnuyu-alternatyvu-nastoyashhym-druzyam/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-23T12:38:16.000Z",
-      "title": "Фанаты Crusader Kings 3 подняли бунт: студия сделала ставку на ИИ",
-      "text": "Авторы трёх крупных модов для Crusader Kings 3 отказались использовать генеративный ИИ. Команда Elder Kings 2 пошла ещё дальше и не будет адаптировать мод под будущие версии игры.",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/fanaty-crusader-kings-3-podnyaly-bunt-studyya-sdelala-stavku-na-yy/",
       "auto": true
     },
     {
