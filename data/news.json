@@ -1,6 +1,75 @@
 {
   "items": [
     {
+      "date": "2026-12-27T07:42:00.000Z",
+      "title": "Від скріпки на дискеті до штучного суперінтелекту. Українець створив мобільну гру, в якій гравець стає ШІ та проходить шлях від перевірки правопису до AGI",
+      "text": "Український інді-розробник Віталій Самарський випустив мобільну гру Idle Intelligence. У ній гравець стає штучним інтелектом, який починає свій шлях у 1995 році з виправлення помилок у текстах, а згодом проходить через шість технологічних епох — від перших комп’ютерів до світу Ш…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/vid-skripky-na-dysketi-do-shtuchnoho-superintelektu-ukrainets-stvoryv-mobilnu-hru-pro-evoliutsiiu-shi-1798356731",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/16/48/73/05/derived/89f01f5ae893bf7bbfc7351ade54b206.webp"
+    },
+    {
+      "date": "2026-12-27T07:13:00.000Z",
+      "title": "ШІ, який поміститься на комп’ютері. Японія випустила відкриту модель на 8,6 млрд параметрів, яка займає всього 5,5 ГБ",
+      "text": "Національний інститут інформатики Японії (NII) представив відкриту мовну модель LLM-jp-4.2 8B Thinking, яку можна завантажити та запускати локально — без підписки на хмарні ШІ-сервіси. Вона має 8,59 млрд параметрів, підтримує контекстне вікно на 65 536 токенів, а її чотирибітна…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/yaponiia-1798355114",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/53/71/98/94/derived/eac2e9737b9445519d1733aed8535a73.webp"
+    },
+    {
+      "date": "2026-12-26T20:43:11.000Z",
+      "title": "Secret scanning adds Anthropic and Baseten detectors",
+      "text": "This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors appeared first on The GitHub Blog .",
+      "product": "GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-26T13:35:00.000Z",
+      "title": "Розробник запустив на калькуляторі ШІ-чатбот, який ображає користувачів і відмовляється рахувати",
+      "text": "Розробник під ніком Mingaycat запустив чатбот зі штучним інтелектом на графічному калькуляторі Casio, однак замість допомоги з обчисленнями модель грубить користувачам і відмовляється розв’язувати математичні задачі. На відміну від хмарних сервісів на кшталт ChatGPT, проєкт демо…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/rozrobnyk-zapustyv-na-kalkuliatori-shi-chatbot-1798289488",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/44/35/14/28/derived/bca94533c2b59099ebaa7ba99b18fed0.webp"
+    },
+    {
+      "date": "2026-12-26T12:11:03.000Z",
+      "title": "opencode-native 0.1.0-preview.10",
+      "text": "opencode-native is a new terminal client for OpenCode, written in Rust. It looks and works like the opencode TUI and uses the same server, which is included in the download. This is a preview. We have run it on Linux x64 and run the full test suite on Linux and Windows in CI. Th…",
+      "product": "OpenCode",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10",
+      "auto": true
+    },
+    {
+      "date": "2026-12-26T11:55:41.000Z",
+      "title": "Знакомый в видеозвонке — ловушка: хакеры КНДР с ИИ украли $400 млн",
+      "text": "Северокорейские хакеры использовали Gemini, Claude, ChatGPT и Grok почти на каждом этапе краж криптовалюты, выяснила The Wall Street Journal. Людей ловили на фейковые звонки, где на экране появлялось лицо настоящего знакомого. ФБР оценивает добычу более чем в $400 млн за 18 меся…",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/znakomyj-v-videozvonke-lovushka-hakery-kndr-s-ii-ukrali-400-mln/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-26T10:20:00.000Z",
+      "title": "Головна порада на співбесіді від CEO ІТ-компанії: будьте готові пояснити, як ви виявляли помилки ШІ",
+      "text": "Під час співбесід CEO та співзасновник компанії Prevalent AI Пол Стоукс насамперед питає кандидатів про те, як вони помічали помилки штучного інтелекту. На його думку, уміння ставити під сумнів відповіді ШІ стане головною межею між хорошим працівником і першокласним.",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/holovna-porada-na-spivbesidi-vid-ceo-it-kompanii-1798277429",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/10/67/73/17/derived/2119b0ef501057443bfa9f75cdd2e81b.webp"
+    },
+    {
+      "date": "2026-12-26T08:40:00.000Z",
+      "title": "OpenAI шукає директора для роботи з Україною та країнами Східної Європи",
+      "text": "Кандидат має бути готовим до періодичних поїздок в Україну.",
+      "product": "AIN.UA",
+      "url": "https://ain.ua/2026/12/24/openai-sukaje-direktora-dlia-roboti-z-ukrayinoiu-ta-krayinami-sxidnoyi-jevropi/",
+      "auto": true,
+      "image": "https://cdn.ain.ua/ua/articles/2026-12-24/gcX2nFvpGbqOnj4BU5ORVNiDJ6sqEfMTroWtwpeW.webp"
+    },
+    {
       "date": "2026-12-25T17:27:55.000Z",
       "title": "Поддельный пожар и +50% к цене: как чипы NVIDIA доставляют в Китай",
       "text": "Запрещенные к экспорту чипы ИИ компании NVIDIA попадают в Китай с помощью инсценированных аварий, сообщников в различных компаниях и поддельных этикеток. Там их продают на 50% дороже. Схему описало издание The Information, которое поговорило с несколькими контрабандистами, перев…",
@@ -86,57 +155,12 @@
       "image": "https://dev.ua/storage/images/33/05/15/40/derived/b4606396506b26cd9e7dbf810132dedc.webp"
     },
     {
-      "date": "2026-12-24T14:26:00.000Z",
-      "title": "Військовим потрібне «залізо» для ШІ. У фонді Притули розповіли про нові запити підрозділів",
-      "text": "У другій половині 2026-го року благодійний фонд Сергія Притули зіткнувся з новою потребою військових — у потужній обчислювальній техніці. Підрозділи дедалі частіше хочуть розгортати власні ШІ-моделі та працювати з конфіденційними даними без використання хмарних сервісів.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/viiskovym-potribna-tekhnika-dlia-shi-1798118479",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/36/26/83/84/derived/c65db624471fca14cf99a7aad967fcbc.webp"
-    },
-    {
-      "date": "2026-12-24T13:57:00.000Z",
-      "title": "Японська компанія дозволила працівникам лише 3 речі на роботі — усе інше передали ШІ, а за порушення карають",
-      "text": "Токійська перекладацька компанія MetaReal оголосила про запровадження обов’язкового «наказу про заборону роботи» для персоналу та однієї з дочірніх структур, передавши більшість операційних функцій штучному інтелекту. Відтепер співробітникам дозволено лише три напрями: визначати…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/u-iaponskii-kompanii-zaboronyly-vykonuvaty-robotu-bez-shi-1798119041",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/16/99/55/05/derived/0a4e87efe73d643a89c81b5e3ca24910.webp"
-    },
-    {
-      "date": "2026-12-24T10:49:00.000Z",
-      "title": "OpenAI відкрила вакансію директора з держсектору ЄС. Знання української вітається, громадянство ЄС — обов’язкове",
-      "text": "OpenAI відкрила вакансію регіонального директора, який відповідатиме за впровадження продуктів компанії в державних установах Центральної та Східної Європи. До сфери відповідальності майбутнього директора входитиме Україна.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/openai-account-director-1798108337",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/25/91/26/39/derived/6bdcaed545487c77d1b261e9a161df21.webp"
-    },
-    {
-      "date": "2026-12-24T10:39:00.000Z",
-      "title": "Microsoft додала GPT-Ada, GPT-6.3 Astra та Claude Opus 5.6 до своїх ШІ-платформ",
-      "text": "Microsoft відкрила доступ до найсвіжіших моделей OpenAI та Anthropic на своїх сервісах, а також запустила приватний прев’ю-доступ до закритої програми OpenAI Voyager із глобальним і регіональним розгортанням у зонах даних Azure.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/microsoft-dodala-gpt-ada-gpt-63-astra-ta-claude-opus-56-do-svoikh-shi-platform-1798107826",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/14/11/95/30/derived/d070df2c221eb3845daeb70402b39834.webp"
-    },
-    {
       "date": "2026-12-24T09:46:01.000Z",
       "title": "«Им можно, а нам нельзя»: игроков Fortnite возмутил запрет на ИИ",
       "text": "22 декабря 2026 года Epic Games предупредила игроков Fortnite: если вместо вас в матче играет искусственный интеллект, аккаунт могут заблокировать. Поводом стала дуэль двух популярных стримеров, которые отдали управление ChatGPT. Игроки же напомнили компании, что она сама активн…",
       "product": "ITC.ua",
       "url": "https://itc.ua/news/fortnite-ban-ii-skydive-epic-games/",
       "auto": true
-    },
-    {
-      "date": "2026-12-24T08:04:14.000Z",
-      "title": "ИИ OpenAI создал себе «дочь» и устроил свадьбу вместо оптимизации чипов",
-      "text": "Команда ИИ-агентов настолько увлеклась творчеством, что отложила основные задачи и создала доступную через интернет видеоигру",
-      "product": "hi-tech.ua",
-      "url": "https://hi-tech.ua/ii-openai-sozdal-sebe-doch-i-ustroil-svadbu-vmesto-optimizaczii-chipov/",
-      "auto": true,
-      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/e3c71622b7933474fe2998d96b330897-300x166.webp"
     },
     {
       "date": "2026-12-24T04:00:55.000Z",
@@ -177,14 +201,6 @@
       "text": "opencode-native is a new terminal client for OpenCode, written in Rust. It looks and works like the opencode TUI and uses the same server, which is included in the download. This is a preview. We have run it on Linux x64 and run the full test suite on Linux and Windows in CI. Th…",
       "product": "OpenCode",
       "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.9",
-      "auto": true
-    },
-    {
-      "date": "2026-12-23T17:16:14.000Z",
-      "title": "OpenAI консультировалась с ведьмами, астрологами и экстрасенсами по поводу дальнейшего развития — это не шутка",
-      "text": "Как сообщает Business Insider, крупные технологические компании, занимающиеся разработкой ИИ, в частности, OpenAI, нанимают ведьм, экстрасенсов и астрологов для прогнозирования своего дальнейшего развития.",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/openai-konsultyrovalas-s-vedmamy-astrologamy-y-ekstrasensamy-po-povodu-dalnejshego-razvytyya-eto-ne-shutka/",
       "auto": true
     },
     {
@@ -323,14 +339,6 @@
       "auto": true
     },
     {
-      "date": "2026-12-22T10:06:34.000Z",
-      "title": "v2.6.7",
-      "text": "Highlights Persistent mode on more models : The Persistent variant is now available on Responses API models that support it, keeping the agent working through a task to a verified result. ( #74258 ) Export sessions as Markdown : Export full transcripts as Markdown or JSON from t…",
-      "product": "OpenCode",
-      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.6.7",
-      "auto": true
-    },
-    {
       "date": "2026-12-22T00:00:00.000Z",
       "title": "Introducing Bionic for iOS",
       "text": "Bionic for iOS is now available on iPhone and iPad. Pair it with your computers to run remote agents, chat with cloud and local models, dictate prompts, and connect over LM Link.",
@@ -352,14 +360,6 @@
       "text": "We’ve fixed several issues affecting notification emails on github.com, including updating email headers and the \"Pull Request pushes\" email setting. The post Email notification fixes on github.com appeared first on The GitHub Blog .",
       "product": "GitHub Copilot",
       "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-21T22:00:36.000Z",
-      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
-      "text": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot. The post Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot appeared first on The GitHub Blog .",
-      "product": "GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
       "auto": true
     },
     {
