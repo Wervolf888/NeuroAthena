@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "date": "2026-12-28T08:45:00.000Z",
+      "title": "Gemini менше ніж за 2 години знайшов можливе пояснення смерті немовляти. Експерти вважають, що причиною може бути мутація, знайдена ШІ",
+      "text": "Gemini допоміг знайти ймовірну генетичну причину вроджених патологій новонародженого, яку раніше не вдалося встановити. Експерти, проаналізували знайдену ШІ-помічником мутацію та погодилися, що вона може пояснити стан дитини.",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/gemini-smert-novonarodzhenoho-1798444894",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/23/53/58/83/derived/2abcf2c11f9a03cc97ebee5cd57bea60.webp"
+    },
+    {
+      "date": "2026-12-28T07:41:00.000Z",
+      "title": "OpenAI може відкрити власні магазини. Компанія шукає фахівців із роздрібного маркетингу та пропонує їм частку в OpenAI",
+      "text": "OpenAI, схоже, планує відкривати фізчині магазини чи шоуруми для своїх майбутніх ШІ-гаджетів. Компанія вже шукає фахівців, які допоможуть їй налагодити роздрібні продажі пристроїв.",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/openai-shukaie-pratsivnykiv-dlia-mahazynu-1798442279",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/12/31/39/61/derived/bf286543984ea49f109cde35edb47823.webp"
+    },
+    {
+      "date": "2026-12-27T14:50:31.000Z",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "text": "",
+      "product": "Google DeepMind",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "auto": true,
+      "image": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo"
+    },
+    {
+      "date": "2026-12-27T14:50:00.000Z",
+      "title": "OpenAI шукає працівників для фізичного магазину: компанія пропонує до $423 000 та акції",
+      "text": "Кого наймає OpenAI та скільки платить?",
+      "product": "AIN.UA",
+      "url": "https://ain.ua/2026/12/24/openai-sukaje-pracivnikiv-dlia-fizicnogo-magazinu-proponuje-do-423-000-ta-akciyi/",
+      "auto": true,
+      "image": "https://cdn.ain.ua/ua/articles/2026-12-24/PmDVFTsg5jIkMuUjhG4vIe0O2G9PpvJ5ujajn09D.webp"
+    },
+    {
       "date": "2026-12-27T07:42:00.000Z",
       "title": "Від скріпки на дискеті до штучного суперінтелекту. Українець створив мобільну гру, в якій гравець стає ШІ та проходить шлях від перевірки правопису до AGI",
       "text": "Український інді-розробник Віталій Самарський випустив мобільну гру Idle Intelligence. У ній гравець стає штучним інтелектом, який починає свій шлях у 1995 році з виправлення помилок у текстах, а згодом проходить через шість технологічних епох — від перших комп’ютерів до світу Ш…",
@@ -86,30 +122,12 @@
       "auto": true
     },
     {
-      "date": "2026-12-25T09:15:00.000Z",
-      "title": "Українець запустив редакцію технологічних новин, якою повністю керує ШІ. Уся редакція працює на одному сервері, а витрати на ШІ становлять близько $50 на день",
-      "text": "Розпочало мовлення Silicon Machines Radio — це редакція технологічних новин, яка повністю керується штучним інтелектом. Зараз основним каналом мовлення є Youtube-канал, де здійснюється цілодобова трансляція.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/fokin-1798186096",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/26/98/95/15/derived/de5af155c5c7d26ee1b87ed5f7c0365e.webp"
-    },
-    {
       "date": "2026-12-25T09:03:58.000Z",
       "title": "Xbox в кармане: моддер собрал портативную консоль Series S с 7\" AMOLED-дисплеем и двумя SSD",
       "text": "Пользователь Reddit wewillmakeitnow превратил Xbox Series S в портативную консоль с 7″ AMOLED-дисплеем и двумя SSD.",
       "product": "ITC.ua",
       "url": "https://itc.ua/news/xbox-v-karmane-modder-sobral-portatyvnuyu-konsol-series-s-s-7-amoled-dyspleem-y-dvumya-ssd/",
       "auto": true
-    },
-    {
-      "date": "2026-12-25T05:15:50.000Z",
-      "title": "Свадьба ИИ-агентов OpenAI отвлекла внимание от главной проблемы автономных систем",
-      "text": "Заигрывание с очеловечиванием искусственного интеллекта создает ложное чувство доверия к автономным агентам.",
-      "product": "hi-tech.ua",
-      "url": "https://hi-tech.ua/svadba-ii-agentov-openai-otvlekla-vnimanie-ot-glavnoj-problemy-avtonomnyh-sistem/",
-      "auto": true,
-      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/db57e5c6bd9726858d7a921fa1b459f0-300x169.webp"
     },
     {
       "date": "2026-12-25T00:38:52.000Z",
@@ -144,23 +162,6 @@
       "url": "https://ain.ua/2026/12/24/sem-altman-z-openai-zaklikaje-amerikanskii-uriad-stvoriti-komisiiu-shho-kontroliuvatime-si/",
       "auto": true,
       "image": "https://cdn.ain.ua/ua/articles/2026-12-24/IiWm5CIFDcTaIO3NgmCLdUAFzjfPGA5pHUXtweZs.webp"
-    },
-    {
-      "date": "2026-12-24T15:15:00.000Z",
-      "title": "ШІ опрацьовуватиме трудові книжки українців: що відомо",
-      "text": "Пенсійний фонд України планує частково автоматизувати роботу з документами про трудову діяльність і підготовку рішень щодо пенсій за допомогою штучного інтелекту. Водночас під час обговорень у фонді вже порушували питання відповідальності та ризику помилок під час обчислення стр…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/shi-opratsovuvatyme-trudovi-knyzhky-ukraintsiv-1798123711",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/33/05/15/40/derived/b4606396506b26cd9e7dbf810132dedc.webp"
-    },
-    {
-      "date": "2026-12-24T09:46:01.000Z",
-      "title": "«Им можно, а нам нельзя»: игроков Fortnite возмутил запрет на ИИ",
-      "text": "22 декабря 2026 года Epic Games предупредила игроков Fortnite: если вместо вас в матче играет искусственный интеллект, аккаунт могут заблокировать. Поводом стала дуэль двух популярных стримеров, которые отдали управление ChatGPT. Игроки же напомнили компании, что она сама активн…",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/fortnite-ban-ii-skydive-epic-games/",
-      "auto": true
     },
     {
       "date": "2026-12-24T04:00:55.000Z",
