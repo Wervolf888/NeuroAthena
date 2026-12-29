@@ -1,22 +1,126 @@
 {
   "items": [
     {
-      "date": "2026-12-28T08:45:00.000Z",
-      "title": "Gemini менше ніж за 2 години знайшов можливе пояснення смерті немовляти. Експерти вважають, що причиною може бути мутація, знайдена ШІ",
-      "text": "Gemini допоміг знайти ймовірну генетичну причину вроджених патологій новонародженого, яку раніше не вдалося встановити. Експерти, проаналізували знайдену ШІ-помічником мутацію та погодилися, що вона може пояснити стан дитини.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/gemini-smert-novonarodzhenoho-1798444894",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/23/53/58/83/derived/2abcf2c11f9a03cc97ebee5cd57bea60.webp"
+      "date": "2026-12-29T08:51:22.000Z",
+      "title": "v2.7.0",
+      "text": "Highlights Call OpenCode from Code Mode : Scripts can now call allowlisted OpenCode API routes with fetch(\"opencode:///api/...\") , controlled by the new opencode_api permission. ( #76688 , #76081 , #77067 , #77072 ) Web fetching moves into Code Mode : Replaced the standalone web…",
+      "product": "OpenCode",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/v2.7.0",
+      "auto": true
     },
     {
-      "date": "2026-12-28T07:41:00.000Z",
-      "title": "OpenAI може відкрити власні магазини. Компанія шукає фахівців із роздрібного маркетингу та пропонує їм частку в OpenAI",
-      "text": "OpenAI, схоже, планує відкривати фізчині магазини чи шоуруми для своїх майбутніх ШІ-гаджетів. Компанія вже шукає фахівців, які допоможуть їй налагодити роздрібні продажі пристроїв.",
+      "date": "2026-12-29T08:43:00.000Z",
+      "title": "Шкарпетки зі ШІ, натхненні прабабусею: у Британії створили гаджет для людей із деменцією",
+      "text": "У британських будинках догляду тестують спеціальні «розумні» шкарпетки, які допомагають розпізнавати ознаки стресу та тривоги в людей із деменцією. Ідея розробки з’явилася під час навчання в аспірантурі, а натхненням стала історія прабабусі автора проєкту.",
       "product": "dev.ua",
-      "url": "https://dev.ua/news/openai-shukaie-pratsivnykiv-dlia-mahazynu-1798442279",
+      "url": "https://dev.ua/news/shkarpetky-zi-shi-natkhnenni-prababuseiu-1798532512",
       "auto": true,
-      "image": "https://dev.ua/storage/images/12/31/39/61/derived/bf286543984ea49f109cde35edb47823.webp"
+      "image": "https://dev.ua/storage/images/51/12/76/59/derived/2fe05f13866669dc94258bee0263f283.webp"
+    },
+    {
+      "date": "2026-12-29T08:32:00.000Z",
+      "title": "«Це магія». Федоров похвалив Skydive від OpenAI та заявив, що вважає людей, які досі не працюють з ШІ голосом, неефективними",
+      "text": "Колишній очільник Мінцифри та екс-міністр оборони Михайло Федоров детально розповів про свою роботу з ШІ. Зокрема, він похвалив технологію Skydive від OpenAI, яка дозволяє ChatGPT бачити екран вашого Mac і керувати комп’ютером голосом у реальному часі.",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/tse-mahiia-fedorov-pokhvalyv-skydive-vid-openai-ta-zaiavyv-shcho-vvazhaie-liudei-iaki-dosi-ne-pratsiuiut-z-shi-holosom-neefektyvnymy-1798532548",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/26/10/48/44/derived/e5ffad81213451b65481844d72891922.webp"
+    },
+    {
+      "date": "2026-12-29T07:43:03.000Z",
+      "title": "Ушёл из Warhorse ради ИИ: создателя Kingdom Come Даниэля Вавру критикуют за новый проект",
+      "text": "Создатель Kingdom Come: Deliverance Даниэль Вавра продемонстрировал прототип RPG с открытым миром, который он создает в одиночку с помощью ИИ. Локацию площадью 3 км², по его словам, он собрал за одну ночь и примерно за $1000.",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/ushyol-yz-warhorse-rady-yy-sozdatelya-kingdom-come-danyelya-vavru-krytykuyut-za-novyj-proekt/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-29T07:23:00.000Z",
+      "title": "Як змінилася пошукова видача Google у 2026 році",
+      "text": "За одним запитом сайти одразу трьох компаній можуть посідати перше місце у видачі. У Google Search Console огляд від ШІ (AI Overview) займає одну позицію. Якщо це перша позиція у видачі, то для всіх посилань у межах цього блоку, покази яких зафіксував Google, позиція також буде…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/yak-zminylasia-poshukova-vydacha-google-u-2026-rotsi-1798528896",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/44/66/26/35/derived/8592e6b6a9d7ccc39afa90704c470119.webp"
+    },
+    {
+      "date": "2026-12-28T18:42:47.000Z",
+      "title": "«Claude следует разрешить убивать»: слова инженера из Anthropic возмутили сеть",
+      "text": "Инженер компании Anthropic Майкл Грачик написал в X, что ИИ-модели Claude следует разрешить убивать «при определенных обстоятельствах». Впоследствии пост исчез, но скриншоты разлетелись по сети. Это его личное мнение: в профиле указано, что посты не отражают позицию работодателя.",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/claude-sleduet-razreshyt-ubyvat-slova-ynzhenera-yz-anthropic-vozmutyly-set/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-28T16:00:00.000Z",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "text": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stac…",
+      "product": "GitHub",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "auto": true,
+      "image": "https://blog.github.com/media/blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/legacy-dns.png"
+    },
+    {
+      "date": "2026-12-28T16:00:00.000Z",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "text": "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’s resolutions in 2027.",
+      "product": "Google AI",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "auto": true,
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp"
+    },
+    {
+      "date": "2026-12-28T15:55:00.000Z",
+      "title": "Anthropic таємно використовувала інструмент для сканування комп’ютерів користувачів Claude. Які дані він збирав?",
+      "text": "У десктопному застосунку Claude знайшли прихований компонент, здатний збирати детальні дані про комп’ютери користувачів. Він може, зокрема, зчитувати імена користувачів системи, перевіряти стан антивірусу та навіть підраховувати натискання клавіш та кліки миші. Після звинувачень…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/claude-trokhy-shpyhuvav-za-liudmy-1798471885",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/90/72/08/12/derived/7cf82446b2e69dac48ec0bc66cea4d59.webp"
+    },
+    {
+      "date": "2026-12-28T15:30:00.000Z",
+      "title": "Без ботів, комісій і переплат: як IT-фахівцям безкоштовно отримати преміальні картки та виграти PlayStation 5 Pro",
+      "text": "Власники карток отримують перекази без комісії, живий сервіс 24/7 без чатботів, доступ до бізнес-залів та UZ Lounge, а також шанс виграти одну з трьох PlayStation 5 Pro з GTA VI.",
+      "product": "AIN.UA",
+      "url": "https://ain.ua/2026/12/23/bez-botiv-komisii-i-pereplat-iak-it-faxivciam-bezkostovno-otrimati-premialni-kartki-ta-vigrati-playstation-5-pro/",
+      "auto": true,
+      "image": "https://cdn.ain.ua/ua/articles/2026-12-28/rCPWpAxmmwlqwIXBvOTGEdoGZEiRHgLIpjiFDeb3.webp"
+    },
+    {
+      "date": "2026-12-28T11:41:00.000Z",
+      "title": "Ажнюк вважає, що китайські ШІ-моделі можуть обійти американські в розробці зброї через фільтри OpenAI та Anthropic",
+      "text": "Засновник української оборонно-технологічної компанії The Fourth Law Ярослав Ажнюк вважає, що жорсткі фільтри американських ШІ-компаній OpenAI та Anthropic щодо військових проєктів мають зворотний ефект. Через неможливість працювати із цими сервісами розробники дронів та іншого…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/azhniuk-pro-ai-v-rozrobtsi-zbroi-1798456764",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/44/04/16/26/derived/860b2bc449b3db9232994d396eb28d7f.webp"
+    },
+    {
+      "date": "2026-12-28T11:26:00.000Z",
+      "title": "ШІ підтвердив, що екіпаж Apollo 8 випадково зняв ядерний вибух над Китаєм 1968 року",
+      "text": "На архівних знімках місії Apollo 8, зроблених 27 грудня 1968 року під час повернення з Місяця, виявили яскравий спалах над західним Китаєм. Реконструкція траєкторії та часу зйомки за допомогою штучного інтелекту показала, що це, ймовірно, перше і єдине відоме фото атмосферного я…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/shi-pidtverdyv-shcho-ekipazh-apollo-8-zniav-iadernyi-vybukh",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/23/16/17/01/derived/9205841049bf3662200d09e66c5267b9.webp"
+    },
+    {
+      "date": "2026-12-28T10:45:19.000Z",
+      "title": "«Свет выключен», — соврала программа от ИИ, а ПК сиял дальше",
+      "text": "Программа Orlum, код которой полностью написал ИИ, уверяла, что выключила подсветку компьютера, а светодиоды тем временем горели. Ее автор хотел управлять всем RGB-освещением в Windows 11 из одного окна. Вместо этого история стала наглядным уроком для сторонников вайб-кодинга.",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/programma-ot-ii-rgb-podsvetka-orlum/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-28T08:05:58.000Z",
+      "title": "Небольшая нейросеть вместо облака: Япония выпустила LLM для обычных ПК",
+      "text": "Японский Национальный институт информатики выпустил бесплатную ИИ-модель LLM-jp-4.2 8B Thinking. Модель содержит 8,59 млрд параметров",
+      "product": "hi-tech.ua",
+      "url": "https://hi-tech.ua/nebolshaya-nejroset-vmesto-oblaka-yaponiya-vypustila-llm-dlya-obychnyh-pk/",
+      "auto": true,
+      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/5265c62409c70793884e0382625a48d6-300x169.webp"
     },
     {
       "date": "2026-12-27T14:50:31.000Z",
@@ -37,39 +141,12 @@
       "image": "https://cdn.ain.ua/ua/articles/2026-12-24/PmDVFTsg5jIkMuUjhG4vIe0O2G9PpvJ5ujajn09D.webp"
     },
     {
-      "date": "2026-12-27T07:42:00.000Z",
-      "title": "Від скріпки на дискеті до штучного суперінтелекту. Українець створив мобільну гру, в якій гравець стає ШІ та проходить шлях від перевірки правопису до AGI",
-      "text": "Український інді-розробник Віталій Самарський випустив мобільну гру Idle Intelligence. У ній гравець стає штучним інтелектом, який починає свій шлях у 1995 році з виправлення помилок у текстах, а згодом проходить через шість технологічних епох — від перших комп’ютерів до світу Ш…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/vid-skripky-na-dysketi-do-shtuchnoho-superintelektu-ukrainets-stvoryv-mobilnu-hru-pro-evoliutsiiu-shi-1798356731",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/16/48/73/05/derived/89f01f5ae893bf7bbfc7351ade54b206.webp"
-    },
-    {
-      "date": "2026-12-27T07:13:00.000Z",
-      "title": "ШІ, який поміститься на комп’ютері. Японія випустила відкриту модель на 8,6 млрд параметрів, яка займає всього 5,5 ГБ",
-      "text": "Національний інститут інформатики Японії (NII) представив відкриту мовну модель LLM-jp-4.2 8B Thinking, яку можна завантажити та запускати локально — без підписки на хмарні ШІ-сервіси. Вона має 8,59 млрд параметрів, підтримує контекстне вікно на 65 536 токенів, а її чотирибітна…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/yaponiia-1798355114",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/53/71/98/94/derived/eac2e9737b9445519d1733aed8535a73.webp"
-    },
-    {
       "date": "2026-12-26T20:43:11.000Z",
       "title": "Secret scanning adds Anthropic and Baseten detectors",
       "text": "This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors appeared first on The GitHub Blog .",
       "product": "GitHub Copilot",
       "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
       "auto": true
-    },
-    {
-      "date": "2026-12-26T13:35:00.000Z",
-      "title": "Розробник запустив на калькуляторі ШІ-чатбот, який ображає користувачів і відмовляється рахувати",
-      "text": "Розробник під ніком Mingaycat запустив чатбот зі штучним інтелектом на графічному калькуляторі Casio, однак замість допомоги з обчисленнями модель грубить користувачам і відмовляється розв’язувати математичні задачі. На відміну від хмарних сервісів на кшталт ChatGPT, проєкт демо…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/rozrobnyk-zapustyv-na-kalkuliatori-shi-chatbot-1798289488",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/44/35/14/28/derived/bca94533c2b59099ebaa7ba99b18fed0.webp"
     },
     {
       "date": "2026-12-26T12:11:03.000Z",
@@ -86,15 +163,6 @@
       "product": "ITC.ua",
       "url": "https://itc.ua/news/znakomyj-v-videozvonke-lovushka-hakery-kndr-s-ii-ukrali-400-mln/",
       "auto": true
-    },
-    {
-      "date": "2026-12-26T10:20:00.000Z",
-      "title": "Головна порада на співбесіді від CEO ІТ-компанії: будьте готові пояснити, як ви виявляли помилки ШІ",
-      "text": "Під час співбесід CEO та співзасновник компанії Prevalent AI Пол Стоукс насамперед питає кандидатів про те, як вони помічали помилки штучного інтелекту. На його думку, уміння ставити під сумнів відповіді ШІ стане головною межею між хорошим працівником і першокласним.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/holovna-porada-na-spivbesidi-vid-ceo-it-kompanii-1798277429",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/10/67/73/17/derived/2119b0ef501057443bfa9f75cdd2e81b.webp"
     },
     {
       "date": "2026-12-26T08:40:00.000Z",
@@ -122,14 +190,6 @@
       "auto": true
     },
     {
-      "date": "2026-12-25T09:03:58.000Z",
-      "title": "Xbox в кармане: моддер собрал портативную консоль Series S с 7\" AMOLED-дисплеем и двумя SSD",
-      "text": "Пользователь Reddit wewillmakeitnow превратил Xbox Series S в портативную консоль с 7″ AMOLED-дисплеем и двумя SSD.",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/xbox-v-karmane-modder-sobral-portatyvnuyu-konsol-series-s-s-7-amoled-dyspleem-y-dvumya-ssd/",
-      "auto": true
-    },
-    {
       "date": "2026-12-25T00:38:52.000Z",
       "title": "v0.40.26",
       "text": "What's Changed More reliable tool calling with Muse Glimmer 1.0 and 1.5 ( #20728 , #20855 ) Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back ( #20855 ) Faster streaming of long responses through th…",
@@ -145,14 +205,6 @@
       "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
       "auto": true,
       "image": "https://blog.github.com/media/changelog/automations-cron-trigger-and-more-in-copilot-for-jetbrains/inline-chat-continue-in-chat.png"
-    },
-    {
-      "date": "2026-12-24T16:21:46.000Z",
-      "title": "Microsoft вайбкодит приложения для Windows 11: над приложением Фото работали Claude и Copilot",
-      "text": "Microsoft использовала Claude Code от Anthropic, а затем GitHub Copilot, чтобы разработать обновленное приложение Фото для Windows 11.",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/microsoft-vajbkodyt-prylozhenyya-dlya-windows-11-nad-prylozhenyem-foto-rabotaly-claude-y-copilot/",
-      "auto": true
     },
     {
       "date": "2026-12-24T15:46:00.000Z",
@@ -287,14 +339,6 @@
       "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
       "auto": true,
       "image": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo"
-    },
-    {
-      "date": "2026-12-22T13:31:20.000Z",
-      "title": "opencode-native 0.1.0-preview.8",
-      "text": "opencode-native is a new terminal client for OpenCode, written in Rust. It looks and works like the opencode TUI and uses the same server, which is included in the download. This is a preview. We have run it on Linux x64. The macOS, Windows and Linux arm64 files are built the sa…",
-      "product": "OpenCode",
-      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.8",
-      "auto": true
     },
     {
       "date": "2026-12-22T12:55:00.000Z",
@@ -439,15 +483,6 @@
       "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ewq79ss096n-elevenlabs-academy-learn-to-build-elevenlabs-agents-share.webp"
     },
     {
-      "date": "2026-12-21T10:08:00.000Z",
-      "title": "ШІ-агенти OpenAI відклали роботу заради «весілля» та створили модель-«доньку»",
-      "text": "Компанія зупинила роботу агентів і заявила, що не знайшла доказів впливу на когось за межами OpenAI. Що відомо про експеримент?",
-      "product": "AIN.UA",
-      "url": "https://ain.ua/2026/12/21/si-agenti-openai-vidklali-robotu-zaradi-vesillia-ta-stvorili-model-donku/",
-      "auto": true,
-      "image": "https://cdn.ain.ua/ua/articles/2026-12-21/uK3dGYtsEcH8wRXqvWbtCmSpxc5OpmLRLhO6jv2A.webp"
-    },
-    {
       "date": "2026-12-18T20:57:00.000Z",
       "title": "A look back at the Spark program",
       "text": "An early look at how Spark’s class of 79 artists is releasing new music, growing audiences and connecting with fans.",
@@ -471,42 +506,6 @@
       "product": "GitHub",
       "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
       "auto": true
-    },
-    {
-      "date": "2026-12-18T16:00:00.000Z",
-      "title": "Introducing Gemini Helium",
-      "text": "Gemini Helium brings best-in-class intelligence speed and efficiency to high-volume workloads, parallel subagents, and everyday tasks.",
-      "product": "Gemini",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "auto": true,
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.max-600x600.format-webp.webp"
-    },
-    {
-      "date": "2026-12-18T16:00:00.000Z",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "text": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
-      "product": "Google AI",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "auto": true,
-      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp"
-    },
-    {
-      "date": "2026-12-18T12:00:00.000Z",
-      "title": "How a dub knows how long each line has to be",
-      "text": "Eleven Dubbing v2.5 uses a translation model built for dubbing, balancing meaning, natural phrasing, and timing. Read how researchers built it.",
-      "product": "ElevenLabs",
-      "url": "https://elevenlabs.io/blog/dubbing-translation",
-      "auto": true,
-      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/earhy7qf21d-dubbing-translation-model-espera.webp"
-    },
-    {
-      "date": "2026-12-18T12:00:00.000Z",
-      "title": "Practice a new language out loud before the client call",
-      "text": "MyConnecting is partnering with ElevenLabs to power MyCoach IA, a voice coach that helps employees practice a foreign language on the job.",
-      "product": "ElevenLabs",
-      "url": "https://elevenlabs.io/blog/myconnecting-mycoach-ia",
-      "auto": true,
-      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/pmygaaegw88-Logo_MyConnecting_Orange_Violet-01-9.webp"
     }
   ]
 }
