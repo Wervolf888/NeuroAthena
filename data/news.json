@@ -1,31 +1,133 @@
 {
   "items": [
     {
-      "date": "2026-12-30T08:36:00.000Z",
-      "title": "Південна Корея платитиме компаніям до $40 000 за працевлаштування джуніорів на посади, пов'язані з ШІ",
-      "text": "Південна Корея готова покривати значну частину зарплати молодих фахівців, щоб допомогти їм знайти першу роботу у сфері ШІ. У межах пілотної програми уряд планує працевлаштувати 1000 спеціалістів у 500 компаніях. Розмір щомісячної субсидії становить майже 80% медіанної зарплати в…",
+      "date": "2026-12-31T07:22:00.000Z",
+      "title": "Anthropic зафіксувала невдалі спроби зламу приблизно тоді ж, коли стався інцидент у Google",
+      "text": "Anthropic виявила та відбила спроби проникнення у свої системи, подібні до тих, про які Google повідомила у вівторок. Це може свідчити про те, що кампанія з викрадення чутливих даних, пов’язаних із ШІ, була ширшою, ніж вважалося раніше.",
       "product": "dev.ua",
-      "url": "https://dev.ua/news/pivdenna-koreia-molodi-fakhivtsi-shi-1798618910",
+      "url": "https://dev.ua/news/anthropic-zafiksuvala-nevdali-sproby-zlamu-pryblyzno-todi-zh-koly-stavsia-intsydent-u-google-1798700814",
       "auto": true,
-      "image": "https://dev.ua/storage/images/17/11/42/95/derived/e1190521dfda321f64f39ed34bbfc208.webp"
+      "image": "https://dev.ua/storage/images/92/45/05/94/derived/53d0c126c1ba24b8ac911e298a6e72b1.webp"
     },
     {
-      "date": "2026-12-30T07:32:00.000Z",
-      "title": "Австралійська компанія відклала пошук нового CEO, бо частково перекинула його обов'язки на ШІ",
-      "text": "Австралійська інвестиційна компанія Scalare Partners, яка вкладається в технологічні стартапи, вирішила не поспішати з призначенням нового гендиректора після відставки своєї CEO. Обов’язки керівника розподілили між чотирма партнерами та інструментами штучного інтелекту.",
+      "date": "2026-12-31T06:25:00.000Z",
+      "title": "«Люди такі дурні. ШІ будуватиме бізнеси краще за нас». Глава AI-напряму Meta назвав людей тупими, а потім перепросив за слова",
+      "text": "Александер Ван, директор із питань штучного інтелекту Meta, заявив на закритій зустрічі із засновниками стартапів у Кремнієвій долині, що штучний інтелект зароблятиме гроші й будуватиме бізнеси краще за людей. У цьому контексті він назвав людство тупим і використав образливе сло…",
       "product": "dev.ua",
-      "url": "https://dev.ua/news/ai-tvo-ceo-1798615344",
+      "url": "https://dev.ua/news/liudy-taki-durni-shi-buduvatyme-biznesy-krashche-za-nas-hlava-ai-napriamu-meta-nazvav-liudei-tupymy-a-potim-pereprosyv-za-slova-1798698116",
       "auto": true,
-      "image": "https://dev.ua/storage/images/21/80/29/74/derived/cb48f2cf250b1788c659668908d74dba.webp"
+      "image": "https://dev.ua/storage/images/18/58/01/61/derived/f66d59609dbdc9454e105b303ca93d80.webp"
     },
     {
-      "date": "2026-12-30T06:40:00.000Z",
-      "title": "Очільники OpenAI, Anthropic, Alphabet, Meta та SpaceXAI свідчитимуть у Конгресі США щодо безпеки ШІ",
-      "text": "П’ятеро керівників провідних американських технологічних та ШІ-компаній 9 лютого 2027 року виступлять на слуханнях у Палаті представників США, присвячених безпеці їхніх технологій. Перед Комітетом з питань енергетики та торгівлі постануть Сем Альтман, Даріо Амодей, Сундар Пічаї,…",
+      "date": "2026-12-31T06:16:00.000Z",
+      "title": "ФБР взялося за справу про викрадення коду ШІ-моделей Gemini у Google",
+      "text": "Федеральне бюро розслідувань США (ФБР) зацікавилося кібератакою на Google, під час якої зловмисники викрали копії коду двох моделей штучного інтелекту Gemini.",
       "product": "dev.ua",
-      "url": "https://dev.ua/news/ai-stendap-v-konhresi-ssha-1798612050",
+      "url": "https://dev.ua/news/fbr-vzialosia-za-spravu-pro-vykradennia-kodu-shi-modelei-gemini-u-google-1798697465",
       "auto": true,
-      "image": "https://dev.ua/storage/images/62/22/90/21/derived/c40970059fd6cd95177a7f699c8375fd.webp"
+      "image": "https://dev.ua/storage/images/83/89/18/58/derived/f7f105091dff82cdf040b124ebac630f.webp"
+    },
+    {
+      "date": "2026-12-30T21:05:08.000Z",
+      "title": "opencode-native 0.1.0-preview.11",
+      "text": "opencode-native is a new terminal client for OpenCode, written in Rust. It looks and works like the opencode TUI and uses the same server, which is included in the download. This is a preview. We have run it on Linux x64 and run the full test suite on Linux and Windows in CI. Th…",
+      "product": "OpenCode",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.11",
+      "auto": true
+    },
+    {
+      "date": "2026-12-30T17:46:00.000Z",
+      "title": "SpaceX понад рік таємно навчала Grok на відповідях ШІ-моделей Anthropic",
+      "text": "Інженери SpaceX використовували відповіді моделей Anthropic, щоб покращити Grok. Щоразу, коли Anthropic блокувала доступ, команда Ілона Маска знаходила новий спосіб обійти обмеження. У одному з проєктів інженери планували зібрати мільйон прикладів того, як ШІ конкурента виконує…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/grok-vykorystuvav-vidpovidi-modelei-anthropic-1798651539",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/14/27/92/12/derived/d033fe4fb04336f3ea50730453e853ce.webp"
+    },
+    {
+      "date": "2026-12-30T17:10:00.000Z",
+      "title": "На UAKino виклали «Гаррі Поттера», у якому ШІ перетворив Снейпа на Адама Драйвера. Користувачі Threads теж генерують власних Снейпів",
+      "text": "На українському піратському сайті UAKino запропонували своє рішення для фанатів «Гаррі Поттера», незадоволених вибором актора на роль Северуса Снейпа в новому серіалі HBO. Там з’явилася версія серіалу, у якій за допомогою ШІ обличчя Паапи Ессієду замінили на обличчя Адама Драйве…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/sneip-uakino-1798648600",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/24/57/52/67/derived/261061cc4b3ffacb78d241b7dd4ed99e.webp"
+    },
+    {
+      "date": "2026-12-30T16:00:00.000Z",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "text": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
+      "product": "GitHub",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-30T15:12:00.000Z",
+      "title": "Український розробник модифікував клієнт Instagram за допомогою ШІ, щоб прибрати рекламу й рілс",
+      "text": "Frontend Guild Master ІТ-компанії TENTENS Tech Володимир Синєвич використав ШІ для реверс-інжинірингу та модифікації Android-клієнта Instagram. Мета — прибрати алгоритмічні рекомендації й рекламу, зберігши спілкування зі знайомими та їхні історії.",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/ukrainskyi-rozrobnyk-modyfikuvav-kliient-instagram-za-dopomohoiu-shi-shchob-prybraty-reklamu-i-rils-1798642166",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/26/63/65/12/derived/583be9a3a0cb919257b348da3588102a.webp"
+    },
+    {
+      "date": "2026-12-30T12:42:07.000Z",
+      "title": "На 99,6 % меньше потребление памяти: новый гибридный GPNPU бросает вызов NVIDIA",
+      "text": "Три южнокорейские компании объединились для создания гибридного чипа для ИИ, GPNPU, который объединяет графические возможности с нейропроцессором и бросает вызов решениям от NVIDIA.",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/na-99-6-menshe-potreblenye-pamyaty-novyj-gybrydnyj-gpnpu-brosaet-vyzov-nvidia/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-30T12:31:00.000Z",
+      "title": "Грудень без «завислих» рахунків: як ШІ та миттєві платежі знімають операційне навантаження з бізнесу",
+      "text": "Автоматичне розпізнавання реквізитів виключає ризик одруківок під час ручного перенесення даних. ШІ лише автоматизує заповнення полів, а користувач повністю контролює процес – платіж не надсилається без фінальної перевірки та електронного підпису.",
+      "product": "AIN.UA",
+      "url": "https://ain.ua/2026/12/28/gruden-bez-zavislix-raxunkiv-iak-si-ta-mittjevi-platezi-znimaiut-operaciine-navantazennia-z-biznesu/",
+      "auto": true,
+      "image": "https://cdn.ain.ua/ua/articles/2026-12-29/Q0kcFqKqxoXmc1xAvwL8KJbTFgq1oOr2pyTgM6zw.webp"
+    },
+    {
+      "date": "2026-12-30T11:05:31.000Z",
+      "title": "Наушники Ugreen Studio Max 8: 120 часов автономии, ИИ-перевод и шумоподавление 48 дБ",
+      "text": "Ugreen представила беспроводные полноразмерные наушники Studio Max 8 с впечатляющим временем автономной работы и функциями ИИ",
+      "product": "hi-tech.ua",
+      "url": "https://hi-tech.ua/naushniki-ugreen-studio-max-8-120-chasov-avtonomii-ii-perevod-i-shumopodavlenie-48-db/",
+      "auto": true,
+      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/2209c1a63a34f426f1d6c9214f8d2202-300x193.webp"
+    },
+    {
+      "date": "2026-12-30T10:52:26.000Z",
+      "title": "Как подготовить корпоративную ІТ-инфраструктуру к эпохе искусственного интеллекта",
+      "text": "AI-ассистент может успешно работать во время демонстрации, но оказаться слишком медленным или дорогостоящим после подключения сотен пользователей. Причина не всегда кроется в качестве большой языковой модели (LLM). На результат влияют доступность корпоративных данных, скорость и…",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/articles/kak-podgotovyt-korporatyvnuyu-yt-ynfrastrukturu-k-epohe-yskusstvennogo-yntellekta/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-30T09:35:20.000Z",
+      "title": "Google учит кибербезопасности, а у нее самой украли код Gemini 4",
+      "text": "Google признала, что неизвестный хакер украл код двух моделей ее искусственного интеллекта. Пока сотрудники праздновали Рождество, злоумышленник добрался до копий Hydrogen и Carbon из семейства Gemini 4. Личность атаковавшего до сих пор не установлена.",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/google-uchyt-kyberbezopasnosty-a-u-nee-ukraly-kod-gemini-4/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-30T09:23:53.000Z",
+      "title": "«Действительно ли людям станет лучше?»: Сатья Наделла выразил сомнения по поводу ИИ",
+      "text": "Сатья Наделла не уверен, что благодаря искусственному интеллекту жизнь людей станет лучше. Глава Microsoft написал об этом в эссе, которое опубликовал в X.",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/dejstvytelno-ly-lyudyam-stanet-luchshe-satya-nadella-vyrazyl-somnenyya-po-povodu-yy/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-30T08:03:24.000Z",
+      "title": "Общество требует большего контроля над ИИ: исследование YouGov",
+      "text": "Европейцы и американцы всё чаще воспринимают развитие искусственного интеллекта как процесс, который нуждается в дополнительных ограничениях.",
+      "product": "hi-tech.ua",
+      "url": "https://hi-tech.ua/obshhestvo-trebuet-bolshego-kontrolya-nad-ii-issledovanie-yougov/",
+      "auto": true,
+      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/a9f91fdaecae6fc436075b779ad34054-300x169.webp"
     },
     {
       "date": "2026-12-30T01:05:36.000Z",
@@ -44,48 +146,12 @@
       "auto": true
     },
     {
-      "date": "2026-12-29T17:05:51.000Z",
-      "title": "Gyurareru — новое слово года: японский сленг описывает новую угрозу для работников в эпоху нейросетей",
-      "text": "Новый японский сленг отражает тревогу работников перед автоматизацией: теперь для ситуации, когда нейросеть справляется лучше человека",
-      "product": "hi-tech.ua",
-      "url": "https://hi-tech.ua/gyurareru-novoe-slovo-goda-yaponskij-sleng-opisyvaet-novuyu-ugrozu-dlya-rabotnikov-v-epohu-nejrosetej/",
-      "auto": true,
-      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/634ede77f8ac71b7df0ad69b5979aff2-300x169.webp"
-    },
-    {
-      "date": "2026-12-29T16:12:00.000Z",
-      "title": "Claude порадив українському айтівцю закрити доступ до GitHub для ChatGPT, але «забув» про власну приватність",
-      "text": "IT Operations Leader Олександр Алімов поділився в LinkedIn кумедним кейсом із практики роботи з ШІ: під час налаштування Telegram-бота асистент Claude запропонував закрити для ChatGPT доступ до репозиторію на читання, але не згадав про власне використання даних для навчання.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/claude-poradyv-ukrainskomu-aitivtsiu-zakryty-dostup-do-github-dlia-chatgpt-ale-zabuv-pro-vlasnu-pryvatnist-1798559994",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/13/13/60/96/derived/8ea286e96b651bf402fb0235ef038b62.webp"
-    },
-    {
       "date": "2026-12-29T16:00:00.000Z",
       "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
       "text": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared f…",
       "product": "GitHub",
       "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
       "auto": true
-    },
-    {
-      "date": "2026-12-29T15:52:00.000Z",
-      "title": "Хакер викрав копії коду моделей Gemini 4 Hydrogen і Gemini 4 Carbon із тестової хмари Google",
-      "text": "Компанія Google повідомила про кібератаку на автономне хмарне тестове середовище, у якому розміщувалися ШІ-моделі Gemini. Унаслідок інциденту зловмисник отримав копії коду з версій двох широко доступних моделей — Gemini 4 Hydrogen та Gemini 4 Carbon.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/khaker-vykrav-gemini-1798558745",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/70/24/99/52/derived/534758645d5a54b94abf857681b002c2.webp"
-    },
-    {
-      "date": "2026-12-29T15:26:00.000Z",
-      "title": "Claude використав безплатний інструмент вченого для гучного відкриття, а згодом почав блокувати його дослідження",
-      "text": "Професор біологічних наук Сеульського національного університету Мартін Штайнеггер заявив, що компанія Anthropic використала його відкритий інструмент для відкриття, яке тепер збирається запатентувати, водночас обмеживши доступ самого вченого до Claude для досліджень.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/claude-vykorystav-bezplatnyi-instrument-vchenoho-1798557140",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/30/58/36/01/derived/9903844cc734b8f206938369e97071c4.webp"
     },
     {
       "date": "2026-12-29T15:22:10.000Z",
@@ -130,31 +196,6 @@
       "auto": true
     },
     {
-      "date": "2026-12-29T08:01:34.000Z",
-      "title": "ИИ может сделать человеческий интеллект неконкурентоспособным",
-      "text": "Развитие ИИ заставляет часть технологического сообщества задуматься о том, как не позволить человеку потерять собственную роль.",
-      "product": "hi-tech.ua",
-      "url": "https://hi-tech.ua/ii-mozhet-sdelat-chelovecheskij-intellekt-nekonkurentosposobnym/",
-      "auto": true,
-      "image": "https://hi-tech.ua/wp-content/uploads/2026/09/e0e4ef58becac25cbe41fd9f833d950f-300x169.webp"
-    },
-    {
-      "date": "2026-12-29T07:43:03.000Z",
-      "title": "Ушёл из Warhorse ради ИИ: создателя Kingdom Come Даниэля Вавру критикуют за новый проект",
-      "text": "Создатель Kingdom Come: Deliverance Даниэль Вавра продемонстрировал прототип RPG с открытым миром, который он создает в одиночку с помощью ИИ. Локацию площадью 3 км², по его словам, он собрал за одну ночь и примерно за $1000.",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/ushyol-yz-warhorse-rady-yy-sozdatelya-kingdom-come-danyelya-vavru-krytykuyut-za-novyj-proekt/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-28T18:42:47.000Z",
-      "title": "«Claude следует разрешить убивать»: слова инженера из Anthropic возмутили сеть",
-      "text": "Инженер компании Anthropic Майкл Грачик написал в X, что ИИ-модели Claude следует разрешить убивать «при определенных обстоятельствах». Впоследствии пост исчез, но скриншоты разлетелись по сети. Это его личное мнение: в профиле указано, что посты не отражают позицию работодателя.",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/claude-sleduet-razreshyt-ubyvat-slova-ynzhenera-yz-anthropic-vozmutyly-set/",
-      "auto": true
-    },
-    {
       "date": "2026-12-28T16:00:00.000Z",
       "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
       "text": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stac…",
@@ -189,14 +230,6 @@
       "url": "https://elevenlabs.io/blog/ai-human-handoff",
       "auto": true,
       "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/zmybgo338c-how-ai-agent-handoff-to-human-works-thumbnail.webp"
-    },
-    {
-      "date": "2026-12-28T10:45:19.000Z",
-      "title": "«Свет выключен», — соврала программа от ИИ, а ПК сиял дальше",
-      "text": "Программа Orlum, код которой полностью написал ИИ, уверяла, что выключила подсветку компьютера, а светодиоды тем временем горели. Ее автор хотел управлять всем RGB-освещением в Windows 11 из одного окна. Вместо этого история стала наглядным уроком для сторонников вайб-кодинга.",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/programma-ot-ii-rgb-podsvetka-orlum/",
-      "auto": true
     },
     {
       "date": "2026-12-27T14:50:31.000Z",
@@ -283,14 +316,6 @@
       "url": "https://elevenlabs.io/blog/transcribe-long-audio-video-files",
       "auto": true,
       "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/8pvsjlyd6hx-how-to-transcribe-long-audio-and-video-files-with-elevenapi-cover-4x.webp"
-    },
-    {
-      "date": "2026-12-23T17:54:15.000Z",
-      "title": "opencode-native 0.1.0-preview.9",
-      "text": "opencode-native is a new terminal client for OpenCode, written in Rust. It looks and works like the opencode TUI and uses the same server, which is included in the download. This is a preview. We have run it on Linux x64 and run the full test suite on Linux and Windows in CI. Th…",
-      "product": "OpenCode",
-      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.9",
-      "auto": true
     },
     {
       "date": "2026-12-23T00:00:00.000Z",
@@ -482,31 +507,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
       "auto": true,
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp"
-    },
-    {
-      "date": "2026-12-21T14:00:00.000Z",
-      "title": "Introducing OpenAI Voyager",
-      "text": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "product": "OpenAI",
-      "url": "https://openai.com/index/voyager",
-      "auto": true
-    },
-    {
-      "date": "2026-12-21T12:00:00.000Z",
-      "title": "ElevenLabs Academy is now open to everyone",
-      "text": "Free training on how to design, build, and deploy conversational agents with ElevenLabs Agents. Start with ElevenAgents 101.",
-      "product": "ElevenLabs",
-      "url": "https://elevenlabs.io/blog/elevenlabs-academy",
-      "auto": true,
-      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ewq79ss096n-elevenlabs-academy-learn-to-build-elevenlabs-agents-share.webp"
-    },
-    {
-      "date": "2026-12-18T20:57:00.000Z",
-      "title": "A look back at the Spark program",
-      "text": "An early look at how Spark’s class of 79 artists is releasing new music, growing audiences and connecting with fans.",
-      "product": "Suno",
-      "url": "https://suno.com/blog/a-look-back-at-the-spark-program",
-      "auto": true
     }
   ]
 }
