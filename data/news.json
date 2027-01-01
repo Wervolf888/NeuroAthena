@@ -1,6 +1,75 @@
 {
   "items": [
     {
+      "date": "2027-01-01T07:00:00.000Z",
+      "title": "Спогади з дитинства у браузері: український розробник запустив антистрес-ігри «Снігопис» і «Лусь»",
+      "text": "AI Engineer та Frontend Developer Сергій Сідлецький створив дві браузерні ігри «Снігопис» і «Лусь», щоб допомогти українцям боротися зі стресом за допомогою простих способів з дитинства — малювання на снігу й лускання пакувальної пухирчастої плівки.",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/antystresovi-ihry-snihopys-i-lus-1798783621",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/13/97/43/95/derived/8c8739e1668352ed029f9adceb35030f.webp"
+    },
+    {
+      "date": "2026-12-31T23:15:50.000Z",
+      "title": "v0.41.0-rc2: cmd/tui: delete whole characters from the selector filter (#21162)",
+      "text": "Backspace removed the last byte of the filter, so deleting a multi-byte character left invalid UTF-8 behind and took several presses to clear. Remove the last rune in both the single and multi selectors.",
+      "product": "Ollama",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2",
+      "auto": true
+    },
+    {
+      "date": "2026-12-31T15:30:05.000Z",
+      "title": "Четыре старых MacBook превратились в сервер для запуска ИИ",
+      "text": "Разработчик Бас Нейгольт превратил четыре старых MacBook в домашнюю серверную стойку для ИИ-агентов. Его основной ноутбук перестал справляться, когда одновременно работали от 15 до 40 сессий программирования.",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/chetyre-staryh-macbook-prevratylys-v-server-dlya-zapuska-yy/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-31T15:13:32.000Z",
+      "title": "США закликають компанії оновити шифрування для захисту даних від ШІ: які системи під загрозою",
+      "text": "Агентство національної безпеки США радить перейти на нові стандарти шифрування для захисту конфіденційної інформації.",
+      "product": "AIN.UA",
+      "url": "https://ain.ua/2026/12/31/ssa-zaklikaiut-kompaniyi-onoviti-sifruvannia-dlia-zaxistu-danix-vid-si-iaki-sistemi-pid-zagrozoiu/",
+      "auto": true,
+      "image": "https://cdn.ain.ua/ua/articles/2026-12-31/ZAuVY0pnUvp5owjhke8FgPt1jxekJS4oJnKTRtgS.webp"
+    },
+    {
+      "date": "2026-12-31T14:00:43.000Z",
+      "title": "«Люди такие тупые»: шеф ИИ в Meta описал, как нас высосут техногиганты",
+      "text": "Руководитель направления ИИ в Meta Александр Ван назвал людей «тупыми» и заявил, что искусственный интеллект лучше них будет строить бизнес. Запись его закрытого разговора со стартаперами получила газета The New York Times. После публикации Ван извинился за свои слова, но заявил…",
+      "product": "ITC.ua",
+      "url": "https://itc.ua/news/lyudy-takye-tupye-rukovodytel-yy-v-meta-yzvynylsya/",
+      "auto": true
+    },
+    {
+      "date": "2026-12-31T13:53:00.000Z",
+      "title": "Ентузіаст запустив Windows NT 4.0 на PlayStation 2 за допомогою емулятора інструкцій та ШІ",
+      "text": "Розробник Рікардо Сілва запустив Windows NT 4.0 на консолі Sony PlayStation 2. Попри апаратні обмеження та неможливість завантажити систему напряму з CD, проєкт уже вміє проходити етапи входу в систему, вимикання, працювати в мережі, відтворювати звук і відео, а також запускати…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/entuziast-zapustyv-windows-nt-40-na-playstation-2-1798724302",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/69/31/91/54/derived/719e92bc974e5a46c6ff67504d2be20c.webp"
+    },
+    {
+      "date": "2026-12-31T11:19:00.000Z",
+      "title": "ШІ-гіганти шукають людей, які допоможуть їм подолати спротив будівництву дата-центрів. Зарплата — до $25 000 на місяць",
+      "text": "Anthropic, OpenAI, Google, Meta та інші технологічні гіганти готові платити сотні тисяч доларів на рік людям, які допоможуть їм порозумітися з мешканцями поблизу дата-центрів. Від кандидатів очікують досвіду роботи з місцевою владою, вміння вести складні переговори та запобігати…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/nalahodzhuvannia-stosunkiv-iz-meshkantsiamy-poblyzu-data-tsentriv-1798714520",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/34/88/64/32/derived/c791b9ef5a0ac0216f1025735aa98e88.webp"
+    },
+    {
+      "date": "2026-12-31T09:10:00.000Z",
+      "title": "Провідний фахівець Microsoft заявив, що «зав’язав із софтом», бо ШІ забрав у професії задоволення",
+      "text": "Інженер-програміст Microsoft Берк Голленд, який обіймає посаду головного адвоката розробників, опублікував допис у блозі I’m done with software («Я зав’язав із софтом»). У ньому він заявив, що розробка програмного забезпечення звелася до промптів, а інженерні навички загалом «пе…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/chomu-providnyi-fakhivets-microsoft-zaviazav-iz-softom-1798706471",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/16/09/15/43/derived/1efdfbee7140cb8e67fdd7ad47abcdd2.webp"
+    },
+    {
       "date": "2026-12-31T07:22:00.000Z",
       "title": "Anthropic зафіксувала невдалі спроби зламу приблизно тоді ж, коли стався інцидент у Google",
       "text": "Anthropic виявила та відбила спроби проникнення у свої системи, подібні до тих, про які Google повідомила у вівторок. Це може свідчити про те, що кампанія з викрадення чутливих даних, пов’язаних із ШІ, була ширшою, ніж вважалося раніше.",
@@ -8,24 +77,6 @@
       "url": "https://dev.ua/news/anthropic-zafiksuvala-nevdali-sproby-zlamu-pryblyzno-todi-zh-koly-stavsia-intsydent-u-google-1798700814",
       "auto": true,
       "image": "https://dev.ua/storage/images/92/45/05/94/derived/53d0c126c1ba24b8ac911e298a6e72b1.webp"
-    },
-    {
-      "date": "2026-12-31T06:25:00.000Z",
-      "title": "«Люди такі дурні. ШІ будуватиме бізнеси краще за нас». Глава AI-напряму Meta назвав людей тупими, а потім перепросив за слова",
-      "text": "Александер Ван, директор із питань штучного інтелекту Meta, заявив на закритій зустрічі із засновниками стартапів у Кремнієвій долині, що штучний інтелект зароблятиме гроші й будуватиме бізнеси краще за людей. У цьому контексті він назвав людство тупим і використав образливе сло…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/liudy-taki-durni-shi-buduvatyme-biznesy-krashche-za-nas-hlava-ai-napriamu-meta-nazvav-liudei-tupymy-a-potim-pereprosyv-za-slova-1798698116",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/18/58/01/61/derived/f66d59609dbdc9454e105b303ca93d80.webp"
-    },
-    {
-      "date": "2026-12-31T06:16:00.000Z",
-      "title": "ФБР взялося за справу про викрадення коду ШІ-моделей Gemini у Google",
-      "text": "Федеральне бюро розслідувань США (ФБР) зацікавилося кібератакою на Google, під час якої зловмисники викрали копії коду двох моделей штучного інтелекту Gemini.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/fbr-vzialosia-za-spravu-pro-vykradennia-kodu-shi-modelei-gemini-u-google-1798697465",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/83/89/18/58/derived/f7f105091dff82cdf040b124ebac630f.webp"
     },
     {
       "date": "2026-12-30T21:05:08.000Z",
@@ -36,39 +87,12 @@
       "auto": true
     },
     {
-      "date": "2026-12-30T17:46:00.000Z",
-      "title": "SpaceX понад рік таємно навчала Grok на відповідях ШІ-моделей Anthropic",
-      "text": "Інженери SpaceX використовували відповіді моделей Anthropic, щоб покращити Grok. Щоразу, коли Anthropic блокувала доступ, команда Ілона Маска знаходила новий спосіб обійти обмеження. У одному з проєктів інженери планували зібрати мільйон прикладів того, як ШІ конкурента виконує…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/grok-vykorystuvav-vidpovidi-modelei-anthropic-1798651539",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/14/27/92/12/derived/d033fe4fb04336f3ea50730453e853ce.webp"
-    },
-    {
-      "date": "2026-12-30T17:10:00.000Z",
-      "title": "На UAKino виклали «Гаррі Поттера», у якому ШІ перетворив Снейпа на Адама Драйвера. Користувачі Threads теж генерують власних Снейпів",
-      "text": "На українському піратському сайті UAKino запропонували своє рішення для фанатів «Гаррі Поттера», незадоволених вибором актора на роль Северуса Снейпа в новому серіалі HBO. Там з’явилася версія серіалу, у якій за допомогою ШІ обличчя Паапи Ессієду замінили на обличчя Адама Драйве…",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/sneip-uakino-1798648600",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/24/57/52/67/derived/261061cc4b3ffacb78d241b7dd4ed99e.webp"
-    },
-    {
       "date": "2026-12-30T16:00:00.000Z",
       "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
       "text": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog .",
       "product": "GitHub",
       "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
       "auto": true
-    },
-    {
-      "date": "2026-12-30T15:12:00.000Z",
-      "title": "Український розробник модифікував клієнт Instagram за допомогою ШІ, щоб прибрати рекламу й рілс",
-      "text": "Frontend Guild Master ІТ-компанії TENTENS Tech Володимир Синєвич використав ШІ для реверс-інжинірингу та модифікації Android-клієнта Instagram. Мета — прибрати алгоритмічні рекомендації й рекламу, зберігши спілкування зі знайомими та їхні історії.",
-      "product": "dev.ua",
-      "url": "https://dev.ua/news/ukrainskyi-rozrobnyk-modyfikuvav-kliient-instagram-za-dopomohoiu-shi-shchob-prybraty-reklamu-i-rils-1798642166",
-      "auto": true,
-      "image": "https://dev.ua/storage/images/26/63/65/12/derived/583be9a3a0cb919257b348da3588102a.webp"
     },
     {
       "date": "2026-12-30T12:42:07.000Z",
@@ -86,15 +110,6 @@
       "url": "https://ain.ua/2026/12/28/gruden-bez-zavislix-raxunkiv-iak-si-ta-mittjevi-platezi-znimaiut-operaciine-navantazennia-z-biznesu/",
       "auto": true,
       "image": "https://cdn.ain.ua/ua/articles/2026-12-29/Q0kcFqKqxoXmc1xAvwL8KJbTFgq1oOr2pyTgM6zw.webp"
-    },
-    {
-      "date": "2026-12-30T11:05:31.000Z",
-      "title": "Наушники Ugreen Studio Max 8: 120 часов автономии, ИИ-перевод и шумоподавление 48 дБ",
-      "text": "Ugreen представила беспроводные полноразмерные наушники Studio Max 8 с впечатляющим временем автономной работы и функциями ИИ",
-      "product": "hi-tech.ua",
-      "url": "https://hi-tech.ua/naushniki-ugreen-studio-max-8-120-chasov-avtonomii-ii-perevod-i-shumopodavlenie-48-db/",
-      "auto": true,
-      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/2209c1a63a34f426f1d6c9214f8d2202-300x193.webp"
     },
     {
       "date": "2026-12-30T10:52:26.000Z",
@@ -121,20 +136,19 @@
       "auto": true
     },
     {
-      "date": "2026-12-30T08:03:24.000Z",
-      "title": "Общество требует большего контроля над ИИ: исследование YouGov",
-      "text": "Европейцы и американцы всё чаще воспринимают развитие искусственного интеллекта как процесс, который нуждается в дополнительных ограничениях.",
-      "product": "hi-tech.ua",
-      "url": "https://hi-tech.ua/obshhestvo-trebuet-bolshego-kontrolya-nad-ii-issledovanie-yougov/",
-      "auto": true,
-      "image": "https://hi-tech.ua/wp-content/uploads/2026/12/a9f91fdaecae6fc436075b779ad34054-300x169.webp"
-    },
-    {
       "date": "2026-12-30T01:05:36.000Z",
       "title": "v0.41.0-rc1",
       "text": "docs: update desktop development and app connection instructions",
       "product": "Ollama",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1",
+      "auto": true
+    },
+    {
+      "date": "2026-12-30T00:00:00.000Z",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "text": "",
+      "product": "Hugging Face",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
       "auto": true
     },
     {
@@ -154,14 +168,6 @@
       "auto": true
     },
     {
-      "date": "2026-12-29T15:22:10.000Z",
-      "title": "ИИ следит за тобой: Claude Desktop тайно проверял ПК пользователей",
-      "text": "Claude Desktop почти две недели проверял компьютеры части пользователей и никого об этом не предупредил. Скрытый модуль нашли сторонние разработчики, после чего Anthropic отключила его, пообещала удалить собранные данные и признала, что код умел больше, чем было нужно.",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/ii-sledit-za-toboj-claude-desktop-tajno-proveryal-pk/",
-      "auto": true
-    },
-    {
       "date": "2026-12-29T15:00:00.000Z",
       "title": "60 of our biggest announcements in 2026",
       "text": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
@@ -178,14 +184,6 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
       "auto": true,
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/dec-2026-ai-recap-hero-alt-mode.max-600x600.format-webp.webp"
-    },
-    {
-      "date": "2026-12-29T11:02:33.000Z",
-      "title": "Ралли за 15 долларов: Claude за ночь разработал гоночный симулятор",
-      "text": "Ютубер уснул, а Claude Opus 5.6 за ночь создал браузерную раллийную игру с тремя автомобилями. Весь проект обошёлся примерно в $15, но самое сложное началось уже после пробуждения.",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/rally-za-15-dollarov-claude-za-noch-razrabotal-gonochnyj-symulyator/",
-      "auto": true
     },
     {
       "date": "2026-12-29T08:51:22.000Z",
@@ -273,14 +271,6 @@
       "url": "https://ain.ua/2026/12/24/openai-sukaje-direktora-dlia-roboti-z-ukrayinoiu-ta-krayinami-sxidnoyi-jevropi/",
       "auto": true,
       "image": "https://cdn.ain.ua/ua/articles/2026-12-24/gcX2nFvpGbqOnj4BU5ORVNiDJ6sqEfMTroWtwpeW.webp"
-    },
-    {
-      "date": "2026-12-25T00:38:52.000Z",
-      "title": "v0.40.26",
-      "text": "What's Changed More reliable tool calling with Muse Glimmer 1.0 and 1.5 ( #20728 , #20855 ) Faster responses in Claude Code on the MLX runner: the prompt cache is now kept when a client edits a reply before sending it back ( #20855 ) Faster streaming of long responses through th…",
-      "product": "Ollama",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
-      "auto": true
     },
     {
       "date": "2026-12-24T19:35:18.000Z",
@@ -507,6 +497,14 @@
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
       "auto": true,
       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp"
+    },
+    {
+      "date": "2026-12-21T14:00:00.000Z",
+      "title": "Introducing OpenAI Voyager",
+      "text": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "product": "OpenAI",
+      "url": "https://openai.com/index/voyager",
+      "auto": true
     }
   ]
 }
