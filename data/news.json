@@ -1,6 +1,40 @@
 {
   "items": [
     {
+      "date": "2027-01-01T19:21:34.000Z",
+      "title": "opencode-native 0.1.0-preview.12",
+      "text": "opencode-native is a new terminal client for OpenCode, written in Rust. It looks and works like the opencode TUI and uses the same server, which is included in the download. This is a preview. We have run it on Linux x64 and run the full test suite on Linux and Windows in CI. Th…",
+      "product": "OpenCode",
+      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.12",
+      "auto": true
+    },
+    {
+      "date": "2027-01-01T13:11:01.000Z",
+      "title": "Anthropic відбила спробу злому на тлі кібератаки на Google",
+      "text": "Компанія не виявила витоку даних, вихідного коду чи компрометації ШІ-моделей. CEO Anthropic Даріо Амодей закликав індустрію посилити інвестиції в кібербезпеку.",
+      "product": "AIN.UA",
+      "url": "https://ain.ua/2026/12/31/anthropic-vidbila-sprobu-zlomu-na-tli-kiberataki-na-goog/",
+      "auto": true,
+      "image": "https://cdn.ain.ua/ua/articles/2026-12-31/XuTUfBqBMRHsh6O8Jh3eEqIadHpQXuTc0m6X6HpR.webp"
+    },
+    {
+      "date": "2027-01-01T10:59:28.000Z",
+      "title": "v0.41.0-rc3: app: fix upgrades with Move to Applications on macOS (#21183)",
+      "text": "Apps moved from a browser download kept their quarantine flag, so macOS ran them from a temporary mount. On upgrade, the old version's mount could outlive it and stop the new one from launching. Clear the flag before installing, as the old Electron app did.",
+      "product": "Ollama",
+      "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3",
+      "auto": true
+    },
+    {
+      "date": "2027-01-01T09:00:00.000Z",
+      "title": "Люди роками шукали відповіді, а ШІ допоміг знайти їх за лічені години: топ-10 історій 2026-го року",
+      "text": "Що спільного між зашифрованим посланням часів Наполеона, невідомим небесним тілом на околицях Сонячної системи та рідкісними захворюваннями, які лікарі роками не могли діагностувати? Над розгадкою цих і деяких інших таємниць люди працювали роками. А штучному інтелекту, щоб допом…",
+      "product": "dev.ua",
+      "url": "https://dev.ua/news/shi-rozhadav-za-kilka-khvylyn-1798783001",
+      "auto": true,
+      "image": "https://dev.ua/storage/images/17/36/08/66/derived/40e3cab5391f7cf7a2573a43c5e52a2d.webp"
+    },
+    {
       "date": "2027-01-01T07:00:00.000Z",
       "title": "Спогади з дитинства у браузері: український розробник запустив антистрес-ігри «Снігопис» і «Лусь»",
       "text": "AI Engineer та Frontend Developer Сергій Сідлецький створив дві браузерні ігри «Снігопис» і «Лусь», щоб допомогти українцям боротися зі стресом за допомогою простих способів з дитинства — малювання на снігу й лускання пакувальної пухирчастої плівки.",
@@ -79,6 +113,14 @@
       "image": "https://dev.ua/storage/images/92/45/05/94/derived/53d0c126c1ba24b8ac911e298a6e72b1.webp"
     },
     {
+      "date": "2026-12-31T00:00:00.000Z",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "text": "",
+      "product": "Hugging Face",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "auto": true
+    },
+    {
       "date": "2026-12-30T21:05:08.000Z",
       "title": "opencode-native 0.1.0-preview.11",
       "text": "opencode-native is a new terminal client for OpenCode, written in Rust. It looks and works like the opencode TUI and uses the same server, which is included in the download. This is a preview. We have run it on Linux x64 and run the full test suite on Linux and Windows in CI. Th…",
@@ -112,51 +154,11 @@
       "image": "https://cdn.ain.ua/ua/articles/2026-12-29/Q0kcFqKqxoXmc1xAvwL8KJbTFgq1oOr2pyTgM6zw.webp"
     },
     {
-      "date": "2026-12-30T10:52:26.000Z",
-      "title": "Как подготовить корпоративную ІТ-инфраструктуру к эпохе искусственного интеллекта",
-      "text": "AI-ассистент может успешно работать во время демонстрации, но оказаться слишком медленным или дорогостоящим после подключения сотен пользователей. Причина не всегда кроется в качестве большой языковой модели (LLM). На результат влияют доступность корпоративных данных, скорость и…",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/articles/kak-podgotovyt-korporatyvnuyu-yt-ynfrastrukturu-k-epohe-yskusstvennogo-yntellekta/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-30T09:35:20.000Z",
-      "title": "Google учит кибербезопасности, а у нее самой украли код Gemini 4",
-      "text": "Google признала, что неизвестный хакер украл код двух моделей ее искусственного интеллекта. Пока сотрудники праздновали Рождество, злоумышленник добрался до копий Hydrogen и Carbon из семейства Gemini 4. Личность атаковавшего до сих пор не установлена.",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/google-uchyt-kyberbezopasnosty-a-u-nee-ukraly-kod-gemini-4/",
-      "auto": true
-    },
-    {
-      "date": "2026-12-30T09:23:53.000Z",
-      "title": "«Действительно ли людям станет лучше?»: Сатья Наделла выразил сомнения по поводу ИИ",
-      "text": "Сатья Наделла не уверен, что благодаря искусственному интеллекту жизнь людей станет лучше. Глава Microsoft написал об этом в эссе, которое опубликовал в X.",
-      "product": "ITC.ua",
-      "url": "https://itc.ua/news/dejstvytelno-ly-lyudyam-stanet-luchshe-satya-nadella-vyrazyl-somnenyya-po-povodu-yy/",
-      "auto": true
-    },
-    {
       "date": "2026-12-30T01:05:36.000Z",
       "title": "v0.41.0-rc1",
       "text": "docs: update desktop development and app connection instructions",
       "product": "Ollama",
       "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1",
-      "auto": true
-    },
-    {
-      "date": "2026-12-30T00:00:00.000Z",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "text": "",
-      "product": "Hugging Face",
-      "url": "https://huggingface.co/blog/agentic-resource-discovery",
-      "auto": true
-    },
-    {
-      "date": "2026-12-29T23:45:53.000Z",
-      "title": "v0.41.0-rc0",
-      "text": "app: replace the duplicate macOS executable with a small Squirrel lau…",
-      "product": "Ollama",
-      "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc0",
       "auto": true
     },
     {
@@ -256,14 +258,6 @@
       "auto": true
     },
     {
-      "date": "2026-12-26T12:11:03.000Z",
-      "title": "opencode-native 0.1.0-preview.10",
-      "text": "opencode-native is a new terminal client for OpenCode, written in Rust. It looks and works like the opencode TUI and uses the same server, which is included in the download. This is a preview. We have run it on Linux x64 and run the full test suite on Linux and Windows in CI. Th…",
-      "product": "OpenCode",
-      "url": "https://github.com/anomalyco/opencode/releases/tag/cli-rs-v0.1.0-preview.10",
-      "auto": true
-    },
-    {
       "date": "2026-12-26T08:40:00.000Z",
       "title": "OpenAI шукає директора для роботи з Україною та країнами Східної Європи",
       "text": "Кандидат має бути готовим до періодичних поїздок в Україну.",
@@ -280,15 +274,6 @@
       "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
       "auto": true,
       "image": "https://blog.github.com/media/changelog/automations-cron-trigger-and-more-in-copilot-for-jetbrains/inline-chat-continue-in-chat.png"
-    },
-    {
-      "date": "2026-12-24T15:46:00.000Z",
-      "title": "Сем Альтман з OpenAI закликає американський уряд створити комісію, що контролюватиме ШІ",
-      "text": "Гендиректор компанії пропонує принципи для створення окремого федерального органу для контролю за штучним інтелектом.",
-      "product": "AIN.UA",
-      "url": "https://ain.ua/2026/12/24/sem-altman-z-openai-zaklikaje-amerikanskii-uriad-stvoriti-komisiiu-shho-kontroliuvatime-si/",
-      "auto": true,
-      "image": "https://cdn.ain.ua/ua/articles/2026-12-24/IiWm5CIFDcTaIO3NgmCLdUAFzjfPGA5pHUXtweZs.webp"
     },
     {
       "date": "2026-12-23T18:35:45.000Z",
@@ -504,6 +489,23 @@
       "text": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
       "product": "OpenAI",
       "url": "https://openai.com/index/voyager",
+      "auto": true
+    },
+    {
+      "date": "2026-12-21T12:00:00.000Z",
+      "title": "ElevenLabs Academy is now open to everyone",
+      "text": "Free training on how to design, build, and deploy conversational agents with ElevenLabs Agents. Start with ElevenAgents 101.",
+      "product": "ElevenLabs",
+      "url": "https://elevenlabs.io/blog/elevenlabs-academy",
+      "auto": true,
+      "image": "https://eleven-public-cdn.elevenlabs.io/payloadcms/ewq79ss096n-elevenlabs-academy-learn-to-build-elevenlabs-agents-share.webp"
+    },
+    {
+      "date": "2026-12-18T20:57:00.000Z",
+      "title": "A look back at the Spark program",
+      "text": "An early look at how Spark’s class of 79 artists is releasing new music, growing audiences and connecting with fans.",
+      "product": "Suno",
+      "url": "https://suno.com/blog/a-look-back-at-the-spark-program",
       "auto": true
     }
   ]
